@@ -69,6 +69,7 @@ h1{margin:0;font-family:var(--display);font-size:clamp(44px,7vw,64px);font-weigh
 .ctl input,.ctl select,.ctl textarea{width:100%;min-height:44px;padding:8px 10px;border:1px solid var(--line);border-radius:3px;background:var(--surface);font-size:15px;font-weight:400}
 .ctl .abfixed{display:flex;align-items:center;min-height:44px;padding:8px 10px;border:1px dashed var(--line);border-radius:3px;font-size:15px;font-weight:400}
 .ctl textarea{min-height:92px;resize:vertical}
+.ctl textarea.autogrow{min-height:240px;max-height:70vh;overflow-y:auto}
 .check{display:flex;align-items:center;gap:8px;min-height:44px;font-size:14px;font-weight:500}
 .check input{width:18px;height:18px}
 .box{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:3px}
@@ -81,7 +82,9 @@ tr:hover td{background:var(--hover)}
 td.mid{vertical-align:middle}
 .mono{font-family:var(--mono);font-size:14px}
 .muted{color:var(--muted)}
-.flavor{color:var(--muted);font-style:italic}
+.flavor{color:var(--muted);font-style:italic;white-space:pre-wrap;tab-size:4}
+.ptext{white-space:pre-wrap;tab-size:4}
+textarea{tab-size:4}
 .name{font-weight:700}
 .chips{display:flex;flex-wrap:wrap;gap:4px}
 .chip{display:inline-block;padding:2px 8px;border-radius:2px;font-size:12px;font-weight:700;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
@@ -151,7 +154,7 @@ td.mid{vertical-align:middle}
 .gender{display:grid;margin-top:4px;font-size:13px;font-weight:700;color:var(--on-data)}
 .gender span{min-height:14px}
 .glabels{display:flex;justify-content:space-between;gap:12px;margin-top:4px;font-size:13px;font-weight:600}
-.story{max-width:75ch;padding:2px 0 2px 16px;border-left:3px solid var(--mark)}
+.story{padding:2px 0 2px 16px;border-left:3px solid var(--mark)}
 .chartwrap{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-start}
 .chartbox{flex:0 1 auto;max-width:100%;padding:14px;overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:3px}
 .chartside{flex:1 1 280px;min-width:0;display:flex;flex-direction:column;gap:16px}
@@ -214,7 +217,7 @@ td.mid{vertical-align:middle}
 .tcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
 .tcard{display:flex;gap:14px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:3px;text-decoration:none;color:var(--ink);min-width:0}
 .tcard:hover{border-color:var(--ink);color:var(--ink)}
-.blurb{max-width:75ch;margin:0;white-space:pre-wrap}
+.blurb{margin:0;white-space:pre-wrap}
 .overlay{position:fixed;inset:0;z-index:30;overflow-y:auto;background:rgba(7,10,14,.6);padding-block:max(24px,env(safe-area-inset-top,0px)) 24px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 .dialog{max-width:760px;margin:0 auto;background:var(--surface);border-radius:3px;display:flex;flex-direction:column}
 .dialog header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 20px;background:var(--band);color:var(--band-fg);border-radius:3px 3px 0 0}
@@ -241,7 +244,9 @@ legend{padding:0 6px;font-weight:700}
 .hint{margin:0;color:var(--muted);font-size:13px}
 .error{margin:0;color:var(--accent);font-weight:600}
 #toast{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:40;max-width:min(90vw,520px);padding:10px 16px;border-radius:3px;background:var(--ink);color:var(--surface);font-weight:600}
-@media (max-width:640px){.slotrow,.msrow,.msrow.hatchrow,.formrow{grid-template-columns:minmax(0,1fr)}.moves{grid-template-columns:minmax(0,1fr)}}
+.msrow.fxrow{grid-template-columns:minmax(0,1fr) 6.5rem 7.5rem auto}
+.msrow.strow{grid-template-columns:minmax(0,1fr) 5.5rem 6.5rem 7.5rem auto}
+@media (max-width:640px){.slotrow,.msrow,.msrow.fxrow,.msrow.strow,.msrow.hatchrow,.formrow{grid-template-columns:minmax(0,1fr)}.moves{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:no-preference){.btn,.evotile,.tcard{transition:border-color .12s}}
 
 /* Type chips link to type pages */
@@ -256,13 +261,53 @@ a.chip,a.chip:hover{text-decoration:none}a.chip:hover{box-shadow:0 0 0 2px var(-
 .tmon:hover{border-color:var(--ink);color:var(--ink)}
 /* Battle mechanics */
 .mechnav{display:flex;flex-wrap:wrap;gap:6px}
-.card p{max-width:75ch;margin:0 0 10px}
+.card p{margin:0 0 10px}
+/* Long notes (an effect's More information) use the card's full width instead of the usual line length. */
+.card p.wide{max-width:none}
+/* Games */
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(190px,100%),1fr));gap:12px}
+.gcard{display:flex;flex-direction:column;gap:6px;padding:12px;background:var(--surface);border:1px solid var(--line);border-radius:3px;text-decoration:none;color:var(--ink);min-width:0}
+.gcard:hover{border-color:var(--ink);color:var(--ink)}
+.gcard .name{font-weight:700;font-size:16px;overflow-wrap:anywhere}
+.gart,.iart{display:flex;align-items:center;justify-content:center;width:100%;object-fit:contain;background:var(--well);border-radius:3px}
+.gart{height:200px}
+.iart{max-height:360px;margin-bottom:14px}
+.noart{font-family:var(--display);font-weight:800;font-size:64px;color:var(--muted);background:var(--soft)}
+.iart.noart{height:200px}
+.gvers{margin:0;font-size:18px;font-weight:600;color:var(--band-fg)}
+.glayout{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,320px);gap:18px;align-items:start}
+.glayout .ibox{grid-column:2;grid-row:1;position:sticky;top:12px}
+.glayout .gmain{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:18px;min-width:0}
+@media (max-width:900px){.glayout{grid-template-columns:minmax(0,1fr)}.glayout .ibox,.glayout .gmain{grid-column:1;grid-row:auto;position:static}.iart{max-height:240px}}
+.ibox dl{margin:0;display:flex;flex-direction:column;gap:10px}
+.ibox dt{font-size:13px;color:var(--muted)}.ibox dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.gtoc h2{font-size:22px}
+.gtoc ol{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:2px}
+.gtoc button{min-height:32px;padding:0;background:none;border:0;color:var(--accent);font:inherit;font-weight:600;text-align:left;cursor:pointer}
+.gtoc button:hover{color:var(--ink)}
+.gsec{scroll-margin-top:12px}
+.fmt h3,.gsec h3{margin:16px 0 8px;font-size:20px}.fmt h4{margin:14px 0 6px;font-size:17px}
+.gsec>h3:first-of-type,.fmt>:first-child{margin-top:0}
+.fmt ul,.fmt ol{margin:0 0 10px;padding-left:22px;display:flex;flex-direction:column;gap:4px}
+.vexcl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px 18px;margin-bottom:12px}
+.vexcl h3{margin:0 0 8px}
+.glinks{margin:0 0 12px;padding:0;list-style:none;display:flex;flex-direction:column;gap:6px}
+.glinks li{display:flex;align-items:center;gap:10px;min-width:0}
+.glist{display:flex;flex-direction:column;gap:10px}
+.gvrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr) auto;gap:8px;align-items:start}
+.grrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:8px;align-items:end}
+.gedsec{display:flex;flex-direction:column;gap:8px;padding:10px;border:1px solid var(--line);border-radius:3px}
+.gedhead{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) auto;gap:8px;align-items:end}
+.ctl textarea.autogrow.short{min-height:92px}
+.gartrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.gthumb{width:72px;height:72px;object-fit:contain;background:var(--well);border-radius:3px}
+@media (max-width:640px){.gvrow,.grrow,.gedhead{grid-template-columns:minmax(0,1fr)}}
 .formula{margin:4px 0 12px;padding:12px 14px;overflow-x:auto;background:var(--well);border-radius:3px;font-family:var(--mono);font-size:14px;line-height:1.7;white-space:nowrap}
 .natgrid td,.natgrid th{text-align:center}.natgrid tbody th{text-align:left}
 .natgrid td.neutral{color:var(--muted);font-style:italic;background:var(--hover)}
 .neutralrow td{background:var(--hover);font-weight:700}
 .mechlist{margin:0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px}
-.mechlist dt{font-weight:700}.mechlist dd{margin:0;max-width:70ch}
+.mechlist dt{font-weight:700}.mechlist dd{margin:0}
 [id^="mx-"]{scroll-margin-top:16px}
 
 /* Stat calculator */
@@ -333,3 +378,16 @@ a.chip,a.chip:hover{text-decoration:none}a.chip:hover{box-shadow:0 0 0 2px var(-
 .discsmall{display:block;color:var(--muted);font-size:12px;font-weight:500;font-style:italic}
 .abimm{display:inline-flex;align-items:center;gap:4px;padding-right:4px;border:1px solid var(--line);border-radius:2px}
 .abimm small{font-size:12px;color:var(--muted)}
+
+/* Move qualifier checkboxes and per-qualifier number boxes in the editors. */
+.qualgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:0 12px}
+.fnarrow.qualnums{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}
+
+/* Damage calculator: abilities and the breakdown */
+.dcabs{display:flex;flex-direction:column;gap:6px;margin-top:4px}
+.dcab{display:grid;grid-template-columns:84px minmax(0,1fr);align-items:center;gap:10px}
+.dcab .dclbl{margin:0}
+.dcabsel{width:100%;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:3px;background:var(--surface);color:var(--ink);font:inherit;font-size:15px;text-overflow:ellipsis}
+.dcticks{display:flex;flex-direction:column;gap:4px}
+.dcmods{margin-top:10px}
+.dcmods ul{margin:4px 0 0;padding-left:18px;font-size:14px}

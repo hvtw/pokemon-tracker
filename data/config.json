@@ -37,6 +37,12 @@
       "timeline": "updated",
       "gen": 4,
       "region": "Sinnoh"
+    },
+    {
+      "id": "gen5-unova",
+      "timeline": "updated",
+      "gen": 5,
+      "region": "Unova"
     }
   ],
   "timelines": [

@@ -1,5 +1,5 @@
 {
-  "giovanni-sakkaki": {
+  "giovanni-sakaki": {
     "encounters": [
       {
         "era": "gen1",
@@ -281,7 +281,7 @@
                 "p": "charmander",
                 "level": 5,
                 "moves": [
-                  "scracth",
+                  "scratch",
                   "leer",
                   "",
                   ""
@@ -358,7 +358,7 @@
                 "level": 9,
                 "moves": [
                   "ember",
-                  "scracth",
+                  "scratch",
                   "leer",
                   ""
                 ],
@@ -445,7 +445,7 @@
                 "p": "pidgeotto",
                 "level": 18,
                 "moves": [
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "peck",
                   "sand-attack"
@@ -470,7 +470,7 @@
                 "level": 18,
                 "moves": [
                   "ember",
-                  "scracth",
+                  "scratch",
                   "leer",
                   ""
                 ],
@@ -487,7 +487,7 @@
                 "p": "pidgeotto",
                 "level": 18,
                 "moves": [
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "peck",
                   "sand-attack"
@@ -529,7 +529,7 @@
                 "p": "pidgeotto",
                 "level": 18,
                 "moves": [
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "peck",
                   "sand-attack"
@@ -555,7 +555,7 @@
                 "moves": [
                   "vine-whip",
                   "growth",
-                  "poisonpowder",
+                  "poison-powder",
                   "leech-seed"
                 ],
                 "notes": "",
@@ -582,7 +582,7 @@
                 "level": 26,
                 "moves": [
                   "wing-attack",
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "screech"
                 ],
@@ -636,7 +636,7 @@
                 "level": 26,
                 "moves": [
                   "wing-attack",
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "screech"
                 ],
@@ -673,7 +673,7 @@
                 "moves": [
                   "slam",
                   "headbutt",
-                  "bubblebeam",
+                  "bubble-beam",
                   "withdraw"
                 ],
                 "notes": "",
@@ -690,7 +690,7 @@
                 "level": 26,
                 "moves": [
                   "wing-attack",
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "screech"
                 ],
@@ -727,7 +727,7 @@
                 "moves": [
                   "sludge",
                   "razor-leaf",
-                  "poisonpowder",
+                  "poison-powder",
                   "leech-seed"
                 ],
                 "notes": "",
@@ -754,7 +754,7 @@
                 "level": 31,
                 "moves": [
                   "wing-attack",
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "screech"
                 ],
@@ -808,7 +808,7 @@
                 "level": 31,
                 "moves": [
                   "wing-attack",
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "screech"
                 ],
@@ -862,7 +862,7 @@
                 "level": 31,
                 "moves": [
                   "wing-attack",
-                  "razor-wing",
+                  "razor-wind",
                   "quick-attack",
                   "screech"
                 ],
@@ -899,7 +899,7 @@
                 "moves": [
                   "sludge",
                   "razor-leaf",
-                  "poisonpowder",
+                  "poison-powder",
                   "leech-seed"
                 ],
                 "notes": "",
@@ -939,7 +939,7 @@
                 "moves": [
                   "sludge-bomb",
                   "giga-drain",
-                  "poisonpowder",
+                  "poison-powder",
                   "sap-spray"
                 ],
                 "notes": "",
@@ -1066,7 +1066,7 @@
                 "dvs": {}
               },
               {
-                "p": "poliwrath-2",
+                "p": "poliwrath",
                 "level": 40,
                 "moves": [
                   "bubble-blast",
@@ -1250,7 +1250,7 @@
                   "slam",
                   "giga-drain",
                   "bind",
-                  "poisonpowder"
+                  "poison-powder"
                 ],
                 "notes": "",
                 "dvs": {}
@@ -1298,7 +1298,7 @@
                 "dvs": {}
               },
               {
-                "p": "poliwrath-2",
+                "p": "poliwrath",
                 "level": 50,
                 "moves": [
                   "submission",
@@ -1698,7 +1698,7 @@
                 "dvs": {}
               },
               {
-                "p": "poliwrath-2",
+                "p": "poliwrath",
                 "level": null,
                 "moves": [
                   "",

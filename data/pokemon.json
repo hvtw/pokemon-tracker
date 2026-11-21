@@ -78,6 +78,9 @@
         "abilitySlots": [
           [
             "levitate"
+          ],
+          [
+            "inner-focus"
           ]
         ]
       }
@@ -336,7 +339,8 @@
             "analytic"
           ],
           [
-            "magic-guard"
+            "magic-guard",
+            "synchronize"
           ]
         ]
       }
@@ -497,6 +501,15 @@
           ]
         ],
         "evoMethod2": "Level 40 & Level up in Magnetically Charged Area"
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Ampharos",
+            "trigger": "Ampharosite",
+            "kind": "Mega Evolution"
+          }
+        ]
       }
     },
     "name": "Ampharos",
@@ -554,6 +567,60 @@
     "debut": 3,
     "art": 347
   },
+  "arbok": {
+    "name": "Arbok",
+    "debut": 1,
+    "gens": {
+      "1": {
+        "types": [
+          "Poison"
+        ],
+        "stats": {
+          "hp": 65,
+          "atk": 90,
+          "def": 74,
+          "spc": 70,
+          "spe": 85
+        },
+        "evoMethod": "Level 24",
+        "evolvesFrom": "ekans",
+        "species": "Cobra Pokémon",
+        "height": 3.5,
+        "weight": 64.3,
+        "growthRate": "Medium Fast"
+      },
+      "2": {
+        "stats": {
+          "hp": 65,
+          "atk": 90,
+          "def": 74,
+          "spa": 70,
+          "spd": 84,
+          "spe": 85
+        },
+        "eggGroups": [
+          "Reptile"
+        ],
+        "hatchesAs": "Ekans",
+        "genderM": 50
+      },
+      "3": {
+        "abilitySlots": [
+          [
+            "shed-skin"
+          ],
+          [
+            "intimidate"
+          ],
+          [
+            "unnerve"
+          ]
+        ]
+      }
+    },
+    "dex": 16,
+    "art": 24
+  },
   "arcanine": {
     "gens": {
       "1": {
@@ -595,6 +662,9 @@
             "intimidate"
           ],
           [
+            "odor-sleuth"
+          ],
+          [
             "serene-grace"
           ]
         ],
@@ -606,8 +676,8 @@
             "intimidate"
           ],
           [
-            "guard-dog",
-            "pack-hunter"
+            "odor-sleuth",
+            "guard-dog"
           ],
           [
             "serene-grace"
@@ -1249,6 +1319,48 @@
     "debut": 4,
     "art": 10248
   },
+  "basculegion-m": {
+    "gens": {
+      "4": {
+        "types": [
+          "Water",
+          "Ghost"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 107,
+          "def": 85,
+          "spa": 80,
+          "spd": 75,
+          "spe": 68
+        },
+        "evoMethod": "Male, Receives 294 Recoil Damage in Battle Without Fainting",
+        "growthRate": "Medium Fast",
+        "evolvesFrom": "basculin",
+        "eggGroups": [
+          "Fish"
+        ],
+        "hatchesAs": "Basculin",
+        "genderM": 100,
+        "abilitySlots": [
+          [
+            "swift-swim"
+          ],
+          [
+            "reckless"
+          ],
+          [
+            "last-respects"
+          ]
+        ]
+      }
+    },
+    "formOf": "basculegion-f",
+    "name": "Basculegion (M)",
+    "dex": 480,
+    "debut": 4,
+    "art": 902
+  },
   "basculin": {
     "gens": {
       "4": {
@@ -1807,6 +1919,15 @@
             "sniper"
           ]
         ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Blastoise",
+            "trigger": "Blastoisinite",
+            "kind": "Mega Evolution"
+          }
+        ]
       }
     },
     "name": "Blastoise",
@@ -1852,6 +1973,16 @@
         "species": "Blaze Pokémon",
         "height": 1.9,
         "weight": 85
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Blaziken",
+            "trigger": "Blazikenite",
+            "kind": "Mega Evolution",
+            "form": "mega-blaziken"
+          }
+        ]
       }
     },
     "name": "Blaziken",
@@ -2095,48 +2226,6 @@
     "debut": 4,
     "art": 436
   },
-  "bsaculegion": {
-    "gens": {
-      "4": {
-        "types": [
-          "Water",
-          "Ghost"
-        ],
-        "stats": {
-          "hp": 90,
-          "atk": 107,
-          "def": 85,
-          "spa": 80,
-          "spd": 75,
-          "spe": 68
-        },
-        "evoMethod": "Male, Receives 294 Recoil Damage in Battle Without Fainting",
-        "growthRate": "Medium Fast",
-        "evolvesFrom": "basculin",
-        "eggGroups": [
-          "Fish"
-        ],
-        "hatchesAs": "Basculin",
-        "genderM": 100,
-        "abilitySlots": [
-          [
-            "swift-swim"
-          ],
-          [
-            "reckless"
-          ],
-          [
-            "last-respects"
-          ]
-        ]
-      }
-    },
-    "formOf": "basculegion-f",
-    "name": "Basculegion (M)",
-    "dex": 480,
-    "debut": 4,
-    "art": 902
-  },
   "budew": {
     "gens": {
       "4": {
@@ -2205,60 +2294,6 @@
     "dex": 421,
     "debut": 4,
     "art": 418
-  },
-  "bul": {
-    "name": "Arbok",
-    "debut": 1,
-    "gens": {
-      "1": {
-        "types": [
-          "Poison"
-        ],
-        "stats": {
-          "hp": 65,
-          "atk": 90,
-          "def": 74,
-          "spc": 70,
-          "spe": 85
-        },
-        "evoMethod": "Level 24",
-        "evolvesFrom": "ekans",
-        "species": "Cobra Pokémon",
-        "height": 3.5,
-        "weight": 64.3,
-        "growthRate": "Medium Fast"
-      },
-      "2": {
-        "stats": {
-          "hp": 65,
-          "atk": 90,
-          "def": 74,
-          "spa": 70,
-          "spd": 84,
-          "spe": 85
-        },
-        "eggGroups": [
-          "Reptile"
-        ],
-        "hatchesAs": "Ekans",
-        "genderM": 50
-      },
-      "3": {
-        "abilitySlots": [
-          [
-            "shed-skin"
-          ],
-          [
-            "intimidate"
-          ],
-          [
-            "unnerve"
-          ]
-        ]
-      }
-    },
-    "dex": 16,
-    "art": 24
   },
   "bulbasaur": {
     "gens": {
@@ -3426,6 +3461,15 @@
             "solar-power"
           ]
         ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Charizard",
+            "trigger": "Charizardite",
+            "kind": "Mega Evolution"
+          }
+        ]
       }
     },
     "name": "Charizard",
@@ -4337,7 +4381,7 @@
         "genderM": 50,
         "abilitySlots": [
           [
-            "overgrow"
+            "blaze"
           ],
           [
             "iron-legs"
@@ -6007,6 +6051,42 @@
     "debut": 1,
     "art": 148
   },
+  "dragoniro": {
+    "gens": {
+      "4": {
+        "discoveryName": "Storm Savior",
+        "types": [
+          "Dragon",
+          "Fairy"
+        ],
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "levitate"
+          ],
+          [
+            "cloud-nine"
+          ]
+        ],
+        "stats": {
+          "hp": 81,
+          "atk": 114,
+          "def": 80,
+          "spa": 110,
+          "spd": 85,
+          "spe": 100
+        }
+      }
+    },
+    "dex": 522,
+    "debut": 4,
+    "art": 0,
+    "name": "Dragoniro"
+  },
   "dragonite": {
     "gens": {
       "1": {
@@ -6860,8 +6940,8 @@
         "eggGroups": [
           "Human-Like"
         ],
-        "hatchesAs": "Magby",
-        "genderM": 50,
+        "hatchesAs": "Elekid",
+        "genderM": 75,
         "abilitySlots": [
           [
             "static"
@@ -6876,6 +6956,16 @@
         ],
         "types": [
           "Electric"
+        ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Electivire",
+            "trigger": "Electivirite",
+            "kind": "Mega Evolution",
+            "form": "mega-electivire"
+          }
         ]
       }
     },
@@ -7427,14 +7517,24 @@
           ],
           [
             "strong-jaw"
-          ],
-          [
-            "mold-breaker"
           ]
         ],
         "species": "Deafen Pokémon",
         "height": 1.5,
         "weight": 124
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "cacophony"
+          ],
+          [
+            "strong-jaw"
+          ],
+          [
+            "mold-breaker"
+          ]
+        ]
       }
     },
     "name": "Exploud",
@@ -7970,57 +8070,6 @@
     "gens": {
       "3": {
         "types": [
-          "Ground"
-        ],
-        "stats": {
-          "hp": 45,
-          "atk": 100,
-          "def": 55,
-          "spa": 45,
-          "spd": 45,
-          "spe": 20
-        },
-        "growthRate": "Medium Slow",
-        "eggGroups": [
-          "Bug"
-        ],
-        "hatchesAs": "Trapinch",
-        "genderM": 50,
-        "abilitySlots": [
-          [
-            "arena-trap"
-          ],
-          [
-            "strong-jaw"
-          ]
-        ],
-        "species": "Ant Pit Pokémon",
-        "height": 0.7,
-        "weight": 15
-      },
-      "4": {
-        "abilitySlots": [
-          [
-            "arena-trap"
-          ],
-          [
-            "strong-jaw"
-          ],
-          [
-            "ambush"
-          ]
-        ]
-      }
-    },
-    "name": "Trapinch",
-    "dex": 332,
-    "debut": 3,
-    "art": 328
-  },
-  "flygon-2": {
-    "gens": {
-      "3": {
-        "types": [
           "Ground",
           "Dragon"
         ],
@@ -8360,7 +8409,8 @@
             "telepathy"
           ],
           [
-            "trace"
+            "trace",
+            "synchronize"
           ],
           [
             "friend-guard"
@@ -8430,6 +8480,54 @@
     "dex": 92,
     "debut": 1,
     "art": 92
+  },
+  "gastrodon-east": {
+    "name": "Gastrodon (East)",
+    "debut": 3,
+    "gens": {
+      "3": {
+        "stats": {
+          "hp": 111,
+          "atk": 69,
+          "def": 83,
+          "spa": 82,
+          "spd": 97,
+          "spe": 29
+        },
+        "evoMethod": "Level 28",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "shellos-east",
+        "eggGroups": [
+          "Mollusk"
+        ],
+        "hatchesAs": "Shellos (East)",
+        "genderM": 50,
+        "hatchAlts": [
+          {
+            "as": "Shellos (West)",
+            "chance": 50,
+            "when": ""
+          }
+        ],
+        "abilitySlots": [
+          [
+            "sticky-hold"
+          ],
+          [
+            "water-absorb"
+          ]
+        ],
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "species": "Sea Hare Pokémon",
+        "height": 1.5,
+        "weight": 60
+      }
+    },
+    "dex": 344,
+    "art": "423-east"
   },
   "gastrodon-west": {
     "gens": {
@@ -9526,6 +9624,9 @@
         "abilitySlots": [
           [
             "intimidate"
+          ],
+          [
+            "odor-sleuth"
           ]
         ]
       },
@@ -9535,8 +9636,8 @@
             "intimidate"
           ],
           [
-            "guard-dog",
-            "pack-hunter"
+            "odor-sleuth",
+            "guard-dog"
           ]
         ]
       }
@@ -10697,6 +10798,13 @@
         "abilitySlots": [
           [
             "guts"
+          ]
+        ]
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "guts"
           ],
           [
             "spin-master"
@@ -10990,6 +11098,15 @@
             "conniving",
             "pack-hunter"
           ]
+        ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Houndoom",
+            "trigger": "Houndoomite",
+            "kind": "Mega Evolution"
+          }
         ]
       }
     },
@@ -11853,7 +11970,8 @@
             "analytic"
           ],
           [
-            "magic-guard"
+            "magic-guard",
+            "synchronize"
           ]
         ]
       }
@@ -12277,6 +12395,17 @@
         "species": "Emotion Pokémon",
         "height": 0.8,
         "weight": 13.2
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "telepathy"
+          ],
+          [
+            "trace",
+            "synchronize"
+          ]
+        ]
       }
     },
     "name": "Kirlia",
@@ -13788,6 +13917,9 @@
         "genderM": 50,
         "abilitySlots": [
           [
+            "odor-sleuth"
+          ],
+          [
             "sharpness"
           ],
           [
@@ -13828,6 +13960,9 @@
         "hatchesAs": "Rockruff",
         "genderM": 50,
         "abilitySlots": [
+          [
+            "odor-sleuth"
+          ],
           [
             "tough-claws"
           ],
@@ -13870,6 +14005,9 @@
         "hatchesAs": "Rockruff",
         "genderM": 50,
         "abilitySlots": [
+          [
+            "odor-sleuth"
+          ],
           [
             "reckless"
           ],
@@ -14140,9 +14278,6 @@
           ],
           [
             "flame-body"
-          ],
-          [
-            "weak-armor"
           ]
         ]
       },
@@ -14299,6 +14434,15 @@
           [
             "fiery-surge"
           ]
+        ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Magmortar",
+            "trigger": "Magmortarite",
+            "kind": "Mega Evolution"
+          }
         ]
       }
     },
@@ -15143,7 +15287,7 @@
     "debut": 3,
     "art": 284
   },
-  "mastiaphan": {
+  "mastiophan": {
     "gens": {
       "4": {
         "discoveryName": "Great Tusk",
@@ -15323,6 +15467,500 @@
     "debut": 3,
     "art": 307
   },
+  "mega-ampharos": {
+    "gens": {
+      "5": {
+        "types": [
+          "Electric",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 85,
+          "def": 105,
+          "spa": 160,
+          "spd": 120,
+          "spe": 60
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "lightning-rod"
+          ],
+          [
+            "beacon"
+          ],
+          [
+            "mold-breaker"
+          ]
+        ]
+      }
+    },
+    "formOf": "ampharos",
+    "dex": 178,
+    "debut": 5,
+    "art": 10045,
+    "name": "Mega Ampharos"
+  },
+  "mega-blastoise": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Steel"
+        ],
+        "stats": {
+          "hp": 79,
+          "atk": 112,
+          "def": 135,
+          "spa": 154,
+          "spd": 120,
+          "spe": 32
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ],
+          [
+            "shell-armor"
+          ],
+          [
+            "mega-launcher"
+          ]
+        ]
+      }
+    },
+    "formOf": "blastoise",
+    "dex": 9,
+    "debut": 5,
+    "art": 10036,
+    "name": "Mega Blastoise"
+  },
+  "mega-blaziken": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 150,
+          "def": 90,
+          "spa": 100,
+          "spd": 85,
+          "spe": 125
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ],
+          [
+            "iron-legs"
+          ],
+          [
+            "speed-boost"
+          ]
+        ]
+      }
+    },
+    "formOf": "blaziken",
+    "dex": 257,
+    "debut": 5,
+    "art": 10050,
+    "name": "Mega Blaziken"
+  },
+  "mega-charizard": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 78,
+          "atk": 94,
+          "def": 83,
+          "spa": 142,
+          "spd": 90,
+          "spe": 147
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "adaptability"
+          ],
+          [
+            "levitate"
+          ],
+          [
+            "steady-wings"
+          ]
+        ]
+      }
+    },
+    "formOf": "charizard",
+    "dex": 6,
+    "debut": 5,
+    "art": 10035,
+    "name": "Mega Charizard"
+  },
+  "mega-electivire": {
+    "gens": {
+      "5": {
+        "types": [
+          "Electric",
+          "Dark"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 160,
+          "def": 125,
+          "spa": 115,
+          "spd": 92,
+          "spe": 78
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 75,
+        "abilitySlots": [
+          [
+            "static"
+          ],
+          [
+            "volt-absorb",
+            "motor-drive"
+          ],
+          [
+            "electric-surge"
+          ]
+        ]
+      }
+    },
+    "formOf": "electivire",
+    "dex": 495,
+    "debut": 5,
+    "art": 0,
+    "name": "Mega Electivire"
+  },
+  "mega-houndoom": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark",
+          "Fire"
+        ],
+        "stats": {
+          "hp": 75,
+          "atk": 90,
+          "def": 115,
+          "spa": 135,
+          "spd": 100,
+          "spe": 110
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "fiery-revenge"
+          ],
+          [
+            "unnerve"
+          ],
+          [
+            "conniving",
+            "pack-hunter"
+          ]
+        ]
+      }
+    },
+    "formOf": "houndoom",
+    "dex": 198,
+    "debut": 5,
+    "art": 10048,
+    "name": "Mega Houndoom"
+  },
+  "mega-magmortar": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 115,
+          "def": 92,
+          "spa": 160,
+          "spd": 125,
+          "spe": 78
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 75,
+        "abilitySlots": [
+          [
+            "flame-body"
+          ],
+          [
+            "flash-fire"
+          ],
+          [
+            "fiery-surge"
+          ]
+        ]
+      }
+    },
+    "formOf": "magmortar",
+    "dex": 494,
+    "debut": 5,
+    "art": 0,
+    "name": "Mega Magmortar"
+  },
+  "mega-pidgeot": {
+    "gens": {
+      "5": {
+        "types": [
+          "Flying"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 80,
+          "def": 80,
+          "spa": 145,
+          "spd": 75,
+          "spe": 141
+        },
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "aerilate"
+          ],
+          [
+            "keen-eye"
+          ],
+          [
+            "steady-wings"
+          ]
+        ],
+        "species": "Mega Pidgeon Pokémon"
+      }
+    },
+    "formOf": "pidgeot",
+    "dex": 12,
+    "debut": 5,
+    "art": 10073,
+    "name": "Mega Pidgeot"
+  },
+  "mega-sceptile": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 73,
+          "atk": 152,
+          "def": 85,
+          "spa": 140,
+          "spd": 85,
+          "spe": 95
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overgrow"
+          ],
+          [
+            "lightning-rod"
+          ],
+          [
+            "sharpness"
+          ]
+        ]
+      }
+    },
+    "formOf": "sceptile",
+    "dex": 254,
+    "debut": 5,
+    "art": 10065,
+    "name": "Mega Sceptile"
+  },
+  "mega-sorcerice": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ice",
+          "Psychic"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 92,
+          "def": 115,
+          "spa": 160,
+          "spd": 125,
+          "spe": 78
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 0
+      }
+    },
+    "formOf": "sorcerice",
+    "dex": 493,
+    "debut": 5,
+    "art": 0,
+    "name": "Mega Sorcerice"
+  },
+  "mega-steelix": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel",
+          "Ground"
+        ],
+        "stats": {
+          "hp": 75,
+          "atk": 140,
+          "def": 230,
+          "spa": 60,
+          "spd": 95,
+          "spe": 30
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rock-head",
+            "filter"
+          ],
+          [
+            "interceptor"
+          ],
+          [
+            "earth-eater"
+          ]
+        ]
+      }
+    },
+    "formOf": "steelix",
+    "dex": 234,
+    "debut": 5,
+    "art": 10072,
+    "name": "Mega Steelix"
+  },
+  "mega-swampert": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "stats": {
+          "hp": 100,
+          "atk": 159,
+          "def": 106,
+          "spa": 95,
+          "spd": 110,
+          "spe": 60
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ],
+          [
+            "water-pump"
+          ],
+          [
+            "swift-swim"
+          ]
+        ]
+      }
+    },
+    "formOf": "swampert",
+    "dex": 260,
+    "debut": 5,
+    "art": 10064,
+    "name": "Mega Swampert"
+  },
+  "mega-venusaur": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 102,
+          "def": 118,
+          "spa": 125,
+          "spd": 125,
+          "spe": 70
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overgrow"
+          ],
+          [
+            "sunbathe",
+            "flower-guard"
+          ],
+          [
+            "thick-fat"
+          ]
+        ]
+      }
+    },
+    "formOf": "venusaur",
+    "dex": 3,
+    "debut": 5,
+    "art": 10033,
+    "name": "Mega Venusaur"
+  },
   "meganium": {
     "gens": {
       "2": {
@@ -15475,7 +16113,7 @@
     "art": 481,
     "name": "Mesprit"
   },
-  "metagrosss": {
+  "metagross": {
     "gens": {
       "3": {
         "types": [
@@ -15522,7 +16160,7 @@
         "evoMethod2": "2 Level 40 Metang"
       }
     },
-    "name": "Metagrosss",
+    "name": "Metagross",
     "dex": 382,
     "debut": 3,
     "art": 376
@@ -16838,7 +17476,7 @@
     "debut": 1,
     "art": 31
   },
-  "nidoran": {
+  "nidoran-f": {
     "gens": {
       "1": {
         "types": [
@@ -16962,7 +17600,7 @@
           "spe": 61
         },
         "evoMethod": "Level 16",
-        "evolvesFrom": "nidoran",
+        "evolvesFrom": "nidoran-f",
         "species": "Poison Spine Pokémon",
         "height": 0.8,
         "weight": 20,
@@ -18156,42 +18794,6 @@
     "debut": 1,
     "art": 47
   },
-  "past-psuedo": {
-    "gens": {
-      "4": {
-        "discoveryName": "Storm Savior",
-        "types": [
-          "Dragon",
-          "Fairy"
-        ],
-        "growthRate": "Slow",
-        "eggGroups": [
-          "Undiscovered"
-        ],
-        "genderM": 50,
-        "abilitySlots": [
-          [
-            "levitate"
-          ],
-          [
-            "cloud-nine"
-          ]
-        ],
-        "stats": {
-          "hp": 81,
-          "atk": 114,
-          "def": 80,
-          "spa": 110,
-          "spd": 85,
-          "spe": 100
-        }
-      }
-    },
-    "dex": 522,
-    "debut": 4,
-    "art": 0,
-    "name": "Dragoniro"
-  },
   "pelipper": {
     "gens": {
       "3": {
@@ -18552,6 +19154,15 @@
             "steady-wings"
           ]
         ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Pidgeot",
+            "trigger": "Pidgeotite",
+            "kind": "Mega Evolution"
+          }
+        ]
       }
     },
     "name": "Pidgeot",
@@ -18787,7 +19398,7 @@
             "oblivious"
           ],
           [
-            "hustle"
+            "odor-sleuth"
           ]
         ]
       }
@@ -19048,61 +19659,7 @@
     "debut": 2,
     "art": 186
   },
-  "poliwhirl": {
-    "gens": {
-      "1": {
-        "types": [
-          "Water"
-        ],
-        "stats": {
-          "hp": 65,
-          "atk": 70,
-          "def": 65,
-          "spc": 55,
-          "spe": 70
-        },
-        "evoMethod": "Level 17",
-        "evolvesFrom": "poliwrath",
-        "species": "Swirl Pokémon",
-        "height": 1,
-        "weight": 40,
-        "growthRate": "Medium Slow"
-      },
-      "2": {
-        "stats": {
-          "hp": 65,
-          "atk": 70,
-          "def": 65,
-          "spa": 55,
-          "spd": 55,
-          "spe": 70
-        },
-        "eggGroups": [
-          "Amphibian"
-        ],
-        "hatchesAs": "Poliwag",
-        "genderM": 50
-      },
-      "3": {
-        "abilitySlots": [
-          [
-            "swift-swim"
-          ],
-          [
-            "hypnotic"
-          ],
-          [
-            "damp"
-          ]
-        ]
-      }
-    },
-    "name": "Poliwhirl",
-    "dex": 58,
-    "debut": 1,
-    "art": 61
-  },
-  "poliwrath": {
+  "poliwag": {
     "debut": 1,
     "dex": 57,
     "gens": {
@@ -19152,7 +19709,61 @@
     "name": "Poliwag",
     "art": 60
   },
-  "poliwrath-2": {
+  "poliwhirl": {
+    "gens": {
+      "1": {
+        "types": [
+          "Water"
+        ],
+        "stats": {
+          "hp": 65,
+          "atk": 70,
+          "def": 65,
+          "spc": 55,
+          "spe": 70
+        },
+        "evoMethod": "Level 17",
+        "evolvesFrom": "poliwag",
+        "species": "Swirl Pokémon",
+        "height": 1,
+        "weight": 40,
+        "growthRate": "Medium Slow"
+      },
+      "2": {
+        "stats": {
+          "hp": 65,
+          "atk": 70,
+          "def": 65,
+          "spa": 55,
+          "spd": 55,
+          "spe": 70
+        },
+        "eggGroups": [
+          "Amphibian"
+        ],
+        "hatchesAs": "Poliwag",
+        "genderM": 50
+      },
+      "3": {
+        "abilitySlots": [
+          [
+            "swift-swim"
+          ],
+          [
+            "hypnotic"
+          ],
+          [
+            "damp"
+          ]
+        ]
+      }
+    },
+    "name": "Poliwhirl",
+    "dex": 58,
+    "debut": 1,
+    "art": 61
+  },
+  "poliwrath": {
     "gens": {
       "1": {
         "types": [
@@ -20109,6 +20720,17 @@
         "species": "Feeilng Pokémon",
         "height": 0.4,
         "weight": 4.2
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "telepathy"
+          ],
+          [
+            "trace",
+            "synchronize"
+          ]
+        ]
       }
     },
     "name": "Ralts",
@@ -20625,6 +21247,9 @@
           ],
           [
             "sniper"
+          ],
+          [
+            "side-mounting"
           ]
         ]
       },
@@ -20828,7 +21453,7 @@
         "genderM": 50,
         "abilitySlots": [
           [
-            "hustle"
+            "odor-sleuth"
           ],
           [
             "vital-spirit"
@@ -21590,6 +22215,16 @@
             "sharpness"
           ]
         ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Sceptile",
+            "trigger": "Sceptilite",
+            "kind": "Mega Evolution",
+            "form": "mega-sceptile"
+          }
+        ]
       }
     },
     "name": "Sceptile",
@@ -22264,7 +22899,7 @@
             "levitate"
           ],
           [
-            "shadow-tag"
+            "wonder-guard"
           ]
         ],
         "species": "Shed Pokémon",
@@ -22437,54 +23072,6 @@
     "dex": 235,
     "debut": 2,
     "art": 0
-  },
-  "shellos": {
-    "name": "Gastrodon (East)",
-    "debut": 3,
-    "gens": {
-      "3": {
-        "stats": {
-          "hp": 111,
-          "atk": 69,
-          "def": 83,
-          "spa": 82,
-          "spd": 97,
-          "spe": 29
-        },
-        "evoMethod": "Level 28",
-        "growthRate": "Medium Slow",
-        "evolvesFrom": "shellos-east",
-        "eggGroups": [
-          "Mollusk"
-        ],
-        "hatchesAs": "Shellos (East)",
-        "genderM": 50,
-        "hatchAlts": [
-          {
-            "as": "Shellos (West)",
-            "chance": 50,
-            "when": ""
-          }
-        ],
-        "abilitySlots": [
-          [
-            "sticky-hold"
-          ],
-          [
-            "water-absorb"
-          ]
-        ],
-        "types": [
-          "Water",
-          "Ground"
-        ],
-        "species": "Sea Hare Pokémon",
-        "height": 1.5,
-        "weight": 60
-      }
-    },
-    "dex": 344,
-    "art": "423-east"
   },
   "shellos-east": {
     "gens": {
@@ -23246,7 +23833,7 @@
     "debut": 4,
     "art": 451
   },
-  "skunktank": {
+  "skuntank": {
     "gens": {
       "4": {
         "types": [
@@ -23312,9 +23899,6 @@
         "abilitySlots": [
           [
             "truant"
-          ],
-          [
-            "mold-breaker"
           ]
         ],
         "species": "Slaking Pokémon",
@@ -23603,6 +24187,9 @@
         "abilitySlots": [
           [
             "own-tempo"
+          ],
+          [
+            "trace"
           ]
         ]
       },
@@ -23610,6 +24197,9 @@
         "abilitySlots": [
           [
             "own-tempo"
+          ],
+          [
+            "trace"
           ],
           [
             "technician"
@@ -24149,6 +24739,16 @@
             "icy-surge"
           ]
         ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Sorcerice",
+            "trigger": "Sorcericite",
+            "kind": "Mega Evolution",
+            "form": "mega-sorcerice"
+          }
+        ]
       }
     },
     "dex": 493,
@@ -24327,9 +24927,6 @@
         ],
         "genderM": 50,
         "abilitySlots": [
-          [
-            "spin-master"
-          ],
           [
             "own-tempo"
           ]
@@ -24865,6 +25462,15 @@
             "earth-eater"
           ]
         ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Steelix",
+            "trigger": "Steelixite",
+            "kind": "Mega Evolution"
+          }
+        ]
       }
     },
     "name": "Steelix",
@@ -24999,7 +25605,7 @@
     "debut": 2,
     "art": 245
   },
-  "sunfloar": {
+  "sunflora": {
     "gens": {
       "2": {
         "types": [
@@ -25009,9 +25615,9 @@
           "hp": 75,
           "atk": 65,
           "def": 55,
-          "spa": 90,
-          "spd": 90,
-          "spe": 35
+          "spa": 100,
+          "spd": 95,
+          "spe": 40
         },
         "evoMethod": "Sun Stone",
         "growthRate": "Medium Slow",
@@ -25033,15 +25639,7 @@
           [
             "bloom"
           ]
-        ],
-        "stats": {
-          "hp": 75,
-          "atk": 65,
-          "def": 55,
-          "spa": 90,
-          "spd": 90,
-          "spe": 40
-        }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -25267,6 +25865,16 @@
         "species": "Swamp Pokémon",
         "height": 1.5,
         "weight": 149.9
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Swampert",
+            "trigger": "Swampertite",
+            "kind": "Mega Evolution",
+            "form": "mega-swampert"
+          }
+        ]
       }
     },
     "name": "Swampert",
@@ -25366,7 +25974,7 @@
             "oblivious"
           ],
           [
-            "hustle"
+            "odor-sleuth"
           ]
         ]
       }
@@ -26305,6 +26913,57 @@
     "debut": 4,
     "art": 454
   },
+  "trapinch": {
+    "gens": {
+      "3": {
+        "types": [
+          "Ground"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 100,
+          "def": 55,
+          "spa": 45,
+          "spd": 45,
+          "spe": 20
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Bug"
+        ],
+        "hatchesAs": "Trapinch",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "arena-trap"
+          ],
+          [
+            "strong-jaw"
+          ]
+        ],
+        "species": "Ant Pit Pokémon",
+        "height": 0.7,
+        "weight": 15
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "arena-trap"
+          ],
+          [
+            "strong-jaw"
+          ],
+          [
+            "ambush"
+          ]
+        ]
+      }
+    },
+    "name": "Trapinch",
+    "dex": 332,
+    "debut": 3,
+    "art": 328
+  },
   "treecko": {
     "gens": {
       "3": {
@@ -27208,6 +27867,15 @@
             "calming-scent"
           ]
         ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Venusaur",
+            "trigger": "Venusaurite",
+            "kind": "Mega Evolution"
+          }
+        ]
       }
     },
     "name": "Venusaur",
@@ -27318,7 +27986,7 @@
         },
         "evoMethod": "Level 21",
         "growthRate": "Medium Slow",
-        "evolvesFrom": "flygon",
+        "evolvesFrom": "trapinch",
         "eggGroups": [
           "Bug"
         ],
@@ -28579,6 +29247,19 @@
         "species": "Mystic Bird Pokémon",
         "height": 1.5,
         "weight": 15
+      },
+      "3": {
+        "abilitySlots": [
+          [
+            "anticipation"
+          ],
+          [
+            "telepathy"
+          ],
+          [
+            "solar-power"
+          ]
+        ]
       },
       "4": {
         "abilitySlots": [

@@ -4,6 +4,11 @@
     "debut": 4,
     "gens": {}
   },
+  "aerilate": {
+    "name": "Aerilate",
+    "debut": 5,
+    "gens": {}
+  },
   "aftermath": {
     "name": "Aftermath",
     "debut": 4,
@@ -25,18 +30,33 @@
   },
   "anger-point": {
     "debut": 3,
-    "gens": {},
+    "gens": {
+      "3": {
+        "flavor": "Maximizes the Pokémon's Attack stat upon taking a critical hit.",
+        "effect": "Raises the Pokémon's Attack stat six stages after being hit by a critical hit."
+      }
+    },
     "name": "Anger Point"
   },
   "anticipation": {
     "name": "Anticipation",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Senses the foe's dangerous moves.",
+        "effect": "Raises the Pokémon's Evasion by 20% against super-effective moves."
+      }
+    }
   },
   "arena-trap": {
     "name": "Arena Trap",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents Pokémon from escaping in Sandy Terrain.",
+        "effect": "Creates Sand Tomb when in Sandy Terrain."
+      }
+    }
   },
   "aura-sense": {
     "name": "Aura Sense",
@@ -54,7 +74,9 @@
     "gens": {
       "3": {
         "flavor": "The Pokémon is protected from critical hits",
-        "effect": "None of the attacks on the user will be critical hits. The user always takes the lowest possible damage roll from attacks."
+        "effect": "None of the attacks on the Pokémon will be critical hits. The Pokémon always takes the lowest possible damage roll from attacks.",
+        "noCrit": true,
+        "minRoll": true
       }
     }
   },
@@ -85,22 +107,45 @@
   "black-hole": {
     "name": "Black Hole",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon draws in all non-damaging moves to heal itself.",
+        "effect": "Forces all single-target status moves to target this Pokémon. When hit by the move, it has no effect and heals the Pokémon by 1/8 of its max HP."
+      }
+    }
   },
   "blaze": {
     "name": "Blaze",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Powers up Fire-type moves in a pinch.",
+        "effect": "Raises the power of the Pokémon's Fire-type moves by 50% when its HP is below 1/3 of its max HP.",
+        "typeBoosts": {
+          "Fire": 1.5
+        },
+        "typeBoostIf": {
+          "k": "hp",
+          "frac": "1/3"
+        }
+      }
+    }
   },
   "bloom": {
     "name": "Bloom",
     "debut": 3,
     "gens": {
       "3": {
-        "boostStat": "Sp. Atk",
-        "boostMult": 2,
         "statMults": {
-          "spa": 2
+          "spa": 1.5
+        },
+        "flavor": "Boosts the Pokémon's Special Attack in Harsh Sunlight.",
+        "effect": "Raises the Pokémon's Special Attack by 50% in Harsh Sunlight.",
+        "boostIf": {
+          "k": "field",
+          "ids": [
+            "harsh-sunlight"
+          ]
         }
       }
     }
@@ -113,17 +158,41 @@
   "cacophony": {
     "name": "Cacophony",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the power of the Pokémon's sound moves.",
+        "effect": "The Pokémon's sound-based moves are boosted by 30% and damage taken from sound-based moves is halved.",
+        "moveBoosts": {
+          "Sound": 1.3
+        },
+        "qualTaken": {
+          "Sound": 0.5
+        }
+      }
+    }
   },
   "calming-scent": {
     "debut": 3,
-    "gens": {},
+    "gens": {
+      "3": {
+        "flavor": "Lowers the Attack stat of all Pokémon in battle when in Harsh Sunlight.",
+        "effect": "Lowers the Attack of all Pokémon by one stage."
+      },
+      "4": {
+        "effect": "Lowers the Attack of all Pokémon by one stage. If the user uses Sweet Scent, the Attack of all Pokémon is lowered by one stage."
+      }
+    },
     "name": "Calming Scent"
   },
   "camouflage": {
     "name": "Camouflage",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon changes type with the terrain.",
+        "effect": "Causes the Pokémon to change types into the corresponding terrain."
+      }
+    }
   },
   "castle-wall": {
     "name": "Castle Wall",
@@ -152,10 +221,16 @@
     "debut": 3,
     "gens": {
       "3": {
-        "boostStat": "Speed",
-        "boostMult": 2,
         "statMults": {
           "spe": 1.5
+        },
+        "flavor": "Boosts the Pokémon's Speed in Harsh Sunlight.",
+        "effect": "Raises the Pokémon's Speed by 50% in Harsh Sunlight.",
+        "boostIf": {
+          "k": "field",
+          "ids": [
+            "harsh-sunlight"
+          ]
         }
       }
     }
@@ -163,12 +238,23 @@
   "clear-body": {
     "name": "Clear Body",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon's stats from being lowered.",
+        "effect": "Other Pokémon cannot lower the Pokémon's stats."
+      }
+    }
   },
   "cloud-nine": {
     "name": "Cloud Nine",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Negates weather effects.",
+        "effect": "Suppresses all effects made from weather, including move power increases, end-of-turn damage, relevant abilities, and so on.",
+        "noWeather": true
+      }
+    }
   },
   "clunky-pincer": {
     "name": "Clunky Pincer",
@@ -184,12 +270,22 @@
   "competitive": {
     "name": "Competitive",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the Pokémon's Special Attack stat when a stat is lowered.",
+        "effect": "Raises the Pokémon's Special Attack stat by one stage when any stat is lowered."
+      }
+    }
   },
   "compound-eyes": {
     "name": "Compound Eyes",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon's Accuracy is boosted and cannot be lowered.",
+        "effect": "Raises the Pokémon's Accuracy by 30% and prevents it from being lowered by another Pokémon."
+      }
+    }
   },
   "conflagrate": {
     "name": "Conflagrate",
@@ -199,7 +295,13 @@
   "conniving": {
     "name": "Conniving",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "effect": "The Pokémon's moves deal 50% damage to a target with a major status condition.",
+        "flavor": "The Pokémon deals more damage to a target with a status condition.",
+        "vsStatus": 1.5
+      }
+    }
   },
   "crushing-grip": {
     "name": "Crushing Grip",
@@ -214,14 +316,34 @@
   "cute-charm": {
     "name": "Cute Charm",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon may cause infatuation.",
+        "effect": "The Pokémon has a 30% chance to infatuate the attacker upon contact.",
+        "induces": [
+          {
+            "e": "infatuation",
+            "how": "30% chance when hit by a contact move"
+          }
+        ]
+      }
+    }
   },
   "damp": {
     "debut": 3,
     "gens": {
       "3": {
         "flavor": "Halves the damage taken from moves that make direct contact, but doubles that of Electric-type moves",
-        "effect": "Damp reduces damage from contact moves by 50%, but Electric-type moves do double damage. Electric-type moves that make contact also do double damage."
+        "effect": "Damp reduces damage from contact moves by 50%, but Electric-type moves do double damage. Electric-type moves that make contact also do double damage.",
+        "typeMults": {
+          "Electric": 2
+        },
+        "qualTaken": {
+          "Contact": 0.5
+        },
+        "qualTakenExcept": [
+          "Electric"
+        ]
       }
     },
     "name": "Damp"
@@ -229,17 +351,33 @@
   "deep-scales": {
     "name": "Deep Scales",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Reduces the damage the Pokémon takes from attacks.",
+        "effect": "Reduces the damage the Pokémon takes from non-super effective moves by 25%.",
+        "notSeTaken": 0.75
+      }
+    }
   },
   "defiant": {
     "name": "Defiant",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the Pokémon's Attack stat when a stat is lowered.",
+        "effect": "Raises the Pokémon's Attack stat by one stage when any stat is lowered."
+      }
+    }
   },
   "delay": {
     "name": "Delay",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon takes damage at the end of the turn.",
+        "effect": "All damage the Pokémon takes is delayed until the end of the turn, the Pokémon then takes all the damage at once."
+      }
+    }
   },
   "devour": {
     "name": "Devour",
@@ -249,12 +387,33 @@
   "director": {
     "name": "Director",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon leads an ally Volbeat, making it stronger.",
+        "effect": "The Pokémon cannot battle but sharply raises all of an ally Volbeat's stats. The Pokémon will not be able to battle until the Volbeat faints or switches out of battle.",
+        "statMults": {
+          "atk": 1.5,
+          "def": 1.5,
+          "spa": 1.5,
+          "spd": 1.5,
+          "spe": 1.5
+        },
+        "appliesTo": [
+          "volbeat"
+        ]
+      }
+    }
   },
   "down-to-earth": {
     "name": "Down to Earth",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Negates terrain effects.",
+        "effect": "Suppresses all effects made from terrain, including move power increases, end-of-turn damage, relevant abilities, and so on.",
+        "noTerrain": true
+      }
+    }
   },
   "download": {
     "name": "Download",
@@ -274,12 +433,34 @@
   "drizzle": {
     "name": "Drizzle",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons Heavy Rain.",
+        "effect": "When the Pokémon enters battle, it starts Heavy Rain that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different weather-inducing ability they are both negated and the weather is neutral.",
+        "induces": [
+          {
+            "e": "heavy-rain",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "drought": {
     "name": "Drought",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "effect": "When the Pokémon enters battle, it starts Harsh Sunlight that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different weather-inducing ability they are both negated and the weather is neutral.",
+        "flavor": "The Pokémon summons Harsh Sunlight.",
+        "induces": [
+          {
+            "e": "harsh-sunlight",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "dry-skin": {
     "name": "Dry Skin",
@@ -291,36 +472,94 @@
     "debut": 3,
     "gens": {
       "3": {
-        "immuneTo": "Ground"
+        "flavor": "Restores HP when hit by certain Ground-type moves.",
+        "effect": "Restores HP when hit by Mud-Slap and Mud Shot."
       }
     }
   },
   "effect-spore": {
     "name": "Effect Spore",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon may cause paralysis, poison, or drowsiness.",
+        "effect": "30% chance that the attacker will become either paralyzed, poisoned, or drowsy, with a 10% probability of each.",
+        "induces": [
+          {
+            "e": "paralysis",
+            "how": "10% chance when hit by an attack"
+          },
+          {
+            "e": "poison",
+            "how": "10% chance when hit by an attack"
+          },
+          {
+            "e": "drowsy",
+            "how": "10% chance when hit by an attack"
+          }
+        ]
+      }
+    }
   },
   "electric-surge": {
     "name": "Electric Surge",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons an Electric Terrain.",
+        "effect": "When the Pokémon enters battle, it starts Electric Terrain that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different terrain-inducing ability they are both negated and the terrain is neutral.",
+        "induces": [
+          {
+            "e": "electric-terrain",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "ferry": {
     "name": "Ferry",
     "debut": 3,
     "gens": {
       "3": {
-        "effect": "Slower allies use the user's Speed in Watery Terrain. Ferry also raises the user's Speed by 50% in Watery Terrain.",
+        "effect": "Slower allies use the Pokémon's Speed in Watery Terrain. Ferry also raises the Pokémon's Speed by 50% in Watery Terrain.",
         "statMults": {
           "spe": 1.5
+        },
+        "flavor": "The Pokémon helps its allies in Watery Terrain.",
+        "boostIf": {
+          "k": "field",
+          "ids": [
+            "watery-terrain"
+          ]
         }
+      }
+    }
+  },
+  "fiery-revenge": {
+    "name": "Fiery Revenge",
+    "debut": 5,
+    "gens": {
+      "5": {
+        "effect": "When the bearer of Fiery Revenge is hit by an attack, the attacker is burned"
       }
     }
   },
   "fiery-surge": {
     "name": "Fiery Surge",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons a Fiery Terrain.",
+        "effect": "When the Pokémon enters battle, it starts Fiery Terrain that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different terrain-inducing ability they are both negated and the terrain is neutral.",
+        "induces": [
+          {
+            "e": "fiery-terrain",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "filter": {
     "name": "Filter",
@@ -330,7 +569,18 @@
   "flame-body": {
     "name": "Flame Body",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon may burn the attacker.",
+        "effect": "The Pokémon has a 30% chance to burn the attacker upon contact.",
+        "induces": [
+          {
+            "e": "burn",
+            "how": "30% chance when hit by a contact move"
+          }
+        ]
+      }
+    }
   },
   "flare-boost": {
     "name": "Flare Boost",
@@ -342,7 +592,18 @@
     "debut": 3,
     "gens": {
       "3": {
-        "immuneTo": "Fire"
+        "flavor": "The Pokémon draws in all Fire-type moves to power up its Fire-type moves.",
+        "effect": "Forces all single-target Fire-type moves to target this Pokémon. When hit by the move, it deals no damage and raises the power of the Pokémon's Fire-type moves by 50%.",
+        "typeMults": {
+          "Fire": 0
+        },
+        "typeBoosts": {
+          "Fire": 1.5
+        },
+        "typeBoostIf": {
+          "k": "hitBy",
+          "type": "Fire"
+        }
       }
     }
   },
@@ -371,7 +632,12 @@
   "flower-guard": {
     "name": "Flower Guard",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Reduces damage done to ally Grass-type Pokémon.",
+        "effect": "Reduces damage done to ally Grass-type by 30%."
+      }
+    }
   },
   "flower-surge": {
     "name": "Flower Surge",
@@ -381,17 +647,42 @@
   "fluffy": {
     "name": "Fluffy",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Reduces damage taken from contact and Ice-type moves, but doubles damage taken from Fire-type moves.",
+        "effect": "Contact moves and Ice-type moves deal half damage to this Pokémon, but Fire-type moves deal double damage.",
+        "typeMults": {
+          "Ice": 0.5,
+          "Fire": 2
+        },
+        "qualTaken": {
+          "Contact": 0.5
+        },
+        "qualTakenExcept": [
+          "Fire"
+        ]
+      }
+    }
   },
   "forecast": {
     "name": "Forecast",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon changes with the weather.",
+        "effect": "Causes Castform to transform into the corresponding weather."
+      }
+    }
   },
   "forewarn": {
     "name": "Forewarn",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Determines the foe's strongest move.",
+        "effect": "When the Pokémon enters battle, it reveals the opposing Pokémon’s move with the highest base power. In a double battle, it reveals one move from each opposing Pokémon. If moves tie, one is chosen at random."
+      }
+    }
   },
   "friend-guard": {
     "name": "Friend Guard",
@@ -430,12 +721,28 @@
   "gluttony": {
     "name": "Gluttony",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon eats berries early.",
+        "effect": "Doubles the max HP% at which the Pokémon can eat its berry."
+      }
+    }
   },
   "grassy-surge": {
     "name": "Grassy Surge",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons a Grassy Terrain.",
+        "effect": "When the Pokémon enters battle, it starts Grassy Terrain that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different terrain-inducing ability they are both negated and the terrain is neutral.",
+        "induces": [
+          {
+            "e": "grassy-terrain",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "guard-dog": {
     "name": "Guard Dog",
@@ -449,24 +756,45 @@
       "3": {
         "statMults": {
           "atk": 1.5
-        }
+        },
+        "flavor": "Raises the Pokémon's Attack if there is a status problem.",
+        "effect": "Raises the Pokémon's Attack by 50% if inflicted by a major status condition.",
+        "boostIf": {
+          "k": "status"
+        },
+        "keepsDamage": true
       }
     }
   },
   "harvest": {
     "name": "Harvest",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "May create another Berry after one is used.",
+        "effect": "If the Pokémon has used a Berry, there is a 50% chance of it being restored at the end of each turn. Harvest will always activate in Harsh Sunlight."
+      }
+    }
   },
   "headache": {
     "name": "Headache",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Every three turns the Pokémon unleashes a strong attack.",
+        "effect": "Every third turn, at the end of the turn, the Pokémon unleashes a 120 base power, typically attack into a random enemy."
+      }
+    }
   },
   "healer": {
     "name": "Healer",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon may heal its ally's status problems.",
+        "effect": "The Pokémon has a 50% chance to heal its ally's status condition at the end of every turn."
+      }
+    }
   },
   "heatproof": {
     "name": "Heatproof",
@@ -476,7 +804,12 @@
   "hibernate": {
     "name": "Hibernate",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon sleeps longer but heals HP while asleep.",
+        "effect": "The Pokémon sleeps twice as long, ranging from 4-6 turns, but heals 1/8 of its max HP every turn."
+      }
+    }
   },
   "honey-gather": {
     "name": "Honey Gather",
@@ -490,7 +823,9 @@
       "3": {
         "statMults": {
           "atk": 2
-        }
+        },
+        "flavor": "Raises the Pokémon's Attack.",
+        "effect": "Doubles the Pokémon Attack stat."
       }
     }
   },
@@ -501,44 +836,102 @@
       "3": {
         "statMults": {
           "atk": 1.3
-        }
+        },
+        "flavor": "Boosts the Pokémon's Attack, but lowers Accuracy.",
+        "effect": "Increases the Pokémon's Attack by 30% but lowers Accuracy of all Physical attacks by 20%."
       }
     }
   },
   "hydration": {
     "name": "Hydration",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Heals status problems if it is raining.",
+        "effect": "In Heavy Rain or water-based terrains the Pokémon will cure itself of any status conditions at the end of each turn."
+      }
+    }
   },
   "hyper-cutter": {
     "name": "Hyper Cutter",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon's Attack stat from being lowered.",
+        "effect": "The Pokémon's Attack stat cannot be lowered by another Pokémon. Ensures all Physical attacks will do the highest damage roll possible.",
+        "maxRoll": [
+          "Physical"
+        ]
+      }
+    }
   },
   "hypnotic": {
     "debut": 3,
-    "gens": {},
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon may cause foes to become drowsy.",
+        "effect": "After every turn, every opponent has a 10% chance to become Drowsy.",
+        "induces": [
+          {
+            "e": "drowsy",
+            "how": "10% chance every turn"
+          }
+        ]
+      }
+    },
     "name": "Hypnotic"
   },
   "ice-body": {
     "name": "Ice Body",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon may give the attacker Frostbite.",
+        "effect": "The Pokémon has a 30% chance to give the attacker frostbite upon contact.",
+        "induces": [
+          {
+            "e": "frostbite",
+            "how": "30% chance when hit by a contact move"
+          }
+        ]
+      }
+    }
   },
   "icy-surge": {
     "name": "Icy Surge",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons an Icy Terrain.",
+        "effect": "When the Pokémon enters battle, it starts Icy Terrain that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different terrain-inducing ability they are both negated and the terrain is neutral.",
+        "induces": [
+          {
+            "e": "icy-terrain",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "illuminate": {
     "name": "Illuminate",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Raises the Accuracy of all Pokémon and prevents it from being lowered.",
+        "effect": "Raises the Accuracy of all Pokémon by 10% and prevents it from being lowered."
+      }
+    }
   },
   "immunity": {
     "name": "Immunity",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon from getting poisoned.",
+        "effect": "The Pokémon cannot be poisoned."
+      }
+    }
   },
   "impenetrable": {
     "name": "Impenetrable",
@@ -558,42 +951,104 @@
   "inflatable": {
     "name": "Inflatable",
     "debut": 4,
-    "gens": {}
+    "gens": {
+      "4": {
+        "blocksMoves": [
+          "Wind"
+        ]
+      }
+    }
   },
   "inner-core": {
     "name": "Inner Core",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon changes when its HP becomes half or less.",
+        "effect": "Causes Lunatone or Solrock to transform into their Inner Core form when it drops to 50% or lower."
+      }
+    }
   },
   "inner-focus": {
     "name": "Inner Focus",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon is prevented from flinching.",
+        "effect": "The Pokémon cannot flinch."
+      }
+    }
   },
   "insomnia": {
     "name": "Insomnia",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon from becoming drowsy or falling asleep.",
+        "effect": "The Pokémon is immune to the Drowsy and Sleep status conditions."
+      }
+    }
+  },
+  "interceptor": {
+    "name": "Interceptor",
+    "debut": 5,
+    "gens": {
+      "5": {
+        "effect": "Interceptor reduces damage taken by Special Attacks by 30%.",
+        "statMults": {
+          "spd": 1.3
+        }
+      }
+    }
   },
   "intimidate": {
     "name": "Intimidate",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Lowers the foe's Attack stat when in battle.",
+        "effect": "The Pokémon lowers the Attack stat of all opponents by one stage when entering battle, the effect is removed when the Pokémon is removed from battle."
+      }
+    }
   },
   "iron-barbs": {
     "name": "Iron Barbs",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon inflicts damage.",
+        "effect": "Contact with the Pokémon deals 1/16 of the attacker's max HP."
+      },
+      "4": {
+        "effect": "Contact with the Pokémon deals 1/8 of the attacker's max HP."
+      }
+    }
   },
   "iron-fists": {
     "name": "Iron Fists",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the power of the Pokémon's punching moves.",
+        "effect": "The Pokémon's punching moves are boosted by 30%.",
+        "moveBoosts": {
+          "Punching": 1.3
+        }
+      }
+    }
   },
   "iron-legs": {
     "name": "Iron Legs",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the power of the Pokémon's kicking moves.",
+        "effect": "The Pokémon's kicking moves are boosted by 30%.",
+        "moveBoosts": {
+          "Kicking": 1.3
+        }
+      }
+    }
   },
   "jetstream": {
     "name": "Jetstream",
@@ -603,7 +1058,12 @@
   "keen-eye": {
     "name": "Keen Eye",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon's Accuracy is boosted and cannot be lowered.",
+        "effect": "Raises the Pokémon's Accuracy by 30% and prevents it from being lowered by another Pokémon."
+      }
+    }
   },
   "last-respects": {
     "name": "Last Respects",
@@ -615,7 +1075,15 @@
     "debut": 3,
     "gens": {
       "3": {
-        "immuneTo": "Ground"
+        "flavor": "Not hit by Ground-type attacks.",
+        "effect": "Levitate causes the Pokémon to be \"raised\". Raised Pokémon are not affected by Ground-type attacks, entry hazards, certain effects of Terrain, nor Arena Trap.",
+        "typeMults": {
+          "Ground": 0
+        },
+        "airborne": true
+      },
+      "4": {
+        "flavor": "Gives immunity to certain Ground-type moves and battle effects."
       }
     }
   },
@@ -636,17 +1104,42 @@
   "lightning-rod": {
     "name": "Lightning Rod",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon draws in all Electric-type moves to power up its Electric-type moves.",
+        "typeMults": {
+          "Electric": 0
+        },
+        "effect": "Forces all single-target Electric-type moves to target this Pokémon. When hit by the move, it deals no damage and raises the power of the Pokémon's Electric-type moves by 50%.",
+        "typeBoosts": {
+          "Electric": 1.5
+        },
+        "typeBoostIf": {
+          "k": "hitBy",
+          "type": "Electric"
+        }
+      }
+    }
   },
   "limber": {
     "name": "Limber",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Protects the Pokémon from paralysis.",
+        "effect": "The Pokémon is immune to paralysis."
+      }
+    }
   },
   "liquid-ooze": {
     "name": "Liquid Ooze",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Damages any attacker that uses a draining move.",
+        "effect": "The attacker is damaged the equivalent they would've healed from the draining move."
+      }
+    }
   },
   "magic-guard": {
     "name": "Magic Guard",
@@ -654,14 +1147,25 @@
     "gens": {
       "3": {
         "flavor": "The Pokémon only takes damage from attacks.",
-        "effect": "Magic Guard protects the Pokémon from indirect damage."
+        "effect": "Protects the Pokémon from indirect damage."
       }
     }
   },
   "magma-armor": {
     "name": "Magma Armor",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Lowers the power of Water-type attacks done to this Pokémon.",
+        "effect": "Water-type moves deal half damage to this Pokémon, and its Fire-type moves have 50% more power.",
+        "typeMults": {
+          "Water": 0.5
+        },
+        "typeBoosts": {
+          "Fire": 1.5
+        }
+      }
+    }
   },
   "magnet-pull": {
     "name": "Magnet Pull",
@@ -673,13 +1177,34 @@
     "debut": 3,
     "gens": {
       "3": {
-        "immuneTo": "Ground"
+        "flavor": "Not hit by Ground-type attacks.",
+        "typeMults": {
+          "Ground": 0
+        },
+        "effect": "Magnet Rise causes the Pokémon to be \"raised\". Raised Pokémon are not affected by Ground-type attacks, entry hazards, certain effects of Terrain, nor Arena Trap.",
+        "airborne": true
       }
     }
   },
   "marvel-scale": {
     "name": "Marvel Scale",
     "debut": 3,
+    "gens": {
+      "3": {
+        "flavor": "Raises the Pokémon's Defense if there is a status problem.",
+        "effect": "Raises the Pokémon's Defense by 50% if it has a major status condition.",
+        "statMults": {
+          "def": 1.5
+        },
+        "boostIf": {
+          "k": "status"
+        }
+      }
+    }
+  },
+  "mega-launcher": {
+    "name": "Mega Launcher",
+    "debut": 5,
     "gens": {}
   },
   "mentalize": {
@@ -692,18 +1217,31 @@
     "debut": 4,
     "gens": {
       "4": {
-        "effect": "Merciless makes critical hits deals 2x damage instead of 1.5x"
+        "effect": "Merciless makes critical hits deals 2x damage instead of 1.5x",
+        "critMult": 2
       }
     }
   },
   "minus": {
     "name": "Minus",
-    "debut": 4,
-    "gens": {}
+    "debut": 3,
+    "gens": {
+      "3": {
+        "flavor": "Raises Special Attack if another Pokémon has Plus.",
+        "effect": "Raises the Pokémon's Special Attack by 50% if another Pokémon has Plus.",
+        "statMults": {
+          "spa": 1.5
+        },
+        "boostIf": {
+          "k": "partner",
+          "a": "plus"
+        }
+      }
+    }
   },
   "mold-breaker": {
     "name": "Mold Breaker",
-    "debut": 3,
+    "debut": 4,
     "gens": {}
   },
   "moody": {
@@ -735,24 +1273,43 @@
     "debut": 4,
     "gens": {
       "4": {
-        "effect": "Musclebound turns all of the Pokémon's attacks into physical attacks."
+        "effect": "Musclebound turns all of the Pokémon's attacks into physical attacks.",
+        "allPhysical": true
       }
     }
   },
   "mutation": {
     "name": "Mutation",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon changes depending on how it battles.",
+        "effect": "Deoxys enters battle in its Normal Forme and returns to it when it switches out. Before it uses a move, it changes Forme to match:\n    - Damaging moves: Attack Form\n    - Status moves that target itself: Defense Form\n    - All other status moves: Speed Form"
+      }
+    }
   },
   "natural-cure": {
     "name": "Natural Cure",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "All status problems are healed upon switching out.",
+        "effect": "The Pokémon heals any status problem when switching out."
+      }
+    }
   },
   "neuroforce": {
     "name": "Neuroforce",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Powers up Psychic-type moves.",
+        "effect": "Increases the power of Psychic-type moves used by this Pokémon by 50%.",
+        "typeBoosts": {
+          "Psychic": 1.5
+        }
+      }
+    }
   },
   "nocturnal": {
     "name": "Nocturnal",
@@ -762,12 +1319,34 @@
   "oblivious": {
     "name": "Oblivious",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Protects the Pokémon from mental effects.",
+        "effect": "The Pokémon cannot be affected by any mental effect status, abilities, or moves.",
+        "blocksMoves": [
+          "Mental"
+        ]
+      }
+    }
   },
   "obsfucate": {
     "name": "Obsfucate",
     "debut": 4,
     "gens": {}
+  },
+  "odor-sleuth": {
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon's Accuracy and cannot be lowered. Enables the Pokémon's moves to hit Ghost-type Pokémon.",
+        "effect": "Resets opponent's Evasiveness and allows Normal- and Fighting-type attacks to hit Ghosts.",
+        "ignoreImmune": [
+          "Normal",
+          "Fighting"
+        ]
+      }
+    },
+    "name": "Odor Sleuth",
+    "debut": 3
   },
   "ore-eater": {
     "name": "Ore Eater",
@@ -777,22 +1356,65 @@
   "overcharge": {
     "name": "Overcharge",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts Special Attack but lowers HP in a Thunderstorm.",
+        "effect": "During a Thunderstorm, the Pokémon's Special Attack is increased by 50%, but it also loses 1/8 of its max HP after every turn.",
+        "statMults": {
+          "spa": 1.5
+        },
+        "boostIf": {
+          "k": "field",
+          "ids": [
+            "thunderstorm"
+          ]
+        }
+      }
+    }
   },
   "overcoat": {
     "name": "Overcoat",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Protects the Pokémon from damage from weather.",
+        "effect": "Makes the Pokémon immune to residual damage from weather conditions."
+      },
+      "4": {
+        "flavor": "Protects the Pokémon from damage from weather and powder.",
+        "effect": "Makes the Pokémon immune to residual damage from weather conditions. The Pokémon is also immune to powder and spore moves.",
+        "blocksMoves": [
+          "Powder"
+        ]
+      }
+    }
   },
   "overgrow": {
     "debut": 3,
-    "gens": {},
+    "gens": {
+      "3": {
+        "flavor": "Powers up Grass-type moves in a pinch.",
+        "effect": "Raises the power of the Pokémon's Grass-type moves by 50% when its HP is below 1/3 of its max HP.",
+        "typeBoosts": {
+          "Grass": 1.5
+        },
+        "typeBoostIf": {
+          "k": "hp",
+          "frac": "1/3"
+        }
+      }
+    },
     "name": "Overgrow"
   },
   "own-tempo": {
     "name": "Own Tempo",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon from becoming confused and prevents its Speed stat from being changed.",
+        "effect": "The Pokémon cannot be confused, and its Speed stat cannot be changed by another Pokémon."
+      }
+    }
   },
   "pack-hunter": {
     "name": "Pack Hunter",
@@ -816,7 +1438,12 @@
   "perfect-alloy": {
     "name": "Perfect Alloy",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon only takes damage from attacks.",
+        "effect": "Protects the Pokémon from indirect damage."
+      }
+    }
   },
   "perish-body": {
     "name": "Perish Body",
@@ -826,7 +1453,12 @@
   "phoenix-down": {
     "name": "Phoenix Down",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Upon fainting, the Pokémon will come back.",
+        "effect": "The Pokémon will come back with 50% of its HP after fainting the first time."
+      }
+    }
   },
   "pickpocket": {
     "name": "Pickpocket",
@@ -836,7 +1468,12 @@
   "pickup": {
     "name": "Pickup",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon may pick up items.",
+        "effect": "When another Pokémon uses a single-use held item, the Pokémon will pick the item up and it can be used again."
+      }
+    }
   },
   "piercing-drill": {
     "name": "Piercing Drill",
@@ -856,7 +1493,19 @@
   "plus": {
     "name": "Plus",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "effect": "Raises the Pokémon's Special Attack by 50% if another Pokémon has Minus.",
+        "statMults": {
+          "spa": 1.5
+        },
+        "flavor": "Raises Special Attack if another Pokémon has Minus.",
+        "boostIf": {
+          "k": "partner",
+          "a": "minus"
+        }
+      }
+    }
   },
   "poison-eater": {
     "name": "Poison Eater",
@@ -871,12 +1520,34 @@
   "poison-point": {
     "name": "Poison Point",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon may poison the attacker.",
+        "effect": "The Pokémon has a 30% chance to poison the attacker upon contact.",
+        "induces": [
+          {
+            "e": "poison",
+            "how": "30% chance when hit by a contact move"
+          }
+        ]
+      }
+    }
   },
   "poison-touch": {
     "name": "Poison Touch",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "induces": [
+          {
+            "e": "poison",
+            "how": "30% chance when the Pokémon uses a contact move"
+          }
+        ],
+        "flavor": "The Pokémon may poison the target when making contact.",
+        "effect": "The Pokémon has a 30% chance to poison the target upon making contact."
+      }
+    }
   },
   "pollinator": {
     "name": "Pollinator",
@@ -886,12 +1557,27 @@
   "pressure": {
     "name": "Pressure",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Lowers the foe's Attack and Special Attack when in battle.",
+        "effect": "The Pokémon lowers the Attack and Special Attack of all opponents by 1/3 when entering battle, the effect is removed when the Pokémon is removed from battle.",
+        "foeStatMults": {
+          "atk": 0.6667,
+          "spa": 0.6667
+        }
+      }
+    }
   },
   "primogenesis": {
     "name": "Primogenesis",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Powers up all of the Pokémon's moves.",
+        "effect": "Increases the power of all of the Pokémon's moves by 50%. Doesn't include whatever type the Pokémon is.",
+        "otherTypePower": 1.5
+      }
+    }
   },
   "propeller-tail": {
     "name": "Propeller Tail",
@@ -912,7 +1598,9 @@
       "3": {
         "statMults": {
           "atk": 2
-        }
+        },
+        "flavor": "Raises the Pokémon's Attack and prevents it from being lowered.",
+        "effect": "Doubles the Pokémon Attack stat and prevents it from being lowered by another Pokémon."
       }
     }
   },
@@ -940,7 +1628,12 @@
   "rain-dish": {
     "name": "Rain Dish",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon gradually recovers HP in Heavy Rain.",
+        "effect": "Restores 1/16 of the Pokémon's HP in Heavy Rain after each turn."
+      }
+    }
   },
   "rampage": {
     "name": "Rampage",
@@ -950,12 +1643,35 @@
   "reckless": {
     "name": "Reckless",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the power of the Pokémon's recoil moves.",
+        "effect": "The Pokémon's recoil moves are boosted by 30%.",
+        "moveBoosts": {
+          "Recoil": 1.3
+        }
+      }
+    }
   },
   "reef-refuge": {
     "name": "Reef Refuge",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon swims around an ally Polypolony, making it stronger.",
+        "effect": "The Pokémon cannot battle but sharply raises both of an ally Polypolony's defensive stats, increases the power of its Water-type attacks by 50%, and heals Polypolony by 1/16 of its max HP at the end of every turn. The Pokémon will not be able to battle until Polypolony faints.",
+        "statMults": {
+          "def": 2,
+          "spd": 2
+        },
+        "appliesTo": [
+          "polypolony"
+        ],
+        "typeBoosts": {
+          "Water": 1.5
+        }
+      }
+    }
   },
   "refrigerate": {
     "name": "Refrigerate",
@@ -985,12 +1701,25 @@
   "rock-head": {
     "name": "Rock Head",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Protects the Pokémon from recoil damage.",
+        "effect": "Nullifies recoil damage for the Pokémon."
+      }
+    }
   },
   "rocky-construct": {
     "name": "Rocky Construct",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Restores the Pokémon's HP if hit by a Rock-type move.",
+        "effect": "The Pokémon heals 1/4 of its max HP when hit by a Rock-type move.",
+        "typeMults": {
+          "Rock": 0
+        }
+      }
+    }
   },
   "rototiller": {
     "name": "Rototiller",
@@ -1000,7 +1729,15 @@
   "rough-skin": {
     "name": "Rough Skin",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon inflicts damage.",
+        "effect": "Contact with the Pokémon deals 1/16 of the attacker's max HP."
+      },
+      "4": {
+        "effect": "Contact with the Pokémon deals 1/8 of the attacker's max HP."
+      }
+    }
   },
   "royal-court": {
     "name": "Royal Court",
@@ -1020,7 +1757,15 @@
   "run-away": {
     "name": "Run Away",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Allows the Pokémon to switch out without fail.",
+        "effect": "The Pokémon can always switch out regardless of trapping effects. The Pokémon can also always escape wild Pokémon.",
+        "blocksMoves": [
+          "Trapping"
+        ]
+      }
+    }
   },
   "sand-rush": {
     "name": "Sand Rush",
@@ -1029,6 +1774,14 @@
       "3": {
         "statMults": {
           "spe": 1.5
+        },
+        "flavor": "Boosts the Pokémon's Speed in Sandy Terrain.",
+        "effect": "Increases the Pokémon's Speed by 50% in Sandy Terrain.",
+        "boostIf": {
+          "k": "field",
+          "ids": [
+            "sandy-terrain"
+          ]
         }
       }
     }
@@ -1036,24 +1789,55 @@
   "sand-stream": {
     "name": "Sand Stream",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons Sandstorm.",
+        "effect": "When the Pokémon enters battle, it starts Sandstorm that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different weather-inducing ability they are both negated and the weather is neutral.",
+        "induces": [
+          {
+            "e": "sandstorm",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "sand-veil": {
     "name": "Sand Veil",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the Pokémon's Evasion in Sandstorm or Sandy Terrain.",
+        "effect": "The Pokémon's Evasion increases by 20% in Sandstorm or Sandy Terrain. The effect does not stack. The Pokémon also is immune to Sandstorm damage."
+      }
+    }
   },
   "sandy-surge": {
     "name": "Sandy Surge",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons a Sandy Terrain.",
+        "effect": "When the Pokémon enters battle, it starts Sandy Terrain that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different terrain-inducing ability they are both negated and the terrain is neutral.",
+        "induces": [
+          {
+            "e": "sandy-terrain",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "sap-sipper": {
     "name": "Sap Sipper",
     "debut": 3,
     "gens": {
       "3": {
-        "immuneTo": "Grass"
+        "flavor": "Restores the Pokémon's HP if hit by a Grass-type move.",
+        "typeMults": {
+          "Grass": 0
+        },
+        "effect": "The Pokémon heals 1/4 of its max HP when hit by a Grass-type move."
       }
     }
   },
@@ -1070,7 +1854,18 @@
   "sea-guardian": {
     "name": "Sea Guardian",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon has the strength of the sea.",
+        "effect": "Increases the power of the Pokémon's Water-type moves by 50% and reduces damage the Pokémon takes from Water-type moves by 50%. The Pokémon's Water-type allies take 25% less damage as well.",
+        "typeMults": {
+          "Water": 0.5
+        },
+        "typeBoosts": {
+          "Water": 1.5
+        }
+      }
+    }
   },
   "seed-sower": {
     "name": "Seed Sower",
@@ -1085,12 +1880,22 @@
   "serene-grace": {
     "name": "Serene Grace",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Increases the chance of added effects appearing.",
+        "effect": "Doubles the chance that the Pokémon's moves' secondary effect will occur."
+      }
+    }
   },
   "shadow-tag": {
     "name": "Shadow Tag",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon traps the attacker.",
+        "effect": "Attacking Pokémon cannot escape if they make contact with the target."
+      }
+    }
   },
   "sharp-tail": {
     "name": "Sharp Tail",
@@ -1100,27 +1905,57 @@
   "sharpness": {
     "name": "Sharpness",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the power of the Pokémon's slicing moves.",
+        "effect": "The Pokémon's slicing moves are boosted by 30%.",
+        "moveBoosts": {
+          "Slicing": 1.3
+        }
+      }
+    }
   },
   "sharpshooter": {
     "name": "Sharpshooter",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon's Accuracy is boosted and cannot be lowered.",
+        "effect": "Raises the Pokémon's Accuracy by 30% and prevents it from being lowered by another Pokémon."
+      }
+    }
   },
   "shed-skin": {
     "name": "Shed Skin",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon may heal its own status problems.",
+        "effect": "The Pokémon has a 50% chance of curing itself of a major status at the end of each turn."
+      }
+    }
   },
   "sheer-force": {
     "name": "Sheer Force",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Removes secondary effects to boost power.",
+        "effect": "Boosts the power of moves that have secondary effects by 20% but removes those secondary effects."
+      }
+    }
   },
   "shell-armor": {
     "name": "Shell Armor",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon is protected from critical hits.",
+        "effect": "None of the attacks on the Pokémon will be critical hits. The Pokémon always takes the lowest possible damage roll from attacks.",
+        "noCrit": true,
+        "minRoll": true
+      }
+    }
   },
   "short-circuit": {
     "name": "Short Circuit",
@@ -1129,8 +1964,22 @@
   },
   "side-mounting": {
     "name": "Side-Mounting",
-    "debut": 4,
-    "gens": {}
+    "debut": 3,
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon attaches to an ally Mantine, making it stronger.",
+        "statMults": {
+          "spa": 1.5
+        },
+        "appliesTo": [
+          "mantine"
+        ],
+        "effect": "The Pokémon cannot battle but raises the Special Attack of ally Mantine by one stage, increases the power of its Water-type attacks by 50%, and gives Mantine Sharpshooter and Sniper. The Pokémon will not be able to battle until Mantine faints.",
+        "typeBoosts": {
+          "Water": 1.5
+        }
+      }
+    }
   },
   "simple": {
     "name": "Simple",
@@ -1140,7 +1989,12 @@
   "skill-link": {
     "name": "Skill Link",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Increases the frequency of multi-strike moves.",
+        "effect": "Multi-hit moves that don't miss on accuracy will always hit the max amount of times."
+      }
+    }
   },
   "slow-start": {
     "name": "Slow Start",
@@ -1154,6 +2008,14 @@
       "3": {
         "statMults": {
           "spe": 1.5
+        },
+        "flavor": "Boosts the Pokémon's Speed in Icy Terrain.",
+        "effect": "Raises the Pokémon's Speed by 50% in Icy Terrain.",
+        "boostIf": {
+          "k": "field",
+          "ids": [
+            "icy-terrain"
+          ]
         }
       }
     }
@@ -1166,7 +2028,12 @@
   "sniper": {
     "name": "Sniper",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Raises the chance the Pokémon will land a critical hit.",
+        "effect": "Raises a move's critical hit ratio by one stage."
+      }
+    }
   },
   "snow-cloak": {
     "name": "Snow Cloak",
@@ -1176,7 +2043,18 @@
   "snow-warning": {
     "name": "Snow Warning",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons a Snowstorm.",
+        "effect": "When the Pokémon enters battle, it starts a Snowstorm that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different weather-inducing ability they are both negated and the weather is neutral.",
+        "induces": [
+          {
+            "e": "snowstorm",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "solar-power": {
     "name": "Solar Power",
@@ -1185,6 +2063,14 @@
       "3": {
         "statMults": {
           "spa": 1.5
+        },
+        "flavor": "Boosts Special Attack but lowers HP in Harsh Sunlight.",
+        "effect": "During Harsh Sunlight, the Pokémon's Special Attack is increased by 50%, but it also loses 1/8 of its max HP after every turn.",
+        "boostIf": {
+          "k": "field",
+          "ids": [
+            "harsh-sunlight"
+          ]
         }
       }
     }
@@ -1197,27 +2083,52 @@
   "soul-lantern": {
     "name": "Soul Lantern",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Restores HP when foes faint.",
+        "effect": "The Pokémon restores 1/4 of its max HP if an opponent faints while it's on the field."
+      }
+    }
   },
   "soundproof": {
     "name": "Soundproof",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Protects the Pokémon from sound-based moves.",
+        "effect": "The Pokémon is immune to all sound-based moves, preventing all damage and effects.",
+        "blocksMoves": [
+          "Sound"
+        ]
+      }
+    }
   },
   "speed-boost": {
     "name": "Speed Boost",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon's Speed stat is gradually boosted.",
+        "effect": "Every turn the Pokémon's Speed stat goes up by one stage."
+      }
+    }
   },
   "spicy-scent": {
     "name": "Spicy Scent",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Makes all Pokémon in battle want to fight.",
+        "effect": "Prevents all Pokémon on the field from using Status moves until the Pokémon is removed from battle."
+      }
+    }
   },
   "spin-master": {
     "name": "Spin Master",
-    "debut": 3,
-    "gens": {}
+    "debut": 4,
+    "gens": {
+      "4": {}
+    }
   },
   "stamina": {
     "name": "Stamina",
@@ -1227,12 +2138,29 @@
   "static": {
     "name": "Static",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Contact with the Pokémon may paralyze the attacker.",
+        "effect": "The Pokémon has a 30% chance to paralyze the attacker upon contact.",
+        "induces": [
+          {
+            "e": "paralysis",
+            "how": "30% chance when hit by a contact move"
+          }
+        ]
+      }
+    }
   },
   "steady-wings": {
     "name": "Steady Wings",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon's Speed stat from being lowered.",
+        "effect": "The Pokémon's Speed stat cannot be lowered by another Pokémon. Ensures the Pokémon wins all Speed ties granted another Pokémon doesn't have the exact same Speed while also having Steady Wings.",
+        "winsTies": true
+      }
+    }
   },
   "steam-engine": {
     "name": "Steam Engine",
@@ -1242,17 +2170,38 @@
   "steelworker": {
     "name": "Steelworker",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Powers up Steel-type moves.",
+        "effect": "Increases the power of the Pokémon's Steel-type moves by 50%.",
+        "typeBoosts": {
+          "Steel": 1.5
+        }
+      }
+    }
   },
   "stench": {
     "name": "Stench",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The stench may cause the target flinch.",
+        "effect": "The Pokémon has a 10% chance of causing the target to flinch when attacking with a contact move."
+      },
+      "4": {
+        "effect": "The Pokémon has a 10% chance of causing the target to flinch when attacking with a contact move. If Harsh Sunlight is active, any Pokémon that makes contact receives damage equal to 1/8 of its max HP."
+      }
+    }
   },
   "sticky-hold": {
     "name": "Sticky Hold",
-    "debut": 4,
-    "gens": {}
+    "debut": 3,
+    "gens": {
+      "3": {
+        "flavor": "Protects the Pokémon from item theft.",
+        "effect": "Prevents the Pokémon's held items from being taken or switched."
+      }
+    }
   },
   "storm-drain": {
     "name": "Storm Drain",
@@ -1266,21 +2215,44 @@
   "strong-jaw": {
     "name": "Strong Jaw",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the power of the Pokémon's biting moves.",
+        "effect": "The Pokémon's biting moves are boosted by 30%.",
+        "moveBoosts": {
+          "Biting": 1.3
+        }
+      }
+    }
   },
   "sturdy": {
     "name": "Sturdy",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "effect": "The Pokémon is unaffected by one-hit knockout moves.",
+        "flavor": "Protects the Pokémon from 1-hit KO moves."
+      }
+    }
   },
   "suction-cups": {
     "name": "Suction Cups",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon is immune to moves that force it to switch out.",
+        "effect": "The Pokémon cannot forcibly be switched out."
+      }
+    }
   },
   "sunbathe": {
     "debut": 3,
-    "gens": {},
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon gradually recovers HP in Harsh Sunlight.",
+        "effect": "Restores 1/8 of the Pokémon's HP in Harsh Sunlight, after each turn."
+      }
+    },
     "name": "Sunbathe"
   },
   "super-luck": {
@@ -1291,12 +2263,32 @@
   "supreme-wit": {
     "name": "Supreme Wit",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon's Special Attack stat from being lowered.",
+        "effect": "The Pokémon's Special Attack stat cannot be lowered by another Pokémon. Ensures all Special attacks will do the highest damage roll possible.",
+        "maxRoll": [
+          "Special"
+        ]
+      }
+    }
   },
   "swarm": {
     "name": "Swarm",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Powers up Bug-type moves in a pinch.",
+        "effect": "Raises the power of the Pokémon's Bug-type moves by 50% when its HP is below 1/3 of its max HP.",
+        "typeBoosts": {
+          "Bug": 1.5
+        },
+        "typeBoostIf": {
+          "k": "hp",
+          "frac": "1/3"
+        }
+      }
+    }
   },
   "sweet-dreams": {
     "name": "Sweet Dreams",
@@ -1309,6 +2301,15 @@
       "3": {
         "statMults": {
           "spe": 1.5
+        },
+        "flavor": "Boosts the Pokémon's Speed in water-based terrains.",
+        "effect": "Increases the Pokémon's Speed by 50% in Watery Terrain and Underwater Terrain.",
+        "boostIf": {
+          "k": "field",
+          "ids": [
+            "watery-terrain",
+            "underwater-terrain"
+          ]
         }
       }
     },
@@ -1322,19 +2323,20 @@
   "synchronize": {
     "name": "Synchronize",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Passes on status problems.",
+        "effect": "If the opponent causes a burn, drowsiness, frostbite, paralysis, or poisoning of a Pokémon with Synchronize, the opponent receives the status condition too. Self-inflicted status conditions are not passed on."
+      }
+    }
   },
   "tail-bundle": {
     "name": "Tail Bundle",
     "debut": 3,
     "gens": {
       "3": {
-        "statMults": {
-          "atk": 1.95
-        }
-      },
-      "4": {
-        "statMults": null
+        "flavor": "Allows the Pokémon to use more items.",
+        "effect": "This Pokémon can hold up to three items at once. Holding more than one of the same item doesn’t stack its effect."
       }
     }
   },
@@ -1356,17 +2358,42 @@
   "telepathy": {
     "name": "Telepathy",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon dodges the attacks of its allies.",
+        "effect": "The Pokémon will not take damage from ally attacks, includes moves like Surf and Earthquake."
+      }
+    }
   },
   "thick-fat": {
     "name": "Thick Fat",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "typeMults": {
+          "Fire": 0.5,
+          "Ice": 0.5
+        },
+        "flavor": "Raises resistance to Fire- and Ice-type moves.",
+        "effect": "Reduces damage taken from Fire and Ice-type moves by 50%."
+      }
+    }
   },
   "thunder-warning": {
     "name": "Thunder Warning",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons a Thunderstorm.",
+        "effect": "When the Pokémon enters battle, it starts a Thunderstorm that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different weather-inducing ability they are both negated and the weather is neutral.",
+        "induces": [
+          {
+            "e": "thunderstorm",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "tinted-lens": {
     "name": "Tinted Lens",
@@ -1376,12 +2403,35 @@
   "titan-body": {
     "name": "Titan Body",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon's titanic body has multiple effects.",
+        "effect": "Boosts the power of the Pokémon's same-type moves by 50%, reduces damage taken from super-effective moves by 25%, gives the Pokémon immunity to one-hit knockout moves, prevents stat reduction via another Pokémon, prevents critical hits against the Pokémon, and makes the Pokémon immune to all mental effects.",
+        "blocksMoves": [
+          "Mental"
+        ],
+        "ownTypePower": 1.5,
+        "seTaken": 0.75,
+        "noCrit": true
+      }
+    }
   },
   "torrent": {
     "name": "Torrent",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "effect": "Raises the power of the Pokémon's Water-type moves by 50% when its HP is below 1/3 of its max HP.",
+        "flavor": "Powers up Water-type moves in a pinch.",
+        "typeBoosts": {
+          "Water": 1.5
+        },
+        "typeBoostIf": {
+          "k": "hp",
+          "frac": "1/3"
+        }
+      }
+    }
   },
   "tough-claws": {
     "name": "Tough Claws",
@@ -1391,7 +2441,12 @@
   "trace": {
     "name": "Trace",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon copies a random ability from the foe.",
+        "effect": "The Pokémon copies a random ability from the foe. Some abilities cannot be copied:\n    - p"
+      }
+    }
   },
   "trickster": {
     "name": "Trickster",
@@ -1401,17 +2456,34 @@
   "triple-threat": {
     "name": "Triple Threat",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon's moves hit three times with reduced power.",
+        "effect": "All of this Pokémon’s damaging moves hit three times, and each hit has 1/3 of the move’s power. Each hit counts as a separate attack, with its own chance of a secondary effect and its own triggers. Moves that already hit more than once aren’t affected.",
+        "splitHits": 3
+      }
+    }
   },
   "truant": {
     "name": "Truant",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Moves only every two turns.",
+        "effect": "The Pokémon can only attack every other turn. On the non-attacking turn the Pokémon heals 1/16 of its max HP."
+      }
+    }
   },
   "twin-beat": {
     "name": "Twin Beat",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon's moves hit twin times with reduced power.",
+        "effect": "All of this Pokémon’s damaging moves hit twice, and each hit has 1/2 of the move’s power. Each hit counts as a separate attack, with its own chance of a secondary effect and its own triggers. Moves that already hit more than once aren’t affected.",
+        "splitHits": 2
+      }
+    }
   },
   "unaware": {
     "name": "Unaware",
@@ -1443,7 +2515,12 @@
   "unnerve": {
     "name": "Unnerve",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Lowers the foe's Special Attack stat when in battle.",
+        "effect": "The Pokémon lowers the Special Attack stat of all opponents by one stage when entering battle, the effect is removed when the Pokémon is removed from battle."
+      }
+    }
   },
   "vanguard": {
     "name": "Vanguard",
@@ -1453,11 +2530,21 @@
   "vengeance": {
     "name": "Vengeance",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon puts a curse on the attacker that caused it to faint.",
+        "effect": "When this Pokémon faints from an opponent’s attack, it curses the attacker. The attacker loses 1/4 of its max HP at the end of each turn until it switches out."
+      }
+    }
   },
   "vital-spirit": {
     "debut": 3,
-    "gens": {},
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon from becoming drowsy or falling asleep.",
+        "effect": "The Pokémon is immune to the Drowsy and Sleep status conditions."
+      }
+    },
     "name": "Vital Spirit"
   },
   "volt-absorb": {
@@ -1465,7 +2552,11 @@
     "debut": 3,
     "gens": {
       "3": {
-        "immuneTo": "Electric"
+        "flavor": "Restores the Pokémon's HP if hit by an Electric-type move.",
+        "typeMults": {
+          "Electric": 0
+        },
+        "effect": "The Pokémon heals 1/4 of its max HP when hit by an Electric-type move."
       }
     }
   },
@@ -1484,38 +2575,75 @@
     "debut": 3,
     "gens": {
       "3": {
-        "immuneTo": "Water"
+        "effect": "The Pokémon heals 1/4 of its max HP when hit by a Water-type move.",
+        "typeMults": {
+          "Water": 0
+        },
+        "flavor": "Restores the Pokémon's HP if hit by a Water-type move."
       }
     }
   },
   "water-compaction": {
     "gens": {
       "4": {
-        "effect": "Raises the user's Defense by one stage when it is hit by a Water-type move. Reduces damage taken from Water-type moves by 50%."
+        "effect": "Raises the user's Defense by one stage when it is hit by a Water-type move. Reduces damage taken from Water-type moves by 50%.",
+        "typeMults": {
+          "Water": 0.5
+        }
       }
     },
     "name": "Water Compaction",
     "debut": 4
   },
+  "water-pump": {
+    "name": "Water Pump",
+    "debut": 5,
+    "gens": {
+      "5": {
+        "effect": "Raises the user's Attack and Defense by one stage when it is hit by a Water-type move. Reduces damage taken from Water-type moves by 50%."
+      }
+    }
+  },
   "water-veil": {
     "name": "Water Veil",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Boosts the Pokémon's Evasion in water-based terrains.",
+        "effect": "The Pokémon's Evasion increases by 20% in Watery or Underwater Terrain."
+      }
+    }
   },
   "watery-surge": {
     "name": "Watery Surge",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon summons a Watery Terrain.",
+        "effect": "When the Pokémon enters battle, it starts Watery Terrain that doesn't stop until 5 turns after it is removed from battle. If another Pokémon has a different terrain-inducing ability they are both negated and the terrain is neutral.",
+        "induces": [
+          {
+            "e": "watery-terrain",
+            "how": "On entry, lasts until the Pokémon is removed or an ability clash"
+          }
+        ]
+      }
+    }
   },
   "weak-armor": {
     "name": "Weak Armor",
-    "debut": 3,
+    "debut": 4,
     "gens": {}
   },
   "white-smoke": {
     "name": "White Smoke",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Prevents the Pokémon's stats from being lowered.",
+        "effect": "Other Pokémon cannot lower the Pokémon's stats."
+      }
+    }
   },
   "wicked-power": {
     "name": "Wicked Power",
@@ -1524,21 +2652,43 @@
       "3": {
         "statMults": {
           "spa": 2
-        }
+        },
+        "flavor": "Raises the Pokémon's Special Attack.",
+        "effect": "Doubles the Pokémon Special Attack stat."
       }
     }
   },
   "wind-rider": {
     "name": "Wind Rider",
     "debut": 3,
-    "gens": {}
+    "gens": {
+      "3": {
+        "flavor": "Raises the Pokémon's Speed if hit by a wind-based move.",
+        "effect": "Raises the Pokémon's Speed by one stage when hit by a wind-based move or if Tailwind is active. Gives the Pokémon immunity to wind-based moves.",
+        "blocksMoves": [
+          "Wind"
+        ]
+      }
+    }
   },
   "wobble": {
     "name": "Wobble",
     "debut": 3,
     "gens": {
       "3": {
-        "effect": "Focus Band"
+        "effect": "The Pokémon has a 10% chance to survive on 1 HP when it should have fainted instead.",
+        "flavor": "The Pokémon may survive a knockout hit with 1 HP."
+      }
+    }
+  },
+  "wonder-guard": {
+    "name": "Wonder Guard",
+    "debut": 3,
+    "gens": {
+      "3": {
+        "flavor": "Only super-effective moves will hit.",
+        "effect": "The Pokémon can only be damaged by super-effective attacks. Non-direct means will still damage the Pokémon.",
+        "notSeTaken": 0
       }
     }
   }

@@ -1,6 +1,6 @@
 'use strict';
-const GENS=[1,2,3,4],ROMAN={1:'I',2:'II',3:'III',4:'IV'};
-const COLS=['pokemon','abilities','items','moves','effects','trainers','tms'];
+const GENS=[1,2,3,4,5],ROMAN={1:'I',2:'II',3:'III',4:'IV',5:'V'},MAX_GEN=GENS[GENS.length-1];
+const COLS=['pokemon','abilities','items','moves','effects','trainers','tms','games'];
 /* Trainer encounters belong to an era: a generation plus, when the generation has more than one, a region.
    Remakes put two eras in one generation, like Gen III (Kanto) and Gen III (Hoenn). The era's generation decides
    the battle rules (DVs or EVs, items, abilities). "continues" names the era whose story it carries on, which is
@@ -13,7 +13,7 @@ const tlName=id=>TIMELINES.find(x=>x.id===id)?.name||id;
 const tlOfEra=id=>{const x=ERAS.find(y=>y.id===id);return TIMELINES.some(t=>t.id===x?.timeline)?x.timeline:TIMELINES[0].id};
 const tlOf=e=>tlOfEra(eraOf(e));
 const erasIn=tl=>ERAS.filter(x=>tlOfEra(x.id)===tl);
-let ERAS=[{id:'gen1',timeline:'original',gen:1,region:'Kanto'},{id:'gen2',timeline:'original',gen:2,region:'Johto',continues:'gen1'},{id:'gen3-kanto',timeline:'updated',gen:3,region:'Kanto'},{id:'gen3-hoenn',timeline:'updated',gen:3,region:'Hoenn'},{id:'gen4-johto',timeline:'updated',gen:4,region:'Johto',continues:'gen3-kanto'},{id:'gen4-sinnoh',timeline:'updated',gen:4,region:'Sinnoh'}];
+let ERAS=[{id:'gen1',timeline:'original',gen:1,region:'Kanto'},{id:'gen2',timeline:'original',gen:2,region:'Johto',continues:'gen1'},{id:'gen3-kanto',timeline:'updated',gen:3,region:'Kanto'},{id:'gen3-hoenn',timeline:'updated',gen:3,region:'Hoenn'},{id:'gen4-johto',timeline:'updated',gen:4,region:'Johto',continues:'gen3-kanto'},{id:'gen4-sinnoh',timeline:'updated',gen:4,region:'Sinnoh'},{id:'gen5-unova',timeline:'updated',gen:5,region:'Unova'}];
 const eraGet=id=>ERAS.find(x=>x.id===id);
 const eraForGen=g=>(ERAS.find(x=>x.gen===g)||ERAS[0]).id;
 const eraOf=e=>eraGet(e.era)?e.era:eraForGen(e.gen);
@@ -25,26 +25,30 @@ const SLOT_NAMES=['Ability I','Ability II','Ability III'];
 // From Gen IV a slot can share up to this many abilities, switched outside battle.
 const SLOT_OPTS=3;
 const STAT_MAX=255;
-const NAV=[['dex','National Dex'],['types','Type Chart'],['abilities','Abilities'],['items','Items'],['moves','Moves'],['tms','TMs & HMs'],['mechanics','Battle Mechanics'],['trainers','Trainers'],['cmp','Compare'],['calc','Damage Calc']];
+const NAV=[['dex','National Dex'],['types','Type Chart'],['abilities','Abilities'],['items','Items'],['moves','Moves'],['tms','TMs & HMs'],['mechanics','Battle Mechanics'],['trainers','Trainers'],['games','Games'],['cmp','Compare'],['calc','Damage Calc']];
 const CAT={Physical:'var(--hot)',Special:'var(--cool)',Variable:'linear-gradient(90deg,var(--hot) 50%,var(--cool) 50%)',Status:'var(--stat)'};
 // Before Gen IV there is no per-move physical/special split: a damaging move's type decides it.
 const SPLIT_FROM=4;
 // Variable moves (Hidden Power) can be physical or special depending on the move. The category exists from Gen III.
 const VARIABLE_FROM=3;
 const catsAt=g=>Object.keys(CAT).filter(c=>c!=='Variable'||g>=VARIABLE_FROM);
+// Pre-split categories by type. Gen III swaps Ghost to special and Dark to physical.
 const PHYSICAL_TYPES=['Normal','Fighting','Flying','Poison','Ground','Rock','Bug','Ghost','Steel','Dragon'];
 const SPECIAL_TYPES=['Fire','Water','Grass','Electric','Psychic','Ice','Dark'];
-const typeCat=t=>PHYSICAL_TYPES.includes(t)?'Physical':SPECIAL_TYPES.includes(t)?'Special':'';
+const CAT_SWAP={3:['Ghost','Dark']};
+const physicalTypes=g=>{const w=CAT_SWAP[g]||[];return [...PHYSICAL_TYPES.filter(t=>!w.includes(t)),...SPECIAL_TYPES.filter(t=>w.includes(t))]};
+const specialTypes=g=>{const w=CAT_SWAP[g]||[];return [...SPECIAL_TYPES.filter(t=>!w.includes(t)),...PHYSICAL_TYPES.filter(t=>w.includes(t))]};
+const typeCat=(t,g)=>physicalTypes(g).includes(t)?'Physical':specialTypes(g).includes(t)?'Special':'';
 // A move's data as it applies in gen g, with the category worked out from the type before the split.
-function effMove(m,g){const e=eff(m,g);if(g<SPLIT_FROM&&e.category&&e.category!=='Status'&&!(e.category==='Variable'&&g>=VARIABLE_FROM))e.category=typeCat(e.type)||e.category;return e}
-// Move targets. The double-battle ones only exist from Gen III.
-const TARGETS={user:'The user',single:'One target',foes:'The opposing side',field:'The entire field'};
-const DOUBLES_TARGETS=['foes','field'],CONTACT_FROM=3;
-const targetsAt=g=>Object.keys(TARGETS).filter(k=>g>=3||!DOUBLES_TARGETS.includes(k));
+function effMove(m,g){const e=eff(m,g);if(g<SPLIT_FROM&&e.category&&e.category!=='Status'&&!(e.category==='Variable'&&g>=VARIABLE_FROM))e.category=typeCat(e.type,g)||e.category;return e}
+// Move targets and the generation each first appears in. The entire field (user and target) starts in Gen II for Perish Song; the opposing side, the user's side and all other Pokémon are double-battle targets from Gen III.
+const TARGETS={user:'The user',single:'One target',foes:'The opposing side',allies:"The user's side",others:'All other Pokémon',field:'The entire field'};
+const TARGET_FROM={foes:3,allies:3,others:3,field:2},CONTACT_FROM=3;
+const targetsAt=g=>Object.keys(TARGETS).filter(k=>g>=(TARGET_FROM[k]||1));
 const prioText=p=>p==null||p===''?'':p>0?'+'+p:String(p);
 const contactText=c=>c===true?'Yes':c===false?'No':'';
-const S={pokemon:{},abilities:{},items:{},moves:{},effects:{},trainers:{},tms:{},chart:null};
-const UI={gen:4,route:'dex',arg:null,q:'',type:'All',cat:'All',group:'All',view:'all',when:'',timeline:'',tgroup:'all',newOnly:false,battleForms:false,sort:'dex',dir:1,msort:'name',mdir:1,sel:null,editChart:false,chartFuture:true,perPage:'all',page:0};
+const S={pokemon:{},abilities:{},items:{},moves:{},effects:{},trainers:{},tms:{},games:{},chart:null};
+const UI={gen:4,route:'dex',arg:null,q:'',type:'All',cat:'All',mq:'All',group:'All',view:'all',when:'',timeline:'',tgroup:'all',newOnly:false,battleForms:false,megaOnly:false,sort:'dex',dir:1,msort:'name',mdir:1,sel:null,editChart:false,chartFuture:true,perPage:'all',page:0};
 const PER_PAGE=[['25','25'],['50','50'],['100','100'],['all','Endless']];
 let canEdit=false,loaded=false,failed=false,bodyFn=null,F=null,timer=0;
 try{const g=+localStorage.getItem('gen');if(GENS.includes(g))UI.gen=g;const pp=localStorage.getItem('perPage');if(PER_PAGE.some(o=>o[0]===pp))UI.perPage=pp;const tg=localStorage.getItem('tgroup');if(['all','timeline','game'].includes(tg))UI.tgroup=tg}catch(e){}
@@ -55,23 +59,49 @@ const clone=o=>JSON.parse(JSON.stringify(o??null));
 const eq=(a,b)=>JSON.stringify(a??null)===JSON.stringify(b??null);
 const blank=v=>v===undefined||v===null||v===''||(Array.isArray(v)&&v.length===0);
 const pad=n=>n==null?'':String(n).padStart(4,'0');
-const dash=v=>blank(v)?'—':esc(v);
+// Text with line breaks or indentation keeps them when shown.
+const dash=v=>blank(v)?'—':typeof v==='string'&&/\n|^[ \t]/.test(v)?`<span class="ptext">${esc(v)}</span>`:esc(v);
 /* A Pokémon can be renamed from a later generation on (gens[g].name); doc.name is the name it debuted with.
    pname gives the name in gen g. rows('pokemon') returns each Pokémon under its name in the generation being viewed. */
 const pname=(v,g=UI.gen)=>{const p=typeof v==='string'?S.pokemon[v]:v;if(!p)return typeof v==='string'?v:'';return eff(p,g).name||p.name||''};
+// Moves can be renamed the same way (gens[g].name), doc.name being the name it debuted with.
+const mname=(v,g=UI.gen)=>{const m=typeof v==='string'?S.moves[v]:v;if(!m)return typeof v==='string'?v:'';return eff(m,g).name||m.name||''};
 // Paradox Pokémon and the like: the descriptive name they had when first found, before getting their actual name.
 const discName=(p,g=UI.gen)=>{const n=eff(p,g).discoveryName;return n&&n!==pname(p,g)?n:''};
-const rows=c=>Object.entries(S[c]).map(([id,d])=>c==='pokemon'?{id,...d,name:pname(d),disc:discName(d)}:{id,...d});
-// Pokémon names are matched in the given generation first, then by debut name, then by any generation's name.
+const rows=c=>Object.entries(S[c]).map(([id,d])=>c==='pokemon'?{id,...d,name:pname(d),disc:discName(d)}:c==='moves'?{id,...d,name:mname(d)}:{id,...d});
+// Pokémon and move names are matched in the given generation first, then by debut name, then by any generation's name.
 const byName=(c,n,g=UI.gen)=>{const t=String(n||'').trim().toLowerCase(),ks=Object.keys(S[c]),is=x=>(x||'').toLowerCase()===t;
-  if(c!=='pokemon')return ks.find(k=>is(S[c][k].name))||null;
-  return ks.find(k=>is(pname(k,g)))||ks.find(k=>is(S.pokemon[k].name))||ks.find(k=>Object.values(S.pokemon[k].gens||{}).some(x=>is(x.name)||is(x.discoveryName)))||null};
-const label=(c,v)=>c==='pokemon'?(S.pokemon[v]?pname(v):v??''):S[c][v]?.name??v??'';
+  if(c!=='pokemon'&&c!=='moves')return ks.find(k=>is(S[c][k].name))||null;
+  const nm=c==='pokemon'?pname:mname;
+  return ks.find(k=>is(nm(k,g)))||ks.find(k=>is(S[c][k].name))||ks.find(k=>Object.values(S[c][k].gens||{}).some(x=>is(x.name)||is(x.discoveryName)))||null};
+const label=(c,v)=>c==='pokemon'?(S.pokemon[v]?pname(v):v??''):c==='moves'?(S.moves[v]?mname(v):v??''):S[c][v]?.name??v??'';
 const ref=(c,t)=>byName(c,t)||String(t||'').trim();
 const slug=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 function newId(c,name){const b=slug(name)||('x'+Date.now().toString(36));let id=b,i=2;while(S[c][id])id=b+'-'+i++;return id}
 function eff(doc,gen){const o={};for(const g of GENS)if(g<=gen&&doc?.gens?.[g])Object.assign(o,doc.gens[g]);return o}
-const changed=(d,gen)=>gen>(d.debut||1)&&!eq(eff(d,gen),eff(d,gen-1));
+/* An ability's defensive type multipliers, e.g. {Fire:.5,Ice:.5} for Thick Fat. The older immuneTo field counts as ×0. */
+const abTypeMults=e=>{const o={...(e?.typeMults||{})};if(e?.immuneTo&&o[e.immuneTo]==null)o[e.immuneTo]=0;return o};
+/* Effects an ability causes, saved as [{e: effect id, how: 'when hit by a contact move (30%)'}]. */
+const effLink=x=>S.effects[x]?`<a href="#e-${esc(x)}">${esc(S.effects[x].name)}</a>`:esc(x);
+/* Move qualifiers (Biting, Punching, Sound...) that abilities can refer to, saved on a move as tags. Contact keeps its own
+   Yes/No field and counts as the Contact qualifier from Gen III. The list is these defaults plus any custom ones on a move. */
+const MOVE_QUALS=['Biting','Punching','Kicking','Slicing','Sound','Pulse','Ballistic','Wind','Dance','Powder','Recoil'];
+const knownQuals=()=>[...new Set([...MOVE_QUALS,...Object.values(S.moves).flatMap(m=>Object.values(m.gens||{}).flatMap(x=>x.tags||[]))])];
+const moveQuals=(e,g)=>[...(g>=CONTACT_FROM&&e.contact===true?['Contact']:[]),...(e.tags||[])];
+// Abilities refer to qualifiers as moveBoosts {qualifier: power multiplier} and blocksMoves [qualifier].
+const abQuals=d=>[...new Set(['Contact',...knownQuals(),...Object.keys(d?.moveBoosts||{}),...(d?.blocksMoves||[])])];
+const abilitiesForMove=(qs,g,type)=>g<3?[]:rows('abilities').filter(a=>(a.debut||3)<=g).map(a=>{const x=eff(a,g),boost=qs.filter(q=>x.moveBoosts?.[q]!=null).map(q=>[q,x.moveBoosts[q]]),block=qs.filter(q=>(x.blocksMoves||[]).includes(q)),tb=type&&x.typeBoosts?.[type]!=null?{t:type,m:x.typeBoosts[type],when:condText(x.typeBoostIf)}:null;return boost.length||block.length||tb?{a,boost,block,tb}:null}).filter(Boolean).sort((p,q)=>p.a.name.localeCompare(q.a.name));
+const qualPill=q=>`<span class="pill">${esc(q)}</span>`;
+const qualChecks=(attr,on)=>`<div class="qualgrid">${on.list.map(q=>`<label class="check"><input type="checkbox" ${attr}="${esc(q)}"${on.has(q)?' checked':''}>${esc(q)}</label>`).join('')}</div>`;
+const checkedQuals=attr=>[...document.querySelectorAll(`#modal-root [${attr}]`)].filter(x=>x.checked).map(x=>x.getAttribute(attr));
+// Flavor text rewrites alone don't count as a change, and neither does contact
+// first appearing in Gen III (it didn't exist before, so nothing changed).
+// Flavor text never counts as a change. Contact and qualifiers (tags) start in Gen III, so setting them there isn't one either.
+const cmpFields=(x,gen)=>{const{flavor,contact,tags,...r}=x||{};return gen>CONTACT_FROM?{...r,...(contact!=null?{contact}:{}),tags:blank(tags)?null:tags}:r};
+/* Moves are compared by the category shown, not the one saved: before the physical/special split the category comes from the
+   type, so Ghost and Dark moves change in Gen III with nothing saved, and a leftover saved category that isn't shown isn't a change. */
+const isMoveDoc=d=>!!d?.id&&S.moves[d.id]?.gens===d.gens;
+const changed=(d,gen)=>{if(gen<=(d.debut||1))return false;const f=isMoveDoc(d)?effMove:eff;return !eq(cmpFields(f(d,gen),gen),cmpFields(f(d,gen-1),gen))};
 function applyGen(doc,gen,patch){
   const before=eff(doc,gen-1),entry=clone(doc.gens?.[gen])||{};
   for(const k of Object.keys(patch)){const v=patch[k];if(eq(v,before[k])||(blank(v)&&blank(before[k])))delete entry[k];else entry[k]=v}
@@ -81,7 +111,10 @@ function applyGen(doc,gen,patch){
 function typeColor(t){const m=(S.chart?.types||[]).find(x=>x.name===t);return /^#[0-9a-f]{6}$/i.test(m?.color||'')?m.color:'#8A94A1'}
 function fgFor(hex){const n=parseInt(hex.slice(1),16),l=[n>>16,n>>8&255,n&255].map(v=>{v/=255;return v<=.03928?v/12.92:((v+.055)/1.055)**2.4});const L=.2126*l[0]+.7152*l[1]+.0722*l[2];return (1.05/(L+.05))>((L+.05)/.0578)?'#FFFFFF':'#10161F'}
 function chipText(t){const c=typeColor(t);return `<span class="chip" style="background:${c};color:${fgFor(c)}">${esc(t)}</span>`}
-function chip(t){const c=typeColor(t);return `<a class="chip" href="${typeHref(t)}" style="background:${c};color:${fgFor(c)}">${esc(t)}</a>`}
+/* Typeless moves (Struggle from Gen II) aren't in the type chart: every matchup is ×1, they never get STAB, and before the
+   physical/special split they keep their saved category (physical). Typeless has no type page, so its chip isn't a link. */
+const TYPELESS='Typeless',TYPELESS_FROM=2;
+function chip(t){if(t===TYPELESS)return chipText(t);const c=typeColor(t);return `<a class="chip" href="${typeHref(t)}" style="background:${c};color:${fgFor(c)}">${esc(t)}</a>`}
 const chips=ts=>(ts||[]).length?`<span class="chips">${ts.map(t=>chip(t)).join('')}</span>`:'<span class="muted">No type set</span>';
 const RAW='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/';
 const artNo=p=>p.art!==undefined?(p.art||null):(p.dex&&p.dex<=493?p.dex:null);
@@ -89,9 +122,9 @@ function pokeArt(p,gen,e){
   if(e.sprite)return['data/sprites/'+e.sprite];
   const a=artNo(p);if(!a)return[];
   // Plain Dex numbers start at the Pokémon's debut gen; forms (422-east, 10013) try the viewed gen first, then later gens.
-  const dexNo=/^\d+$/.test(String(a))&&+a<=493?+a:0,from=dexNo?Math.max(gen,dexNo<=151?1:dexNo<=251?2:dexNo<=386?3:4):Math.min(gen,4);
-  const file={1:`generation-i/red-blue/transparent/${a}.png`,2:`generation-ii/crystal/transparent/${a}.png`,3:`generation-iii/emerald/${a}.png`,4:`generation-iv/platinum/${a}.png`};
-  const out=[];for(let g=from;g<=4;g++)out.push(RAW+'pokemon/versions/'+file[g]);
+  const dexNo=/^\d+$/.test(String(a))&&+a<=649?+a:0,from=dexNo?Math.max(gen,dexNo<=151?1:dexNo<=251?2:dexNo<=386?3:dexNo<=493?4:5):Math.min(gen,MAX_GEN);
+  const file={1:`generation-i/red-blue/transparent/${a}.png`,2:`generation-ii/crystal/transparent/${a}.png`,3:`generation-iii/emerald/${a}.png`,4:`generation-iv/platinum/${a}.png`,5:`generation-v/black-white/${a}.png`};
+  const out=[];for(let g=from;g<=MAX_GEN;g++)out.push(RAW+'pokemon/versions/'+file[g]);
   return[...out,RAW+`pokemon/${a}.png`];
 }
 function tile(name,type,srcs,size){
@@ -103,12 +136,12 @@ const pokeTile=(p,e,g,size)=>tile(pname(p,g),(e.types||[])[0],pokeArt(p,g,e),siz
 const trainerTile=(t,size)=>tile(t.name,null,t.sprite?['data/sprites/'+t.sprite]:[`https://play.pokemonshowdown.com/sprites/trainers/${slug(t.name)}.png`],size);
 const itemIcon=(id)=>S.items[id]||id?`<img class="icon" src="${esc(RAW+'items/'+(S.items[id]?id:slug(id))+'.png')}" alt="" loading="lazy">`:'';
 const pokeLink=(v)=>S.pokemon[v]?`<a href="#p-${esc(v)}">${esc(pname(v))}</a>`:esc(v||'');
-const moveLink=(v)=>S.moves[v]?`<a href="#m-${esc(v)}">${esc(S.moves[v].name)}</a>`:esc(v||'');
+const moveLink=(v)=>S.moves[v]?`<a href="#m-${esc(v)}">${esc(mname(v))}</a>`:esc(v||'');
 
 /* Type chart */
 const typesAt=g=>(S.chart?.types||[]).filter(t=>(t.debut||1)<=g).map(t=>t.name);
 function cell(g,a,d,c=S.chart){const k=a+'|'+d;for(let i=g;i>=1;i--){const m=c?.gens?.[i]?.cells;if(m&&k in m)return m[k]}return 1}
-const mult=m=>m===.5?'½':m===.25?'¼':String(m);
+const mult=m=>m===.5?'½':m===.25?'¼':m===.125?'⅛':String(m);
 
 /* Stats */
 function statsAt(e,g){const s=e.stats||{};return g===1
@@ -121,11 +154,85 @@ function statsAt(e,g){const s=e.stats||{};return g===1
 const statRange=(k,b,g,m=1)=>{if(b==null)return '—';const r=g<=2
   ?(k==='hp'?[2*b+110,2*b+204]:[2*b+5,2*b+99])
   :(k==='hp'?[2*b+110,2*b+215]:[Math.floor((2*b+5)*0.9),Math.floor((2*b+110)*1.1)]);return r.map(x=>Math.floor(x*m)).join(' - ')};
-// Abilities that multiply the user's stats (Huge Power, Solar Power): statMults is {stat key: multiplier}, boostWhen an optional
+/* When an ability's boost applies, saved as boostIf (stat multipliers) or typeBoostIf (power by type):
+   {k:'hp', frac:'1/3'} at or below a share of max HP, {k:'status'} with a major status condition, {k:'field', ids:[effect ids]}
+   in one of these weathers or terrains, {k:'partner', a: ability id} another Pokémon has that ability, {k:'hitBy', type}
+   after being hit by a move of that type. No condition means always. The damage calculator checks these itself where it can. */
+const COND_KINDS=[['','Always'],['hp','HP at or below a share of max HP'],['status','Has a major status condition'],['field','In a weather or terrain'],['partner','Another Pokémon has an ability'],['hitBy','After being hit by a move of a type']];
+// For a move's power multiplier: what the damage calculator checks itself. Not checked means a tick box in the calculator.
+const MOVE_COND_KINDS=[['','Not checked: tick it in the calculator'],['hp','The user’s HP is at or below a share'],['status','The user has a major status condition'],['targetStatus','The target has a major status condition'],['field','In a weather or terrain']];
+const orList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' or '+a[a.length-1];
+const condText=c=>!c?'':c.k==='hp'?`at ${c.frac} HP or less`:c.k==='status'?'with a major status condition':c.k==='targetStatus'?'when the target has a major status condition':c.k==='field'?'in '+orList((c.ids||[]).map(id=>label('effects',id))):c.k==='partner'?`if another Pokémon has ${label('abilities',c.a)}`:c.k==='hitBy'?`after being hit by a ${c.type}-type move`:'';
+const condValue=c=>!c?'':c.k==='hp'?c.frac:c.k==='field'?(c.ids||[]).map(id=>label('effects',id)).join(', '):c.k==='partner'?label('abilities',c.a):c.k==='hitBy'?c.type:'';
+const condFields=(pfx,c,kinds=COND_KINDS,lab='Only when')=>`<div class="fgrid"><label class="ctl">${esc(lab)}<select id="f-${pfx}k">${kinds.map(([k,l])=>`<option value="${k}"${(c?.k||'')===k?' selected':''}>${esc(l)}</option>`).join('')}</select></label>${input(pfx+'v','Which (if needed)',condValue(c),{ph:'1/3 · Harsh Sunlight · Plus · Fire'})}</div><p class="hint">For HP write a share like 1/3. For weather or terrain write one or more names separated by commas. For another Pokémon's ability write its name, and for being hit write a type.</p>`;
+function readCond(pfx){
+  const k=v(pfx+'k'),val=v(pfx+'v').trim();if(!k)return null;
+  if(k==='status'||k==='targetStatus')return {k};
+  if(!val)return {bad:`"${[...COND_KINDS,...MOVE_COND_KINDS].find(x=>x[0]===k)[1]}" needs a value under Which.`};
+  if(k==='hp')return /^\d+\/\d+$/.test(val)?{k,frac:val}:{bad:'Write the HP share as a fraction, like 1/3.'};
+  if(k==='field'){const ids=val.split(/,|\bor\b/).map(x=>x.trim()).filter(Boolean).map(x=>byName('effects',x)||x);const bad=ids.find(id=>!S.effects[id]||!['Weather','Terrain'].includes(eff(S.effects[id],99).group));return bad?{bad:`${bad} isn't a weather or terrain in Battle Mechanics.`}:{k,ids}}
+  if(k==='partner'){const a=byName('abilities',val);return a?{k,a}:{bad:`${val} isn't in your Abilities.`}}
+  if(k==='hitBy'){const t=allTypes().find(x=>x.toLowerCase()===val.toLowerCase());return t?{k,type:t}:{bad:`${val} isn't a type in your chart.`}}
+  return null;
+}
+/* Other battle effects on an ability, for the damage calculator. Flags: keepsDamage (a status condition doesn't lower its damage,
+   Guts), noCrit (attacks on it can't be critical hits), minRoll (it always takes the lowest roll), noWeather / noTerrain (turns
+   weather or terrain off, Cloud Nine), allPhysical (all its attacks are physical), winsTies (wins Speed ties). Numbers:
+   maxRoll [categories its attacks always do the highest roll with], ownTypePower / otherTypePower (power for moves of its own
+   type or not), seTaken / notSeTaken (damage taken from super-effective moves or from the rest; 0 means only super-effective
+   moves hurt it), qualTaken {qualifier: damage taken} with qualTakenExcept [types it doesn't cover], vsStatus (damage against
+   a target with a major status condition), foeStatMults {stat: multiplier} for the opposing Pokémon, splitHits (single-hit
+   moves hit this many times, each with that share of the power), critMult (damage of its critical hits, 1.5 by default
+   from Gen III) and ignoreImmune [types whose moves hit Pokémon immune to them]. */
+const AB_FLAGS=[['keepsDamage','A status condition doesn’t lower its damage (Burn, Frostbite)'],['noCrit','Attacks on it can’t be critical hits'],['minRoll','It always takes the lowest damage roll'],['noWeather','Turns off weather effects'],['noTerrain','Turns off terrain effects'],['allPhysical','All its attacks are physical'],['winsTies','Wins Speed ties']];
+const abList=a=>(a||[]).join(' and ');
+const abExtraLines=e=>{const dl=(t,d)=>`<div><dt>${t}</dt><dd>${d}</dd></div>`,o=[];
+  for(const [k,l] of AB_FLAGS)if(e[k])o.push(dl('In battle',esc(l)));
+  if((e.maxRoll||[]).length)o.push(dl('In battle',`Its ${esc(abList(e.maxRoll).toLowerCase())} attacks always do the highest roll`));
+  if(e.ownTypePower)o.push(dl('Power',`×${e.ownTypePower} for moves of its own type`));
+  if(e.otherTypePower)o.push(dl('Power',`×${e.otherTypePower} for moves not of its type`));
+  if(e.vsStatus)o.push(dl('Power',`×${e.vsStatus} damage against a target with a major status condition`));
+  if(e.critMult)o.push(dl('Power',`Its critical hits do ×${e.critMult}`));
+  if(e.splitHits)o.push(dl('Power',`Single-hit moves hit ${e.splitHits} times at 1/${e.splitHits} power`));
+  if((e.ignoreImmune||[]).length)o.push(dl('Hits through immunity',`<span class="chips">${e.ignoreImmune.map(chip).join('')}</span> moves`));
+  if(e.seTaken!=null)o.push(dl('Damage taken',`×${e.seTaken} from super-effective moves`));
+  if(e.notSeTaken!=null)o.push(dl('Damage taken',e.notSeTaken===0?'Only super-effective moves hurt it':`×${e.notSeTaken} from moves that aren’t super effective`));
+  const qt=Object.entries(e.qualTaken||{});if(qt.length)o.push(dl('Damage taken',`<span class="chips">${qt.map(([q,x])=>`<span class="abimm">${qualPill(q)}<small>×${x}</small></span>`).join('')}</span>${(e.qualTakenExcept||[]).length?` <span class="muted">(not ${e.qualTakenExcept.map(esc).join(' or ')} moves)</span>`:''}`));
+  const fs=Object.entries(e.foeStatMults||{});if(fs.length)o.push(dl('Opposing Pokémon',fs.map(([k,x])=>`${esc((BOOST_STATS.find(b=>b[0]===k)||[,k])[1])} ×${+x.toFixed(3)}`).join(', ')));
+  return o;};
+const typesIn=t=>(t||'').split(',').map(x=>x.trim()).filter(Boolean).map(x=>allTypes().find(y=>y.toLowerCase()===x.toLowerCase())||x);
+const abExtraFields=d=>{const num=(k,l,ph)=>input(k,l,d[k],{type:'number',min:0,step:'any',ph}),quals=[...new Set(['Contact',...abQuals(d)])];
+  return `<fieldset><legend>Other battle effects</legend><p class="hint">Used by the damage calculator. Leave anything that doesn't apply blank.</p>
+  <div class="dcticks" style="margin-bottom:10px">${AB_FLAGS.map(([k,l])=>`<label class="check"><input type="checkbox" id="f-ab-${k}"${d[k]?' checked':''}>${esc(l)}</label>`).join('')}</div>
+  <p class="hint" style="margin:0">Its attacks always do the highest roll when they're:</p><div class="dcticks" style="flex-direction:row;gap:16px;margin-bottom:10px">${['Physical','Special'].map(c=>`<label class="check"><input type="checkbox" data-maxroll="${c}"${(d.maxRoll||[]).includes(c)?' checked':''}>${c}</label>`).join('')}</div>
+  <div class="fgrid">${num('ownTypePower','Power for moves of its own type','1.5')}${num('otherTypePower','Power for moves not of its type','1.5')}${num('vsStatus','Damage against a target with a status condition','1.5')}${num('splitHits','Single-hit moves hit this many times','2')}${num('critMult','Its critical hits do','2 (normally 1.5)')}</div>
+  <div class="fgrid">${num('seTaken','Damage taken from super-effective moves','0.75')}${num('notSeTaken','Damage taken from other moves','0.75, or 0 for Wonder Guard')}${input('ignoreImmune','Its moves of these types hit Pokémon immune to them',(d.ignoreImmune||[]).join(', '),{ph:'Normal, Fighting'})}</div>
+  <p class="hint" style="margin:12px 0 4px">Damage taken from moves with a qualifier (0.5 for half):</p><div class="fnarrow qualnums">${quals.map(q=>`<label class="ctl">${esc(q)}<input type="number" min="0" step="any" data-qt="${esc(q)}" value="${esc(d.qualTaken?.[q]??'')}"></label>`).join('')}</div>
+  ${input('qualTakenExcept','…except moves of these types',(d.qualTakenExcept||[]).join(', '),{ph:'Electric'})}
+  <p class="hint" style="margin:12px 0 4px">Multiplies the opposing Pokémon's stats while it's out (0.6667 to lower by a third):</p><div class="fnarrow">${BOOST_STATS.map(([k,l])=>input('foe-'+k,l,d.foeStatMults?.[k],{type:'number',min:0,step:'any'})).join('')}</div></fieldset>`;};
+function readAbExtra(){
+  const o={};for(const [k] of AB_FLAGS)o[k]=$('f-ab-'+k)?.checked||null;
+  const mr=checkedQuals('data-maxroll');o.maxRoll=mr.length?mr:null;
+  const one=(k,ok)=>{const x=n(k);return x!=null&&ok(x)?x:null};
+  o.ownTypePower=one('ownTypePower',x=>x>0&&x!==1);o.otherTypePower=one('otherTypePower',x=>x>0&&x!==1);o.vsStatus=one('vsStatus',x=>x>0&&x!==1);
+  o.splitHits=one('splitHits',x=>Number.isInteger(x)&&x>1);o.critMult=one('critMult',x=>x>0&&x!==1.5);o.seTaken=one('seTaken',x=>x>=0&&x!==1);o.notSeTaken=one('notSeTaken',x=>x>=0&&x!==1);
+  const ii=typesIn(v('ignoreImmune'));o.ignoreImmune=ii.length?ii:null;
+  const qt={};for(const el of document.querySelectorAll('#modal-root [data-qt]')){const x=el.value.trim()===''?null:Number(el.value);if(x!=null&&x>=0&&x!==1)qt[el.dataset.qt]=x}
+  o.qualTaken=Object.keys(qt).length?qt:null;const qx=typesIn(v('qualTakenExcept'));o.qualTakenExcept=o.qualTaken&&qx.length?qx:null;
+  const fm={};for(const [k] of BOOST_STATS){const x=n('foe-'+k);if(x!=null&&x>0&&x!==1)fm[k]=x}o.foeStatMults=Object.keys(fm).length?fm:null;
+  return o;
+}
+// Abilities that multiply the user's stats (Huge Power, Solar Power): statMults is {stat key: multiplier}, boostIf an optional
 // condition ("in sun"). Gives {a: id, name, when, mults}.
 const BOOST_STATS=[['atk','Attack'],['def','Defense'],['spa','Sp. Atk'],['spd','Sp. Def'],['spe','Speed']];
-const statBoosts=(slots,g)=>g<3?[]:[...new Set((slots||[]).flat())].map(a=>{const x=eff(S.abilities[a]||{},g),mults=Object.fromEntries(Object.entries(x.statMults||{}).filter(([k,m])=>BOOST_STATS.some(s=>s[0]===k)&&m>0&&m!==1));
-  return Object.keys(mults).length?{a,name:label('abilities',a),when:x.boostWhen||'',mults}:null}).filter(Boolean);
+/* appliesTo (optional) lists the Pokémon the multipliers apply to, for an ability that boosts a partner (Illumise's Director
+   boosting Volbeat). Blank means the Pokémon that has it. Passing the Pokémon's id adds abilities that other Pokémon have and
+   that apply to it, marked ext with the Pokémon that have them in from. */
+const appliesTo=(x,id)=>!(x.appliesTo||[]).length||(id!=null&&x.appliesTo.includes(id));
+const statBoosts=(slots,g,id)=>g<3?[]:[...new Set((slots||[]).flat()),...extBoostAbs(slots,g,id)].map(a=>{const x=eff(S.abilities[a]||{},g),ext=!(slots||[]).some(o=>o.includes(a));if(!ext&&!appliesTo(x,id))return null;const mults=Object.fromEntries(Object.entries(x.statMults||{}).filter(([k,m])=>BOOST_STATS.some(s=>s[0]===k)&&m>0&&m!==1));
+  return Object.keys(mults).length?{a,name:label('abilities',a),when:condText(x.boostIf),mults,ext,from:ext?holdersOf(a,g):[]}:null}).filter(Boolean);
+const extBoostAbs=(slots,g,id)=>id==null?[]:Object.keys(S.abilities).filter(a=>!(slots||[]).some(o=>o.includes(a))&&(S.abilities[a].debut||3)<=g&&(eff(S.abilities[a],g).appliesTo||[]).includes(id));
+const holdersOf=(a,g)=>rows('pokemon').filter(p=>(p.debut||1)<=g&&(eff(p,g).abilitySlots||[]).some(o=>o.includes(a))).map(p=>p.id);
 const total=(e,g)=>{const v=statsAt(e,g).map(x=>x[2]);return v.some(x=>x==null)?null:v.reduce((a,b)=>a+b,0)};
 const slotText=(sl)=>(sl||[]).map(o=>o.map(a=>label('abilities',a)).join(' / '));
 
@@ -152,10 +259,21 @@ function pokeChanges(p,g){
 /* Alternate forms (Darmanitan-Zen) are their own records pointing at the base Pokémon with formOf. */
 const baseOf=id=>{const f=S.pokemon[id]?.formOf;return f&&S.pokemon[f]&&f!==id?f:id};
 const isForm=id=>baseOf(id)!==id;
-// How long a form lasts comes from the base Pokémon's form-change entry with the form's name.
-const formKind=(id,g)=>{const b=baseOf(id);if(b===id)return '';const ns=[pname(id,g),S.pokemon[id].name].map(x=>x.toLowerCase());return (eff(S.pokemon[b],g).forms||[]).find(x=>ns.includes((x.name||'').toLowerCase()))?.kind||''};
-// Permanent and reversible forms are listed in the Dex; battle-only forms only when that box is ticked.
-const inDex=(p,g)=>(p.debut||1)<=g&&(!isForm(p.id)||UI.battleForms||formKind(p.id,g)!=='Battle only');
+/* How long a form lasts comes from the base Pokémon's form-change entry for it. The entry points at the form's own
+   record with "form"; older entries without one are matched by the form's name. */
+const formEntry=(id,g)=>{const b=baseOf(id);if(b===id)return null;const fs=eff(S.pokemon[b],g).forms||[],ns=[pname(id,g),S.pokemon[id].name].map(x=>x.toLowerCase());
+  return fs.find(x=>x.form===id)||fs.find(x=>!x.form&&ns.includes((x.name||'').toLowerCase()))||null};
+const formKind=(id,g)=>formEntry(id,g)?.kind||'';
+const MEGA='Mega Evolution';
+// Mega Evolution starts in Gen V. Before that the kind can't be chosen and the Dex has no Mega options.
+const MEGA_FROM=5;
+const isMega=(id,g)=>g>=MEGA_FROM&&formKind(id,g)===MEGA;
+// Megas only last for a battle, so like battle-only forms they are listed in the Dex only when that box is ticked.
+const IN_BATTLE=['Battle only',MEGA];
+const inDex=(p,g)=>(p.debut||1)<=g&&(!isForm(p.id)||UI.battleForms||!IN_BATTLE.includes(formKind(p.id,g)));
+// Form changes that an item (key "item") or a move (key "move") triggers in Gen g.
+const triggersOf=(key,id,g)=>rows('pokemon').filter(p=>(p.debut||1)<=g&&!isForm(p.id)).flatMap(p=>(eff(p,g).forms||[]).filter(x=>x[key]===id).map(x=>({p:p.id,x})));
+const formRef=x=>x.form&&S.pokemon[x.form]?pokeLink(x.form):esc(x.name||'');
 /* Regional variants (Alolan Vulpix) are forms with a "variant" name. Unlike form changes, a variant is its own line:
    it has its own evolution chain and is never switched to from the base Pokémon. */
 const isVariant=id=>isForm(id)&&!!S.pokemon[id]?.variant;
@@ -180,15 +298,17 @@ function fillLists(){
   $('dl-abilities').innerHTML=opt(rows('abilities').map(x=>x.name));
   $('dl-items').innerHTML=opt(rows('items').map(x=>x.name));
   $('dl-moves').innerHTML=opt(rows('moves').map(x=>x.name));
+  $('dl-games').innerHTML=opt(rows('games').flatMap(x=>[x.name,...(x.versions||[]).map(v=>'Pokémon '+v.name)]));
+  $('dl-triggers').innerHTML=opt([...rows('items'),...rows('moves')].map(x=>x.name));
   $('dl-eggs').innerHTML=opt(rows('pokemon').flatMap(p=>GENS.flatMap(g=>p.gens?.[g]?.eggGroups||[])));
   $('dl-itemcats').innerHTML=opt(rows('items').flatMap(i=>GENS.map(g=>i.gens?.[g]?.category)));
   $('dl-groups').innerHTML=opt(['Weather','Terrain','Field','Major','Volatile',...rows('effects').flatMap(e=>GENS.map(g=>e.gens?.[g]?.group))]);
 }
 function renderChrome(){
   const dark=themeNow()==='dark';$('theme').textContent=dark?'Light mode':'Dark mode';$('addmon').hidden=!canEdit;
-  const cur=({p:'dex',m:'moves',a:'abilities',t:'trainers',ty:'types',combos:'types'})[UI.route]||UI.route;
+  const cur=({p:'dex',m:'moves',a:'abilities',e:'mechanics',t:'trainers',g:'games',ty:'types',combos:'types'})[UI.route]||UI.route;
   $('nav').innerHTML=NAV.map(([k,l])=>`<a href="#${k}"${k===cur?' aria-current="page"':''}>${l}</a>`).join('');
-  const allGens=cur==='trainers';
+  const allGens=cur==='trainers'||cur==='games';
   $('genpick').innerHTML=allGens?'<span>All generations</span>':'<span>Generation</span>'+GENS.map(g=>`<button type="button" class="genbtn" data-act="gen" data-v="${g}" aria-pressed="${g===UI.gen}" aria-label="Generation ${ROMAN[g]}">${ROMAN[g]}</button>`).join('');
 }
 function render(){
@@ -219,7 +339,7 @@ const PAGES={
   dex(){
     bodyFn=dexBody;
     return titleBar('National Dex',`Every Pokémon available in Gen ${ROMAN[UI.gen]}, shown with Gen ${ROMAN[UI.gen]} data.`,addBtn('Add Pokémon','new-pokemon'))+
-    `<div class="toolbar">${search('Search')}${typeSelect()}${UI.gen>1?`<label class="check"><input id="newOnly" type="checkbox" data-model="newOnly"${UI.newOnly?' checked':''}>New in Gen ${ROMAN[UI.gen]} only</label>`:''}<label class="check"><input id="battleForms" type="checkbox" data-model="battleForms"${UI.battleForms?' checked':''}>Show battle-only forms</label><label class="ctl push" style="flex:0 1 150px">Pokémon per page<select id="perPage" data-model="perPage">${PER_PAGE.map(([k,l])=>`<option value="${k}"${UI.perPage===k?' selected':''}>${l}</option>`).join('')}</select></label></div><div id="body"></div>`;
+    `<div class="toolbar">${search('Search')}${typeSelect()}${UI.gen>1?`<label class="check"><input id="newOnly" type="checkbox" data-model="newOnly"${UI.newOnly?' checked':''}>New in Gen ${ROMAN[UI.gen]} only</label>`:''}<label class="check"><input id="battleForms" type="checkbox" data-model="battleForms"${UI.battleForms?' checked':''}>Show battle-only forms${UI.gen>=MEGA_FROM?' and Megas':''}</label>${UI.gen>=MEGA_FROM&&(UI.megaOnly||rows('pokemon').some(p=>(p.debut||1)<=UI.gen&&isMega(p.id,UI.gen)))?`<label class="check"><input id="megaOnly" type="checkbox" data-model="megaOnly"${UI.megaOnly?' checked':''}>Megas only</label>`:''}<label class="ctl push" style="flex:0 1 150px">Pokémon per page<select id="perPage" data-model="perPage">${PER_PAGE.map(([k,l])=>`<option value="${k}"${UI.perPage===k?' selected':''}>${l}</option>`).join('')}</select></label></div><div id="body"></div>`;
   },
   types(){
     return titleBar('Type Chart',`Gen ${ROMAN[UI.gen]} matchups. Rows attack and columns defend.`,canEdit?`<div class="btns">${UI.editChart?'<button type="button" class="btn" data-act="add-type">Add type</button>':''}<button type="button" class="btn${UI.editChart?' primary':''}" data-act="edit-chart" aria-pressed="${UI.editChart}">${UI.editChart?'Done editing':'Edit chart'}</button></div>`:'')+chartTabs('types')+chartPage();
@@ -227,15 +347,18 @@ const PAGES={
   combos(){
     return titleBar('Type Combinations',`Every pure and dual typing, and whether any Pokémon has had it from Gen I through Gen ${ROMAN[UI.gen]}.`)+chartTabs('combos')+comboPage();
   },
-  abilities(){bodyFn=abilityBody;return titleBar('Abilities','',addBtn('Add ability','new-abilities'))+`<div class="toolbar">${search('Search')}${viewToggle('All abilities')}</div><div id="body" style="display:flex;flex-direction:column;gap:18px"></div>`},
+  abilities(){bodyFn=abilityBody;return titleBar('Abilities','',addBtn('Add ability','new-abilities'))+`<div class="toolbar">${search('Search')}${UI.gen>=4?`<label class="check"><input id="newOnly" type="checkbox" data-model="newOnly"${UI.newOnly?' checked':''}>New in Gen ${ROMAN[UI.gen]} only</label>`:''}${viewToggle('All abilities')}</div><div id="body" style="display:flex;flex-direction:column;gap:18px"></div>`},
   items(){bodyFn=itemBody;const cats=[...new Set(rows('items').map(i=>eff(i,UI.gen).category).filter(Boolean))].sort();
     return titleBar('Items','',addBtn('Add item','new-items'))+`<div class="toolbar">${search('Search')}<label class="ctl" style="flex:0 1 200px">Category<select id="cat" data-model="cat"><option value="All">All categories</option>${cats.map(c=>`<option${UI.cat===c?' selected':''}>${esc(c)}</option>`).join('')}</select></label>${viewToggle('All items')}</div><div id="body" style="display:flex;flex-direction:column;gap:18px"></div>`},
-  moves(){bodyFn=moveBody;return titleBar('Moves','',addBtn('Add move','new-moves'))+`<div class="toolbar">${search('Search')}${typeSelect()}<label class="ctl" style="flex:0 1 170px">Category<select id="cat" data-model="cat"><option value="All">All categories</option>${catsAt(UI.gen).map(c=>`<option${UI.cat===c?' selected':''}>${c}</option>`).join('')}</select></label>${viewToggle('All moves')}</div><div id="body" style="display:flex;flex-direction:column;gap:18px"></div>`},
+  moves(){bodyFn=moveBody;return titleBar('Moves','',addBtn('Add move','new-moves'))+`<div class="toolbar">${search('Search')}${typeSelect()}<label class="ctl" style="flex:0 1 170px">Category<select id="cat" data-model="cat"><option value="All">All categories</option>${catsAt(UI.gen).map(c=>`<option${UI.cat===c?' selected':''}>${c}</option>`).join('')}</select></label>${UI.gen>=3?`<label class="ctl" style="flex:0 1 170px">Qualifier<select id="mq" data-model="mq"><option value="All">All qualifiers</option>${['Contact',...knownQuals()].map(q=>`<option${UI.mq===q?' selected':''}>${esc(q)}</option>`).join('')}</select></label>`:''}${UI.gen>=2?`<label class="check"><input id="newOnly" type="checkbox" data-model="newOnly"${UI.newOnly?' checked':''}>New in Gen ${ROMAN[UI.gen]} only</label>`:''}${viewToggle('All moves')}</div><div id="body" style="display:flex;flex-direction:column;gap:18px"></div>`},
   mechanics(){return mechanicsPage()},
   trainers(){return trainerList()},
   p(){return pokemonPage(UI.arg)},
   m(){return movePage(UI.arg)},
   a(){return abilityPage(UI.arg)},
+  e(){return effectPage(UI.arg)},
+  g(){return gamePage(UI.arg)},
+  games(){return gamesPage()},
   t(){return trainerPage(UI.arg)},
   ty(){return typePage(UI.arg)},
   cmp(){return comparePage()},
@@ -246,7 +369,7 @@ const PAGES={
 function dexBody(){
   if(!loaded)return loading();
   const g=UI.gen;
-  let list=rows('pokemon').filter(p=>inDex(p,g)).filter(matchQ);
+  let list=rows('pokemon').filter(p=>UI.megaOnly&&g>=MEGA_FROM?(p.debut||1)<=g&&isMega(p.id,g):inDex(p,g)).filter(matchQ);
   if(UI.newOnly&&g>1)list=list.filter(p=>(p.debut||1)===g);
   if(UI.type!=='All')list=list.filter(p=>(eff(p,g).types||[]).includes(UI.type));
   if(!rows('pokemon').length)return emptyMsg('Your Dex is empty. Add your first Pokémon, new or existing, and fill in its typing, stats, abilities, evolution and breeding.','new-pokemon','Add Pokémon');
@@ -265,16 +388,26 @@ function dexBody(){
     return `<tr><td class="mono mid muted">${pad(p.dex)}</td><td class="mid">${pokeTile(p,e,g,40)}</td><td class="mid name"><a href="#p-${esc(p.id)}">${esc(p.name)}</a>${discName(p,g)?`<small class="discsmall">${esc(discName(p,g))}</small>`:''}${changedTag(p)}</td><td class="mid">${chips(e.types)}</td><td class="mid">${g<3?'<span class="muted">—</span>':(slotText(e.abilitySlots).map(esc).join('<br>')||'<span class="muted">Not set</span>')}</td>${st.map(s=>`<td class="num mono mid">${dash(s[2])}</td>`).join('')}<td class="num mono mid name">${dash(total(e,g))}</td></tr>`}).join('')}</tbody></table></div>${pages<2?`<p class="hint">${count} shown</p>`:pager('bottom')}`;
 }
 
+/* A short version of effect text for list pages: indented lines and bullet points (-, *, •, 1.) are details kept for the
+   item's own page, so they're left out here, with a link to the page when something was cut. */
+const isDetailLine=l=>/^[ \t]+\S/.test(l)||/^\s*([-*•◦▪‣–]|\d+[.)])\s/.test(l);
+function shortText(t,href){
+  if(blank(t))return '—';
+  const ls=String(t).split('\n'),keep=ls.filter(l=>!isDetailLine(l)),cut=keep.length<ls.length;
+  if(!cut)return dash(t);
+  const s=keep.join('\n').replace(/\n{3,}/g,'\n\n').trim(),more=`<a href="${href}" class="muted" style="font-size:13px">More on its page</a>`;
+  return s?`${dash(s)} ${more}`:more;
+}
 function abilityBody(){
   if(!loaded)return loading();
   const g=UI.gen;
   if(g<3)return emptyMsg('Abilities arrive in Gen III. Switch to Gen III or IV to see them.');
-  const list=rows('abilities').filter(a=>(a.debut||3)<=g).filter(matchQ).sort((a,b)=>a.name.localeCompare(b.name));
+  const list=rows('abilities').filter(a=>(a.debut||3)<=g&&!(UI.newOnly&&g>=4&&(a.debut||3)!==g)).filter(matchQ).sort((a,b)=>a.name.localeCompare(b.name));
   if(!rows('abilities').length)return emptyMsg('No abilities yet. Add your first one, or type a new ability on a Pokémon and it appears here.','new-abilities','Add ability');
-  if(!list.length)return emptyMsg('No abilities match that search.');
+  if(!list.length)return emptyMsg(UI.newOnly&&g>=4?`No new abilities in Gen ${ROMAN[g]} match.`:'No abilities match that search.');
   const users=a=>rows('pokemon').filter(p=>(p.debut||1)<=g&&(eff(p,g).abilitySlots||[]).some(o=>o.includes(a.id))).sort((x,y)=>(x.dex??0)-(y.dex??0));
   const table=r=>`<div class="box"><table style="min-width:900px"><thead><tr><th>Name</th><th>Flavor text</th><th>Actual effect</th><th>Users</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(a=>{const e=eff(a,g),u=users(a);
-    return `<tr><td class="name"><a href="#a-${esc(a.id)}">${esc(a.name)}</a>${changedTag(a)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}</td><td>${u.map(p=>pokeLink(p.id)).join(', ')||'<span class="muted">None yet</span>'}</td><td class="mono">${ROMAN[a.debut||3]}</td>${editCell('edit-abilities',a.id)}</tr>`}).join('')}</tbody></table></div>`;
+    return `<tr><td class="name"><a href="#a-${esc(a.id)}">${esc(a.name)}</a>${changedTag(a)}</td><td class="flavor">${dash(e.flavor)}</td><td>${shortText(e.effect,'#a-'+esc(a.id))}</td><td>${u.map(p=>pokeLink(p.id)).join(', ')||'<span class="muted">None yet</span>'}</td><td class="mono">${ROMAN[a.debut||3]}</td>${editCell('edit-abilities',a.id)}</tr>`}).join('')}</tbody></table></div>`;
   return grouped(list,table);
 }
 function itemBody(){
@@ -285,7 +418,7 @@ function itemBody(){
   list.sort((a,b)=>a.name.localeCompare(b.name));
   if(!rows('items').length)return emptyMsg('No items yet. Add your first one.','new-items','Add item');
   if(!list.length)return emptyMsg('No items match these filters.');
-  const table=r=>`<div class="box"><table style="min-width:860px"><thead><tr><th>Name</th><th>Category</th><th>Flavor text</th><th>Actual effect</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(i=>{const e=eff(i,g);return `<tr><td class="name"><span class="withicon">${itemIcon(i.id)}${esc(i.name)}</span>${changedTag(i)}</td><td>${dash(e.category)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}</td><td class="mono">${ROMAN[i.debut||1]}</td>${editCell('edit-items',i.id)}</tr>`}).join('')}</tbody></table></div>`;
+  const table=r=>`<div class="box"><table style="min-width:860px"><thead><tr><th>Name</th><th>Category</th><th>Flavor text</th><th>Actual effect</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(i=>{const e=eff(i,g);return `<tr><td class="name"><span class="withicon">${itemIcon(i.id)}${esc(i.name)}</span>${changedTag(i)}</td><td>${dash(e.category)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}${(t=>t.length?`<p class="hint" style="margin:6px 0 0">Form change: ${t.map(({p,x})=>`${pokeLink(p)} into ${formRef(x)}`).join(', ')}</p>`:'')(triggersOf('item',i.id,g))}</td><td class="mono">${ROMAN[i.debut||1]}</td>${editCell('edit-items',i.id)}</tr>`}).join('')}</tbody></table></div>`;
   return grouped(list,table);
 }
 function moveBody(){
@@ -294,6 +427,8 @@ function moveBody(){
   let list=rows('moves').filter(m=>(m.debut||1)<=g).filter(matchQ);
   if(UI.type!=='All')list=list.filter(m=>eff(m,g).type===UI.type);
   if(UI.cat!=='All')list=list.filter(m=>effMove(m,g).category===UI.cat);
+  if(g>=3&&UI.mq&&UI.mq!=='All')list=list.filter(m=>moveQuals(effMove(m,g),g).includes(UI.mq));
+  if(UI.newOnly&&g>=2)list=list.filter(m=>(m.debut||1)===g);
   // Sort by the clicked column. Moves with no value for it always go last, whichever way it runs.
   const MV={name:m=>m.name||'',type:m=>effMove(m,g).type||'',category:m=>effMove(m,g).category||'',power:m=>effMove(m,g).power,accuracy:m=>effMove(m,g).accuracy,pp:m=>effMove(m,g).pp,effect:m=>effMove(m,g).effect||'',gen:m=>m.debut||1};
   const mv=MV[UI.msort]||MV.name,none=x=>x==null||x==='';
@@ -301,8 +436,8 @@ function moveBody(){
   const mth=(k,l,num)=>{const on=UI.msort===k;return `<th${num?' class="num"':''}${on?` aria-sort="${UI.mdir>0?'ascending':'descending'}"`:''}><button type="button" data-act="msort" data-v="${k}">${l}${on?(UI.mdir>0?' ↑':' ↓'):''}</button></th>`};
   if(!rows('moves').length)return emptyMsg('No moves yet. Add your first one.','new-moves','Add move');
   if(!list.length)return emptyMsg('No moves match these filters.');
-  const table=r=>`<div class="box"><table style="min-width:900px"><thead><tr>${mth('name','Name')}${mth('type','Type')}${mth('category','Category')}${mth('power','Power',1)}${mth('accuracy','Accuracy',1)}${mth('pp','PP',1)}${mth('effect','Effect')}${mth('gen','Gen')}</tr></thead><tbody>${r.map(m=>{const e=effMove(m,g);
-    return `<tr><td class="name mid"><a href="#m-${esc(m.id)}">${esc(m.name)}</a>${changedTag(m)}</td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${dash(e.effect)}</td><td class="mono mid">${ROMAN[m.debut||1]}</td></tr>`}).join('')}</tbody></table></div>`;
+  const table=r=>`<div class="box"><table style="min-width:900px"><thead><tr>${mth('name','Name')}${mth('type','Type')}${mth('category','Category')}${mth('power','Power',1)}${mth('accuracy','Accuracy',1)}${mth('pp','PP',1)}${mth('effect','Effect')}${mth('gen','Gen')}${editHead()}</tr></thead><tbody>${r.map(m=>{const e=effMove(m,g);
+    return `<tr><td class="name mid"><a href="#m-${esc(m.id)}">${esc(m.name)}</a>${changedTag(m)}${(e.tags||[]).length?`<div class="chips" style="margin-top:4px">${e.tags.map(qualPill).join('')}</div>`:''}</td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${shortText(e.effect,'#m-'+esc(m.id))}</td><td class="mono mid">${ROMAN[m.debut||1]}</td>${editCell('edit-moves',m.id)}</tr>`}).join('')}</tbody></table></div>`;
   return grouped(list,table);
 }
 function effectBody(kind){
@@ -313,7 +448,7 @@ function effectBody(kind){
   list.sort((a,b)=>a.name.localeCompare(b.name));
   if(!all.length)return `<div class="empty"><p>Nothing here yet. Add your first ${kind==='battle'?'weather, terrain or field effect':'status effect'}.</p>${canEdit?`<button type="button" class="btn primary" data-act="new-effect" data-v="${kind}">Add effect</button>`:''}</div>`;
   if(!list.length)return emptyMsg('Nothing matches these filters.');
-  const table=r=>`<div class="box"><table style="min-width:760px"><thead><tr><th>Name</th><th>Group</th><th>Flavor text</th><th>Actual effect</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(x=>{const e=eff(x,g);return `<tr><td class="name">${esc(x.name)}${changedTag(x)}</td><td>${dash(e.group)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}</td><td class="mono">${ROMAN[x.debut||1]}</td>${editCell('edit-effects',x.id)}</tr>`}).join('')}</tbody></table></div>`;
+  const table=r=>`<div class="box"><table style="min-width:760px"><thead><tr><th>Name</th><th>Group</th><th>Flavor text</th><th>Actual effect</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(x=>{const e=eff(x,g);return `<tr><td class="name"><a href="#e-${esc(x.id)}">${esc(x.name)}</a>${changedTag(x)}</td><td>${dash(e.group)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}</td><td class="mono">${ROMAN[x.debut||1]}</td>${editCell('edit-effects',x.id)}</tr>`}).join('')}</tbody></table></div>`;
   return grouped(list,table);
 }
 
@@ -332,7 +467,7 @@ function chartPage(){
   if(g>1){(S.chart.types||[]).filter(t=>t.debut===g).forEach(t=>notes.push(`${t.name} joins the chart.`));
     const old=typesAt(g-1);old.forEach(a=>old.forEach(d=>{const x=cell(g-1,a,d),y=cell(g,a,d);if(x!==y)notes.push(`${a} against ${d}: ×${mult(x)} to ×${mult(y)}.`)}))}
   return `<div class="chartwrap"><div class="chartbox">
-    <div class="legend"><span><b style="background:var(--hot)">2</b>Super effective</span><span><b style="background:var(--cool)">½</b>Not very effective</span><span><b style="background:var(--zero);color:var(--on-zero)">0</b>No effect</span></div>${UI.editChart?`<div class="chartopts"><span>Click a cell to change it in Gen ${ROMAN[g]}.</span>${g<4?`<label class="check"><input id="chartFuture" type="checkbox" data-model="chartFuture"${UI.chartFuture?' checked':''}>Apply to future generations</label>`:''}</div>`:''}
+    <div class="legend"><span><b style="background:var(--hot)">2</b>Super effective</span><span><b style="background:var(--cool)">½</b>Not very effective</span><span><b style="background:var(--zero);color:var(--on-zero)">0</b>No effect</span></div>${UI.editChart?`<div class="chartopts"><span>Click a cell to change it in Gen ${ROMAN[g]}.</span>${g<MAX_GEN?`<label class="check"><input id="chartFuture" type="checkbox" data-model="chartFuture"${UI.chartFuture?' checked':''}>Apply to future generations</label>`:''}</div>`:''}
     <table class="grid"><thead><tr><th></th>${ts.map(t=>`<th>${hdr(t,'')}</th>`).join('')}</tr></thead><tbody>${ts.map(a=>`<tr><th>${hdr(a,'rowhdr')}</th>${ts.map(d=>`<td>${cellHtml(a,d)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
     <div class="chartside"><section class="card"><h2><span class="chip" style="font-size:18px;padding:3px 12px;background:${typeColor(sel)};color:${fgFor(typeColor(sel))}">${esc(sel)}</span></h2>
     <h3 style="margin:0 0 6px;font-size:14px">When attacking</h3>${bucket(ts,t=>cell(g,sel,t))}
@@ -397,7 +532,7 @@ function typePage(name){
   const atkHtml=group(atk,2,'Super effective against')+group(atk,.5,'Not very effective against')+group(atk,0,'Has no effect on')||'<p class="muted" style="margin:0">Hits every type for normal damage.</p>';
   const defHtml=group(def,2,'Weak to')+group(def,.5,'Resists')+group(def,0,'Immune to')||'<p class="muted" style="margin:0">Takes normal damage from every type.</p>';
   const changes=[];
-  for(let h=debut+1;h<=4;h++){
+  for(let h=debut+1;h<=MAX_GEN;h++){
     const before=typesAt(h-1);
     for(const o of typesAt(h)){
       const pairs=o===name?[[name,name]]:[[name,o],[o,name]];
@@ -411,7 +546,7 @@ function typePage(name){
   const mons=rows('pokemon').filter(p=>(p.debut||1)<=g&&(eff(p,g).types||[]).includes(name)).sort((a,b)=>(a.dex??1e9)-(b.dex??1e9));
   const moves=rows('moves').filter(m=>(m.debut||1)<=g&&effMove(m,g).type===name).sort((a,b)=>a.name.localeCompare(b.name));
   return `<a href="#types" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Type Chart</a>
-  <section class="hero">${typeIcon(name,96)}<div class="grow"><span class="mono">Introduced in Gen ${ROMAN[debut]} · Showing Gen ${ROMAN[g]}</span><h1>${esc(name)}</h1>${g<SPLIT_FROM&&typeCat(name)?`<p style="margin:0;color:var(--band-muted)">Before Gen IV, damaging ${esc(name)} moves are all ${typeCat(name)}.</p>`:''}</div></section>
+  <section class="hero">${typeIcon(name,96)}<div class="grow"><span class="mono">Introduced in Gen ${ROMAN[debut]} · Showing Gen ${ROMAN[g]}</span><h1>${esc(name)}</h1>${g<SPLIT_FROM&&typeCat(name,g)?`<p style="margin:0;color:var(--band-muted)">Before Gen IV, damaging ${esc(name)} moves are all ${typeCat(name,g)}.</p>`:''}</div></section>
   <div class="tcols"><section class="card"><h2>Attacking</h2><p class="muted" style="margin:-6px 0 12px">${esc(name)} moves against each type.</p>${atkHtml}</section>
   <section class="card"><h2>Defending</h2><p class="muted" style="margin:-6px 0 12px">Moves against a ${esc(name)} Pokémon. Dual types multiply both.</p>${defHtml}</section></div>
   <section class="card"><h2>Changes across generations</h2>${changes.length?`<ul style="margin:0;padding-left:18px">${changes.map(x=>`<li><span class="pill">Gen ${ROMAN[x.h]}</span> ${esc(x.txt)}</li>`).join('')}</ul>`:`<p class="muted" style="margin:0">No matchup changes after Gen ${ROMAN[debut]}.</p>`}</section>
@@ -445,8 +580,8 @@ function mechanicsPage(){
   const types=typesAt(g);
   const split=g<SPLIT_FROM
     ?`<p>Before Gen IV a damaging move's <b>type</b> decides whether it is physical or special.</p>
-      <div class="tgroup"><h3>Physical, using Attack and Defense</h3><div class="chips">${PHYSICAL_TYPES.filter(t=>types.includes(t)).map(t=>chip(t)).join('')}</div></div>
-      <div class="tgroup"><h3>Special, using ${g===1?'Special':'Sp. Atk and Sp. Def'}</h3><div class="chips">${SPECIAL_TYPES.filter(t=>types.includes(t)).map(t=>chip(t)).join('')}</div></div>`
+      <div class="tgroup"><h3>Physical, using Attack and Defense</h3><div class="chips">${physicalTypes(g).filter(t=>types.includes(t)).map(t=>chip(t)).join('')}</div></div>
+      <div class="tgroup"><h3>Special, using ${g===1?'Special':'Sp. Atk and Sp. Def'}</h3><div class="chips">${specialTypes(g).filter(t=>types.includes(t)).map(t=>chip(t)).join('')}</div></div>`
     :'<p>From Gen IV each move has its own category. Physical moves use Attack and Defense. Special moves use Sp. Atk and Sp. Def.</p>';
   const variable=g>=VARIABLE_FROM?'<p><b>Variable</b> moves, like Hidden Power, can be physical or special depending on the move.</p>':'';
   const damage=`${split}${variable}
@@ -474,9 +609,13 @@ const mechanicsBody=()=>`<h2 class="genhead" id="mx-effects" style="margin:0">Ba
 
 function notThere(name,debut,back){return `<div class="empty"><p>${esc(name)} debuts in Gen ${ROMAN[debut]}, so it has no Gen ${ROMAN[UI.gen]} data.</p><div class="btns"><button type="button" class="btn primary" data-act="gen" data-v="${debut}">Go to Gen ${ROMAN[debut]}</button><a class="btn" href="${back}">Back</a></div></div>`}
 
-// The Pokémon before and after this one in Dex number order, counting only those in the generation being viewed.
+/* The Pokémon before and after this one in Dex number order, counting only those in the generation being viewed.
+   Regional variants and alternate forms (Rotom's appliance forms, Deoxys's Formes) are skipped (they stay in the National Dex);
+   on a variant's or form's page the arrows use the original's place. Gender differences stay in, marked by (M)/(F), Male/Female
+   or ♂/♀ in the form's name, like Basculegion (M). */
+const isGenderForm=p=>/\((m|f)\)|\b(male|female)\b|[♂♀]/i.test(p.name||'');
 function dexNeighbours(id,g){
-  const list=rows('pokemon').filter(p=>inDex(p,g)).sort((a,b)=>(a.dex??1e9)-(b.dex??1e9)||isForm(a.id)-isForm(b.id)||a.name.localeCompare(b.name));
+  const list=rows('pokemon').filter(p=>inDex(p,g)&&!isVariant(p.id)&&(!isForm(p.id)||isGenderForm(p))).sort((a,b)=>(a.dex??1e9)-(b.dex??1e9)||isForm(a.id)-isForm(b.id)||a.name.localeCompare(b.name));
   let i=list.findIndex(p=>p.id===id);if(i<0)i=list.findIndex(p=>p.id===baseOf(id));
   return i<0?[null,null]:[list[i-1]||null,list[i+1]||null];
 }
@@ -493,8 +632,16 @@ function heightText(m){if(m==null)return '';const inches=Math.round(m/0.0254);re
 function weightText(kg){if(kg==null)return '';return `${kg} kg (${(kg*2.20462).toFixed(1)} lbs)`}
 const hasVitals=e=>!!(e.species||e.height!=null||e.weight!=null||e.growthRate);
 // A Pokémon's moveset is stored on each move's "Pokémon that learn it" list, so the two pages always agree.
-function learnOrder(a,b){
-  const lv=h=>{const m=String(h||'').match(/^\s*(?:level|lv\.?)\s*(\d+)/i);return m?+m[1]:null};
+/* Evolution moves (from Gen III) are learned when the Pokémon evolves, written "Evolution" under How it learns it. They sort at
+   its evolution level, just before moves learned at that same level, so Tackle at 14, an evolution at 16 and Double-Edge at 18
+   read in order. Without a level in the evolution method (a stone, a trade, friendship) they go at the top. */
+const EVO_MOVE_FROM=3;
+const isEvoMove=h=>/^\s*evol(?:ution|ve|ves)?\b/i.test(String(h||''));
+const evoLevel=(pid,g)=>{const p=S.pokemon[pid];if(!p)return null;const m=String(eff(p,g).evoMethod||'').match(/level\s*(\d+)/i);return m?+m[1]:null};
+// The How it learns it text for showing, with the level added to an evolution move: "Evolution (Lv. 16)".
+const howText=(how,pid,g)=>{if(!isEvoMove(how))return how;const lv=evoLevel(pid,g);return lv!=null?`${how.trim()} (Lv. ${lv})`:how};
+function learnOrder(a,b,evoLv){
+  const lv=h=>{if(isEvoMove(h))return evoLv!=null?evoLv-.5:-1;const m=String(h||'').match(/^\s*(?:level|lv\.?)\s*(\d+)/i);return m?+m[1]:null};
   const x=lv(a),y=lv(b);
   if(x!=null||y!=null)return x==null?1:y==null?-1:x-y;
   return String(a||'').localeCompare(String(b||''),undefined,{numeric:true});
@@ -502,7 +649,7 @@ function learnOrder(a,b){
 function movesetOf(pid,g){
   const out=[];
   for(const [mid,m] of Object.entries(S.moves)){if((m.debut||1)>g)continue;for(const l of eff(m,g).learners||[])if(l.p===pid)out.push({m:mid,how:l.how||''})}
-  return out.sort((a,b)=>learnOrder(a.how,b.how)||label('moves',a.m).localeCompare(label('moves',b.m)));
+  const ev=evoLevel(pid,g);return out.sort((a,b)=>learnOrder(a.how,b.how,ev)||label('moves',a.m).localeCompare(label('moves',b.m)));
 }
 function pokemonPage(id){
   const raw=S.pokemon[id];
@@ -512,20 +659,25 @@ function pokemonPage(id){
   const e=eff(p,g),st=statsAt(e,g),ts=typesAt(g),slots=e.abilitySlots||[];
   const mults={};
   if((e.types||[]).length)ts.forEach(a=>{mults[a]=e.types.reduce((m,d)=>m*(ts.includes(d)?cell(g,a,d):1),1)});
-  const defs=[[4,'×4','Weak','var(--hot)','var(--on-data)'],[2,'×2','Weak','var(--hot)','var(--on-data)'],[.5,'×½','Resists','var(--cool)','var(--on-data)'],[.25,'×¼','Resists','var(--cooler)','var(--on-data)'],[0,'×0','Immune','var(--zero)','var(--on-zero)']];
-  /* Ability immunities move the type into the Immune row, labelled with the ability, and out of its usual row.
-     An ability alone in its slot always applies. When a matchup-changing ability shares a slot with others, only one of them is
-     active, so tabs pick which (the first is shown by default). */
-  const changesMatchups=a=>!!eff(S.abilities[a]||{},g).immuneTo;
+  /* Abilities that change matchups (immunities, resistances, weaknesses) move the type into the row for its new multiplier,
+     labelled with the ability, and out of its usual row. An ability alone in its slot always applies. When a matchup-changing
+     ability shares a slot with others, only one of them is active, so tabs pick which (the first is shown by default). */
+  const changesMatchups=a=>Object.keys(abTypeMults(eff(S.abilities[a]||{},g))).length>0;
   const pick=i=>{const o=slots[i],v=UI.matchAb?.[id+':'+i];return o.includes(v)?v:o[0]};
   const varSlots=g<3?[]:slots.map((o,i)=>i).filter(i=>slots[i].length>1&&slots[i].some(changesMatchups));
-  const allAbs=g<3?[]:[...new Set(slots.flatMap((o,i)=>varSlots.includes(i)?[pick(i)]:o))],abImm={};
+  const allAbs=g<3?[]:[...new Set(slots.flatMap((o,i)=>varSlots.includes(i)?[pick(i)]:o))],abFx={};
   const matchTabs=varSlots.map(i=>`<div class="stattabs" role="group" aria-label="${SLOT_NAMES[i]}">${slots[i].map(a=>`<button type="button" data-act="match-ab" data-k="${esc(id+':'+i)}" data-v="${esc(a)}" aria-pressed="${a===pick(i)}">${esc(label('abilities',a))}</button>`).join('')}</div>`).join('');
-  for(const a of allAbs){const t=eff(S.abilities[a],g).immuneTo;if(t&&ts.includes(t)&&mults[t]!==0)(abImm[t]=abImm[t]||[]).push(a)}
-  const defMult=a=>abImm[a]?0:mults[a];
-  const abChip=t=>`<span class="abimm">${chip(t)}<small>with ${abImm[t].map(a=>`<a href="#a-${esc(a)}">${esc(label('abilities',a))}</a>`).join(' or ')}</small></span>`;
-  const match=defs.map(d=>{const t=ts.filter(a=>defMult(a)===d[0]&&!(d[0]===0&&abImm[a])),extra=d[0]===0?Object.keys(abImm):[];
-    return t.length||extra.length?`<div class="match"><span class="mlabel" style="background:${d[3]};color:${d[4]}"><b>${d[1]}</b>${d[2]}</span><span class="chips">${t.map(chip).join('')}${extra.map(abChip).join('')}</span></div>`:''}).join('');
+  // abFx[type] = [[resulting multiplier, [abilities that give it]], ...]
+  for(const a of allAbs)for(const [t,m] of Object.entries(abTypeMults(eff(S.abilities[a],g)))){
+    if(!ts.includes(t)||mults[t]==null||!(m>=0)||m===1)continue;const r=mults[t]*m;if(r===mults[t])continue;
+    const fx=abFx[t]=abFx[t]||[],hit=fx.find(x=>x[0]===r);if(hit)hit[1].push(a);else fx.push([r,[a]])}
+  const abChip=(t,abs)=>`<span class="abimm">${chip(t)}<small>with ${abs.map(a=>`<a href="#a-${esc(a)}">${esc(label('abilities',a))}</a>`).join(' or ')}</small></span>`;
+  const rowStyle=m=>m===0?['Immune','var(--zero)','var(--on-zero)']:m>1?['Weak','var(--hot)','var(--on-data)']:m===1?['Neutral','var(--well)','var(--ink)']:m<=.25?['Resists','var(--cooler)','var(--on-data)']:['Resists','var(--cool)','var(--on-data)'];
+  // Rows run from the biggest weakness down to immune; a ×1 row only appears when an ability cancels a weakness or resistance.
+  const rowVals=[...new Set([...ts.filter(a=>!abFx[a]&&mults[a]!=null&&mults[a]!==1).map(a=>mults[a]),...Object.values(abFx).flatMap(fx=>fx.map(x=>x[0]))])]
+    .sort((a,b)=>(b===0?-1:b)-(a===0?-1:a));
+  const match=rowVals.map(m=>{const t=ts.filter(a=>!abFx[a]&&mults[a]===m),extra=ts.filter(a=>abFx[a]?.some(x=>x[0]===m)),[word,bg,fg]=rowStyle(m);
+    return `<div class="match"><span class="mlabel" style="background:${bg};color:${fg}"><b>×${mult(m)}</b>${word}</span><span class="chips">${t.map(chip).join('')}${extra.map(a=>abChip(a,abFx[a].find(x=>x[0]===m)[1])).join('')}</span></div>`}).join('');
   // A variant has its own chain; a form change shares the base Pokémon's.
   const base=baseOf(id),chainOf=isVariant(id)?id:base,evo=family({id:chainOf,...S.pokemon[chainOf]},g);
   /* The chain is drawn as a tree: each Pokémon sits beside its own evolutions, one arrow per branch, so Oddish → Bellossom
@@ -544,10 +696,16 @@ function pokemonPage(id){
     return `<div class="evonode"><a class="evotile" href="#p-${esc(n.c)}"${n.c===chainOf?' aria-current="true"':''}>${pokeTile(m,x,g,48)}<span>${esc(pname(m,g))}${n.how.map(h=>`<small>${esc(h)}</small>`).join('')}</span></a>${n.kids.length?`<div class="evokids">${n.kids.map(k=>`<div class="evobranch">${arrow}${evoNode(k)}</div>`).join('')}</div>`:''}</div>`};
   const evoHtml=tree.depth>1?`<div class="evowrap"><div class="evo d${Math.min(tree.depth,3)}" style="--d:${tree.depth}">${evoNode(tree)}</div></div>`:'<p class="muted" style="margin:0">Does not evolve.</p>';
   // Optional ability tag: shows the base stats as they work out with a stat-multiplying ability.
-  // With more than one, an "All abilities" tab stacks every multiplier (multiplied together where they share a stat).
-  const boosts=statBoosts(slots,g),ALL='*';
-  const all=boosts.length>1?{a:ALL,mults:boosts.reduce((o,b)=>{for(const [k,m] of Object.entries(b.mults))o[k]=(o[k]||1)*m;return o},{})}:null;
-  const on=UI.statAb===ALL?all:boosts.find(b=>b.a===UI.statAb),mOf=k=>on?.mults[k]||1;
+  /* When boosting abilities sit in different slots, a combined tab stacks their multipliers (multiplied together where they
+     share a stat). Abilities that share a slot are alternatives, so a combination takes at most one from each slot: one
+     "All abilities" tab when there is only one way to pick, otherwise one tab per combination, named by its abilities. */
+  const boosts=statBoosts(slots,g,id),ALL='*';
+  const bySlot=[...slots.map(o=>boosts.filter(b=>!b.ext&&o.includes(b.a))),...boosts.filter(b=>b.ext).map(b=>[b])].filter(l=>l.length);
+  const combos=[...new Map(bySlot.reduce((acc,l)=>acc.flatMap(c=>l.map(b=>c.includes(b)?c:[...c,b])),[[]])
+    .filter(c=>c.length>1).map(c=>[c.map(b=>b.a).sort().join('+'),c])).entries()]
+    .map(([k,c])=>({a:ALL+k,combo:c,mults:c.reduce((o,b)=>{for(const [s,m] of Object.entries(b.mults))o[s]=(o[s]||1)*m;return o},{})}));
+  const comboName=x=>combos.length===1?'All abilities':x.combo.map(b=>b.name).join(' + ');
+  const on=boosts.find(b=>b.a===UI.statAb)||combos.find(x=>x.a===UI.statAb||(UI.statAb===ALL&&combos.length===1)),mOf=k=>on?.mults[k]||1;
   /* The boosted stat is shown as the base that would reach the same Lv. 100 stat on its own, with full investment
      (31 IVs, 252 EVs, neutral nature: stat = 2B + 99). Solving 2B' + 99 = m(2B + 99) gives B' = (m(2B + 99) - 99) / 2.
      Doubling the base alone undershoots, because the IV/EV part of the stat gets doubled too. */
@@ -555,7 +713,7 @@ function pokemonPage(id){
   const shown=st.map(([k,lab,b])=>[k,lab,b==null?null:effBase(b,mOf(k)),b]);
   const t=on?(shown.some(x=>x[2]==null)?null:shown.reduce((a,x)=>a+x[2],0)):total(e,g);
   const statTab=(v,l,cur)=>`<button type="button" data-act="stat-ab" data-v="${esc(v)}" aria-pressed="${cur}">${esc(l)}</button>`;
-  const boostTags=boosts.length?`<div class="stattabs" role="group" aria-label="Show stats with ability">${statTab('','Base',!on)}${boosts.map(b=>statTab(b.a,b.when?`${b.name} (${b.when})`:b.name,b===on)).join('')}${all?statTab(ALL,'All abilities',on===all):''}</div>`:'';
+  const boostTags=boosts.length?`<div class="stattabs" role="group" aria-label="Show stats with ability">${statTab('','Base',!on)}${boosts.map(b=>statTab(b.a,[b.name,b.ext&&b.from.length&&'from '+b.from.map(p=>pname(p,g)).join(' or ')].filter(Boolean).reduce((t,x,i)=>i?`${t} (${x})`:x,''),b===on)).join('')}${combos.map(x=>statTab(x.a,comboName(x),on===x)).join('')}</div>`:'';
   const breeding=g<2?'<p class="muted" style="margin:0">Breeding arrives in Gen II.</p>':(blank(e.eggGroups)&&e.eggCycles==null&&e.genderM===undefined&&!e.hatchesAs&&blank(e.hatchAlts))?'<p class="muted" style="margin:0">Not set.</p>':`<dl class="defs"><div><dt>Egg groups</dt><dd>${dash((e.eggGroups||[]).join(', '))}</dd></div><div><dt>Egg cycles</dt><dd>${dash(e.eggCycles)}</dd></div><div><dt>Hatches as</dt><dd>${hatchLink(e.hatchesAs)}${hatchRest(e.hatchAlts)}</dd></div></dl>${hatchAltsHtml(e.hatchAlts)}<div style="margin-top:12px"><span class="muted" style="font-size:13px">Gender ratio</span>${e.genderM===null||e.genderM===undefined?'<div style="font-weight:600">Genderless</div>':genderBar(e.genderM)}</div>`;
   const hasAlt=slots.some(o=>o.length>1);
   const [prevP,nextP]=dexNeighbours(id,g);
@@ -564,7 +722,7 @@ function pokemonPage(id){
   const others=formsOf(base,g),variants=others.filter(isVariant),changes=others.filter(k=>!isVariant(k));
   const tab=k=>`<a href="#p-${esc(k)}"${k===id?' aria-current="page"':''}>${esc(pname(k,g))}</a>`;
   const tabs=others.length?`<nav class="formtabs" aria-label="Variants and forms">${[base,...variants].map(tab).join('')}${changes.length?`${variants.length?'<span class="tablabel">Forms</span>':''}${changes.map(tab).join('')}`:''}</nav>`:'';
-  const variantOf=isVariant(id)?` · ${esc(p.variant)} variant of <a href="#p-${esc(base)}">${esc(pname(base,g))}</a>`:'';
+  const variantOf=isVariant(id)?` · ${esc(p.variant)} variant of <a href="#p-${esc(base)}">${esc(pname(base,g))}</a>`:isMega(id,g)?` · Mega Evolution of <a href="#p-${esc(base)}">${esc(pname(base,g))}</a>`:'';
   return `<div class="pnav"><a href="#dex" style="display:flex;align-items:center;min-height:44px;font-weight:600">Back to National Dex</a><nav class="btns" aria-label="Previous and next Pokémon">${step(prevP,'prev')}${step(nextP,'next')}</nav></div>${tabs}
   <section class="hero">${pokeTile(p,e,g,132)}<div class="grow"><span class="mono">No. ${pad(p.dex)}${variantOf} · Debuted in Gen ${ROMAN[p.debut||1]}</span><h1>${esc(p.name)}</h1>${discName(p,g)?`<p class="discname">Discovered as ${esc(discName(p,g))}</p>`:''}${(e.types||[]).length?chips(e.types):'<span>No type set</span>'}</div><div class="btns"><a class="btn" href="#cmp-${esc(id)}">Compare</a><a class="btn" href="#calc-${esc(id)}">Damage calculator</a>${canEdit?`<button type="button" class="btn" data-act="edit-pokemon" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} data</button>`:''}</div></section>
   <section class="note" aria-label="Changes"><strong>Gen ${ROMAN[g]}:</strong>${pokeChanges(p,g).map(c=>`<span>${esc(c)}</span>`).join('')}</section>
@@ -583,7 +741,7 @@ function pokemonPage(id){
 
 function movesetCard(id,g){
   const own=movesetOf(id,g),shared=!own.length&&isForm(id)?movesetOf(baseOf(id),g):[],set=own.length?own:shared,btn=canEdit?`<button type="button" class="btn small" data-act="edit-moveset" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} moveset</button>`:'';
-  const row=x=>{const e=effMove(S.moves[x.m],g);return `<tr><td class="name mid"><a href="#m-${esc(x.m)}">${esc(label('moves',x.m))}</a></td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${dash(x.how)}</td></tr>`};
+  const row=x=>{const e=effMove(S.moves[x.m],g);return `<tr><td class="name mid"><a href="#m-${esc(x.m)}">${esc(label('moves',x.m))}</a></td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${dash(howText(x.how,id,g))}</td></tr>`};
   return `<section class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;margin-bottom:10px"><h2 style="margin:0">Moveset</h2>${btn}</div>${shared.length?`<p class="hint" style="margin-bottom:8px">Same as ${esc(pname(baseOf(id),g))}. Editing gives this form its own moveset.</p>`:''}${set.length?`<div class="box" style="border:0"><table style="min-width:640px"><thead><tr><th>Move</th><th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">PP</th><th>How it learns it</th></tr></thead><tbody>${set.map(row).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No moves added yet.</p>'}</section>`;
 }
 /* Stat calculator. The formulas match the Battle Mechanics page, including this tracker's IV, EV and DV limits. */
@@ -771,15 +929,57 @@ function copyPrevMoveset(){
 
 /* Damage calculator, laid out like the Showdown calc: results on top, then Pokémon 1 · field · Pokémon 2.
    The address can name a Pokémon to put on the left, like #calc-venusaur.
-   Items and abilities are free text in this tracker, so their effect goes in each side's "Extra multiplier". */
-const WEATHER=[['','None',1],['sun','Sun',2],['rain','Rain',2],['sand','Sand',2],['hail','Hail',3]];
-const WEATHER_IN={sun:'in Sun',rain:'in Rain',sand:'in Sand',hail:'in Hail'};
-const STATUS_OPTS=[['','Healthy'],['brn','Burned'],['par','Paralyzed'],['other','Other status']];
+   Abilities come from each Pokémon's ability slots: in Gen III every slot is active, from Gen IV you pick one option in a
+   slot that has several. Items have no battle numbers yet, so their effect goes in each side's "Extra multiplier". */
+/* Weather and terrain come from Battle Mechanics: every effect in the Weather or Terrain group that exists in the generation.
+   Their battle numbers are saved on the effect (see fieldFx): typeBoosts {type: power multiplier}, grounded (terrain boosts only
+   hit Pokémon that aren't Flying type) and typeStats [{type, stat, mult}] for stat boosts to Pokémon of a type (Grass Sp. Def
+   ×1.25 in Harsh Sunlight). */
+const fieldOpts=(grp,g)=>rows('effects').filter(x=>(x.debut||1)<=g&&eff(x,g).group===grp).sort((a,b)=>a.name.localeCompare(b.name));
+const fieldOn=(id,grp,g)=>id&&S.effects[id]&&(S.effects[id].debut||1)<=g&&eff(S.effects[id],g).group===grp?id:'';
+// Weather Ball and Nature Power types, from their move text.
+const WEATHER_BALL={'harsh-sunlight':'Fire','heavy-rain':'Water',sandstorm:'Ground',snowstorm:'Ice',thunderstorm:'Electric'};
+const NATURE_POWER={'electric-terrain':'Electric','fiery-terrain':'Fire','grassy-terrain':'Grass','icy-terrain':'Ice','snowy-terrain':'Ice','sandy-terrain':'Ground','watery-terrain':'Water','underwater-terrain':'Water'};
+// Major status conditions from Battle Mechanics. Burn halves physical damage, Frostbite special damage, Paralysis quarters Speed.
+const majorStatuses=g=>rows('effects').filter(x=>(x.debut||1)<=g&&eff(x,g).group==='Major').sort((a,b)=>a.name.localeCompare(b.name));
+/* A side's abilities in battle. own: its own active abilities; ext: other Pokémon's abilities that boost it (Director for
+   Volbeat), used only when ticked. Abilities whose boosts go to a partner (appliesTo without this Pokémon) don't boost it. */
+function dmgAbilities(s,st,g){
+  if(g<3||!st)return {own:[],ext:[],slots:[]};
+  const p=S.pokemon[s.p],slots=(st.e.abilitySlots&&st.e.abilitySlots.length?st.e.abilitySlots:eff(S.pokemon[baseOf(s.p)]||{},g).abilitySlots)||[];
+  const pick=slots.flatMap((o,i)=>g===3||o.length<2?o:[o.includes(s.abil?.[i])?s.abil[i]:o[0]]);
+  const ok=a=>S.abilities[a]&&(S.abilities[a].debut||3)<=g,own=[...new Set(pick)].filter(ok).map(a=>({a,x:eff(S.abilities[a],g),name:label('abilities',a)}));
+  const ext=extBoostAbs(slots,g,s.p).filter(ok).map(a=>({a,x:eff(S.abilities[a],g),name:label('abilities',a),from:holdersOf(a,g)}));
+  return {own,ext,slots};
+}
+// The abilities that boost a side: its own (unless they boost a partner instead) and ticked partner abilities.
+const boosting=(s,ab)=>[...ab.own.filter(y=>appliesTo(y.x,s.p)),...ab.ext.filter(y=>s.ext?.[y.a])];
+// Whether an ability condition holds. Things the calculator can't see (being hit by a type, a partner's ability) are ticked.
+function condMet(c,a,s,st,field,opp){
+  if(!c)return true;
+  if(c.k==='hp'){const [x,y]=c.frac.split('/').map(Number);return dmgCurHP(s,st)<=st.raw.hp*x/y}
+  if(c.k==='status')return !!s.status;
+  if(c.k==='field')return (c.ids||[]).some(id=>id===field.w||id===field.t);
+  if(c.k==='partner')return opp.own.some(y=>y.a===c.a)||!!s.flags?.[a];
+  if(c.k==='hitBy')return !!s.flags?.[a];
+  return false;
+}
+const manualCond=c=>c&&(c.k==='hitBy'||c.k==='partner');
+// The first active ability on a list with a field set, like {a, x, name} for Guts's keepsDamage.
+const abWith=(l,k)=>l.find(y=>Array.isArray(y.x[k])?y.x[k].length:y.x[k]!=null&&y.x[k]!==false);
+// Weather or terrain after abilities that turn them off (Cloud Nine, Down to Earth). off lists why.
+function fieldAfter(field,ab0,ab1){const all=[...ab0.own,...ab1.own],f={...field},off=[];
+  const w=abWith(all,'noWeather'),t=abWith(all,'noTerrain');
+  if(w&&f.w){off.push(`${w.name}: ${S.effects[f.w].name} has no effect`);f.w=''}
+  if(t&&f.t){off.push(`${t.name}: ${S.effects[f.t].name} has no effect`);f.t=''}
+  return {f,off};}
+// Not grounded: Flying types and Pokémon with an ability marked Not grounded (Levitate). Terrain boosts don't hit them.
+const grounded=(st,ab)=>!(st.e.types||[]).includes('Flying')&&!ab.own.some(y=>y.x.airborne);
 // Barrier and Light Screen double the user's Defense or Special until it switches out (see their move pages). Crits ignore them.
 const SIDE_TOGGLES=[['barrier','Barrier'],['light','Light Screen']];
 const STAT_SHORT={hp:'HP',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spe:'Spe',spc:'Spc'};
-function dmgSide(){return {p:null,level:50,dv:{atk:DV_MAX,def:DV_MAX,spe:DV_MAX,spc:DV_MAX},se:{},iv:Object.fromEntries(EV_KEYS.map(([k])=>[k,IV_MAX])),ev:{},nature:'',stages:{},status:'',hpv:null,mult:1,moves:['','','',''],crits:[false,false,false,false],barrier:false,light:false}}
-const dmgState=()=>UI.dmg||(UI.dmg={sides:[dmgSide(),dmgSide()],weather:'',sel:{i:0,j:0},applied:null});
+function dmgSide(){return {p:null,level:50,dv:{atk:DV_MAX,def:DV_MAX,spe:DV_MAX,spc:DV_MAX},se:{},iv:Object.fromEntries(EV_KEYS.map(([k])=>[k,IV_MAX])),ev:{},nature:'',stages:{},status:'',hpv:null,mult:1,moves:['','','',''],crits:[false,false,false,false],ups:[false,false,false,false],cnts:[1,1,1,1],abil:[],flags:{},ext:{},barrier:false,light:false}}
+const dmgState=()=>UI.dmg||(UI.dmg={sides:[dmgSide(),dmgSide()],weather:'',terrain:'',sel:{i:0,j:0},applied:null});
 const stageMul=n=>n>=0?(2+n)/2:2/(2-n);
 function dmgStats(s,g){
   const p=S.pokemon[s.p];if(!p||(p.debut||1)>g)return null;
@@ -787,58 +987,167 @@ function dmgStats(s,g){
   return {e,raw:Object.values(raw).some(x=>x==null)?null:raw};
 }
 const dmgCurHP=(s,st)=>Math.min(Math.max(s.hpv??st.raw.hp,0),st.raw.hp);
-// Final Speed after stages and paralysis (×¼ in Gens I–IV).
-const dmgSpeed=(s,st)=>Math.floor(Math.floor(st.raw.spe*stageMul(s.stages.spe||0))*(s.status==='par'?.25:1));
-// Every damage roll for one move. Returns {rolls, ...} or {why} when it can't be worked out.
-function dmgRolls(g,A,a,D,d,mid,weather,crit){
+// Final Speed after stages, abilities (Swift Swim), weather and terrain, and paralysis (×¼ in Gens I–IV). Returns {v, why: [...]}.
+function dmgSpeed(s,st,g,field,ab,opp){
+  const stg=s.stages.spe||0;let v=Math.floor(st.raw.spe*stageMul(stg));const why=stg?[`${stg>0?'+':''}${stg} stage${Math.abs(stg)>1?'s':''}`]:[],up=[];if(stg>0)up.push(why[0]);
+  for(const y of boosting(s,ab)){const m=y.x.statMults?.spe;if(m&&m!==1&&condMet(y.x.boostIf,y.a,s,st,field,opp)){v=Math.floor(v*m);why.push(`${y.name} ×${m}`);if(m>1)up.push(y.name)}}
+  for(const id of [field.w,field.t].filter(Boolean)){const e=eff(S.effects[id],g);if(e.speedMult&&!(st.e.types||[]).some(t=>(e.speedExcept||[]).includes(t))){v=Math.floor(v*e.speedMult);why.push(`${S.effects[id].name} ×${e.speedMult}`);if(e.speedMult>1)up.push(S.effects[id].name)}}
+  for(const y of opp.own){const m=y.x.foeStatMults?.spe;if(m&&m!==1){v=Math.floor(v*m);why.push(`${y.name} ×${+m.toFixed(3)}`)}}
+  if(s.status==='paralysis'){v=Math.floor(v*.25);why.push('Paralysis ×¼')}
+  return {v,why,up};
+}
+/* Turn order in this game (every generation): a slower Pokémon can still move first if it has at least 80% of the faster one's
+   Speed. At 80% it's a 10% chance, rising 2% per whole percent, up to 50% at equal Speed. Below 80%, or when the faster
+   Pokémon has any Speed boost, the faster one always moves first. Example: 200 against 240 is 83%, so a 16% chance. */
+const SLOW_FROM=80,SLOW_BASE=10,SLOW_STEP=2;
+const slowFirst=(fast,slow)=>{const pct=Math.floor(slow/fast*100);return {pct,chance:pct<SLOW_FROM?0:Math.min(50,SLOW_BASE+(pct-SLOW_FROM)*SLOW_STEP)}};
+/* Power for moves whose power depends on something (the move's Mechanics): HP, consecutive hits, friendship (taken at its
+   best), Stockpile uses, the target's weight or the weather. Changes m.type for Weather Ball. Returns {pow, note} or {why}. */
+function dmgPower(g,m,A,a,D,d,field,o){
+  const x=m.mech||{},hpPct=Math.round(dmgCurHP(A,a)/a.raw.hp*100);let pow=m.power,note='';
+  switch(x.powerBy){
+    case 'hpHigh':if(!m.power)return {why:'No power set'};pow=Math.max(1,Math.floor(m.power*dmgCurHP(A,a)/a.raw.hp));note=`${pow} BP at ${hpPct}% HP`;break;
+    case 'hpLow':{const r=Math.floor(48*dmgCurHP(A,a)/a.raw.hp);pow=r<=1?200:r<=4?150:r<=9?100:r<=16?80:r<=32?40:20;note=`${pow} BP at ${hpPct}% HP`;break}
+    case 'streak':{const c=o.cnt||1;if(!m.power)return {why:'No power set'};pow=m.power*2**(c-1);note=`hit ${c} in a row, ${pow} BP`;break}
+    case 'friendHigh':pow=110;note='110 BP at highest friendship';break;
+    case 'friendLow':pow=110;note='110 BP at lowest friendship';break;
+    case 'stockpile':{const c=o.cnt||1;pow=100*c;note=`${c} Stockpile${c>1?'s':''}, ${pow} BP`;break}
+    case 'weight':{const kg=d.e.weight;if(kg==null)return {why:'Target has no weight set'};pow=kg<10?20:kg<25?40:kg<50?60:kg<100?80:kg<200?100:120;note=`${pow} BP against ${kg} kg`;break}
+    case 'weather':case 'terrain':{const t=x.powerBy==='weather'?WEATHER_BALL[field.w]:NATURE_POWER[field.t];if(t){m.type=t;pow=(m.power||50)*2;note=`${t}-type, ${pow} BP`;if(g<SPLIT_FROM&&m.category!=='Variable')m.category=typeCat(t,g)||m.category}break}
+    case 'weightRatio':{const u=a.e.weight,t=d.e.weight;if(u==null||t==null)return {why:'Weight not set for both'};const r=u/Math.max(t,0.1);pow=r>=5?120:r>=4?100:r>=3?80:r>=2?60:40;note=`${pow} BP, ${+r.toFixed(1)}× the target's weight`;break}
+    case 'height':return {why:'Power by height has no formula'};
+    case 'random':return {why:'Random power'};
+  }
+  const pc=x.powerUp?.if,pcOn=pc&&(pc.k==='hp'?(()=>{const [n1,d1]=pc.frac.split('/').map(Number);return dmgCurHP(A,a)<=a.raw.hp*n1/d1})():pc.k==='status'?!!A.status:pc.k==='targetStatus'?!!D.status:pc.k==='field'?(pc.ids||[]).some(id=>id===field.w||id===field.t):false);
+  let upTxt='';if(x.powerUp&&(pc?pcOn:o.up)&&pow){pow=Math.floor(pow*x.powerUp.mult);upTxt=`×${x.powerUp.mult} power (${x.powerUp.when})`;note=[note,`×${x.powerUp.mult} ${x.powerUp.when}`].filter(Boolean).join(', ')}
+  return {pow,note,upTxt};
+}
+// Damage from fixed-damage moves, which ignore stats and boosts. Type immunities still apply.
+function dmgFixed(g,m,A,a,D,d){
+  const abD=dmgAbilities(D,d,g);let imm=abD.own.find(y=>abTypeMults(y.x)[m.type]===0||(y.x.blocksMoves||[]).some(q=>moveQuals(m,g).includes(q)));
+  const ts=typesAt(g),te0=(d.e.types||[]).filter(t=>ts.includes(t)).reduce((x,t)=>x*cell(g,m.type,t),1);if(!imm&&te0>0&&te0<=1)imm=abD.own.find(y=>y.x.notSeTaken===0);
+  const te=imm?0:te0,cur=dmgCurHP(D,d);
+  const v=te===0?0:{level:A.level||1,half:Math.max(1,Math.floor(cur/2)),ohko:cur,matchHP:Math.max(0,cur-dmgCurHP(A,a))}[m.mech.fixed];
+  if(v==null)return {why:'Unknown fixed damage',m};
+  return {rolls:[v],dist:[[v,1]],lo:v,hi:v,fixed:true,m,te,note:'',mods:imm?[`${imm.name? imm.name:label('abilities',imm.a)}: immune`]:te===0?['Type: no effect']:[],leaves:m.mech.fixed==='matchHP'&&te!==0?cur-v:null};
+}
+// The chance of each total over every number of hits, each number equally likely (Hits 3–5 is a third each).
+function multiHitDist(rolls,lo,hi){
+  const one=new Map();for(const r of rolls)one.set(r,(one.get(r)||0)+1/rolls.length);
+  const out=new Map();let cur=new Map([[0,1]]);
+  for(let n=1;n<=hi;n++){const nx=new Map();for(const [s,q] of cur)for(const [r,pr] of one)nx.set(s+r,(nx.get(s+r)||0)+q*pr);cur=nx;
+    if(n>=lo)for(const [s,q] of cur)out.set(s,(out.get(s)||0)+q/(hi-lo+1))}
+  return [...out].sort((x,y)=>x[0]-y[0]);
+}
+/* Every damage roll for one move. Returns {rolls, dist, lo, hi, ...} or {why} when it can't be worked out. rolls are the
+   damage of one hit; dist is [damage, chance] for one use of the move, which differs from rolls only for multi-hit moves.
+   o is the move slot's options: up (its power multiplier applies) and cnt (hits in a row, or Stockpile uses). */
+function dmgRolls(g,A,a,D,d,mid,field,crit,o={}){
+  field={w:fieldOn(field?.w,'Weather',g),t:fieldOn(field?.t,'Terrain',g)};
+  const abA=dmgAbilities(A,a,g),abD=dmgAbilities(D,d,g),boA=boosting(A,abA),mods=[],usedA=new Set(),usedD=new Set();
+  const fa=fieldAfter(field,abA,abD);field=fa.f;mods.push(...fa.off);
+  const nc=crit&&abWith(abD.own,'noCrit');if(nc){crit=false;usedD.add(nc.name);mods.push(`${nc.name}: can't be hit by a critical hit`)}
   const mv=S.moves[mid];if(!mv)return {why:'Unknown move'};
   if((mv.debut||1)>g)return {why:`Debuts in Gen ${ROMAN[mv.debut]}`};
-  const m=effMove(mv,g);
+  const m=effMove(mv,g),x=m.mech||{};
   if(!m.category)return {why:'No category set',m};
   if(m.category==='Status')return {why:'Status move',m};
-  if(!m.power)return {why:'No power set',m};
   if(!m.type)return {why:'No type set',m};
+  if(x.fixed)return dmgFixed(g,m,A,a,D,d);
+  if(x.strikeBack)return {why:'Depends on damage taken',m};
+  const pw=dmgPower(g,m,A,a,D,d,field,o);if(pw.why)return {...pw,m};
+  if(!pw.pow)return {why:'No power set',m};
+  if(pw.upTxt)mods.push(pw.upTxt);
+  // The defender's abilities: immunities by type (Levitate, Volt Absorb) or by qualifier (Soundproof), and damage taken by type (Thick Fat).
+  const quals=moveQuals(m,g);let immuneBy='',dm=1;
+  for(const y of abD.own){const t=abTypeMults(y.x)[m.type];if(t===0||(y.x.blocksMoves||[]).some(q=>quals.includes(q))){immuneBy=y.name;break}if(t!=null&&t!==1){dm*=t;usedD.add(y.name);mods.push(`${y.name}: ×${t} damage taken from ${m.type}`)}
+    if(!(y.x.qualTakenExcept||[]).includes(m.type))for(const q of quals){const b=y.x.qualTaken?.[q];if(b!=null&&b!==1){if(b===0){immuneBy=y.name;break}dm*=b;usedD.add(y.name);mods.push(`${y.name}: ×${b} damage taken from ${q} moves`)}}if(immuneBy)break}
+  // The attacker's abilities: power for the move's qualifiers (Iron Fists) and type (Blaze, when its condition holds).
+  let pow=pw.pow;
+  for(const y of boA){
+    for(const q of quals){const b=y.x.moveBoosts?.[q];if(b!=null&&b!==1){pow*=b;usedA.add(y.name);mods.push(`${y.name}: ×${b} power (${q})`)}}
+    const tb=y.x.typeBoosts?.[m.type];if(tb!=null&&tb!==1&&condMet(y.x.typeBoostIf,y.a,A,a,field,abD)){pow*=tb;usedA.add(y.name);mods.push(`${y.name}: ×${tb} power (${m.type})`)}
+  }
+  const own=(a.e.types||[]).includes(m.type);
+  for(const y of boA){const b=own?y.x.ownTypePower:y.x.otherTypePower;if(b&&b!==1){pow*=b;usedA.add(y.name);mods.push(`${y.name}: ×${b} power (${own?'its own type':'not its type'})`)}}
+  pow=Math.max(1,Math.floor(pow));
+  // Twin Beat and Triple Threat: a single-hit move hits n times at 1/n power each.
+  const sp=!(x.hits&&x.hits[1]>1)&&abWith(boA,'splitHits'),split=sp?sp.x.splitHits:0;
+  if(split){pow=Math.max(1,Math.floor(pow/split));usedA.add(sp.name);mods.push(`${sp.name}: ${split} hits at 1/${split} power`)}
   /* A Variable move counts as physical or special by its type before Gen IV (how Hidden Power works there). From Gen IV
      it uses whichever of the attacker's Attack or Sp. Atk is higher after stat stages. */
-  const varPhys=()=>g<SPLIT_FROM?typeCat(m.type)!=='Special':Math.floor(a.raw.atk*stageMul(A.stages.atk||0))>=Math.floor(a.raw.spa*stageMul(A.stages.spa||0));
-  const phys=m.category==='Variable'?varPhys():m.category==='Physical',aK=phys?'atk':g===1?'spc':'spa',dK=phys?'def':g===1?'spc':'spd';
+  const varPhys=()=>g<SPLIT_FROM?typeCat(m.type,g)!=='Special':Math.floor(a.raw.atk*stageMul(A.stages.atk||0))>=Math.floor(a.raw.spa*stageMul(A.stages.spa||0));
+  // Psystrike and the like attack with Sp. Atk (or Special) but hit the target's Defense, so Barrier applies.
+  const mp=abWith(boA,'allPhysical');if(mp&&m.category!=='Physical'){usedA.add(mp.name);mods.push(`${mp.name}: used as a physical attack`)}
+  const phys=mp?true:m.category==='Variable'?varPhys():m.category==='Physical',aK=phys?'atk':g===1?'spc':'spa',dK=phys||x.otherDef?'def':g===1?'spc':'spd';
   let as=A.stages[aK]||0,ds=D.stages[dK]||0;
   if(crit){if(g===1||(g===2&&as<=ds)){as=0;ds=0}else if(g>=3){as=Math.max(as,0);ds=Math.min(ds,0)}}
   let atk=Math.floor(a.raw[aK]*stageMul(as)),def=Math.floor(d.raw[dK]*stageMul(ds));
-  const screen=!crit&&(phys?D.barrier:D.light),burn=phys&&A.status==='brn';
+  const SL={atk:'Attack',def:'Defense',spa:'Sp. Atk',spd:'Sp. Def',spc:'Special'};
+  for(const y of boA){const x=y.x.statMults?.[aK];if(x&&x!==1&&condMet(y.x.boostIf,y.a,A,a,field,abD)){atk=Math.floor(atk*x);usedA.add(y.name);mods.push(`${y.name}: ${SL[aK]} ×${x}`)}}
+  for(const y of boosting(D,abD)){const x=y.x.statMults?.[dK];if(x&&x!==1&&condMet(y.x.boostIf,y.a,D,d,field,abA)){def=Math.floor(def*x);usedD.add(y.name);mods.push(`${y.name}: ${SL[dK]} ×${x}`)}}
+  for(const y of abD.own){const x=y.x.foeStatMults?.[aK];if(x&&x!==1){atk=Math.floor(atk*x);usedD.add(y.name);mods.push(`${y.name}: attacker's ${SL[aK]} ×${+x.toFixed(3)}`)}}
+  for(const y of abA.own){const x=y.x.foeStatMults?.[dK];if(x&&x!==1){def=Math.floor(def*x);usedA.add(y.name);mods.push(`${y.name}: target's ${SL[dK]} ×${+x.toFixed(3)}`)}}
+  // Guts and the like: a status condition doesn't lower the holder's damage.
+  const kd=abWith(boA,'keepsDamage'),badSt=(phys&&A.status==='burn')||(!phys&&g>=3&&A.status==='frostbite');
+  if(kd&&badSt){usedA.add(kd.name);mods.push(`${kd.name}: ${S.effects[A.status]?.name||'its status'} doesn't lower its damage`)}
+  const screen=!crit&&(dK==='def'?D.barrier:D.light),burn=!kd&&phys&&A.status==='burn',frost=!kd&&!phys&&g>=3&&A.status==='frostbite';
+  if(screen)mods.push(`${dK==='def'?'Barrier':'Light Screen'}: ${SL[dK]} ×2`);
+  if(burn)mods.push('Burn: physical damage halved');if(frost)mods.push('Frostbite: special damage halved');
   if(screen)def*=2;
   if(g<=2){
     if(burn&&!(g===1&&crit))atk=Math.floor(atk/2);
     if(atk>255||def>255){atk=Math.max(1,Math.floor(atk/4));def=Math.max(1,Math.floor(def/4))}
   }
-  const sandUp=g>=4&&weather==='sand'&&!phys&&(d.e.types||[]).includes('Rock');
-  if(sandUp)def=Math.floor(def*1.5);
+  // Weather and terrain: stat boosts for Pokémon of a type, then power by the move's type (terrain only on grounded targets).
+  const fx=[field.w,field.t].filter(Boolean).map(id=>({id,e:eff(S.effects[id],g)})),hitBy=new Set();
+  for(const f of fx)for(const z of f.e.typeStats||[]){
+    if(z.stat===dK&&(d.e.types||[]).includes(z.type)){def=Math.floor(def*z.mult);hitBy.add(f.id);mods.push(`${S.effects[f.id].name}: ${z.type} ${SL[dK]} ×${z.mult}`)}
+    if(z.stat===aK&&(a.e.types||[]).includes(z.type)){atk=Math.floor(atk*z.mult);hitBy.add(f.id);mods.push(`${S.effects[f.id].name}: ${z.type} ${SL[aK]} ×${z.mult}`)}}
   const L=A.level||1,Lc=g===1&&crit?2*L:L;
-  let base=Math.floor(Math.floor(Math.floor(2*Lc/5+2)*m.power*atk/Math.max(1,def))/50);
-  const wm=g<2?1:weather==='sun'?(m.type==='Fire'?1.5:m.type==='Water'?.5:1):weather==='rain'?(m.type==='Water'?1.5:m.type==='Fire'?.5:1):1;
+  let base=Math.floor(Math.floor(Math.floor(2*Lc/5+2)*pow*atk/Math.max(1,def))/50);
+  let wm=1;for(const f of fx){const b=f.e.typeBoosts?.[m.type];if(b==null||b===1)continue;if(f.e.grounded&&!grounded(d,abD)){mods.push(`${S.effects[f.id].name}: no boost, the target isn't grounded`);continue}wm*=b;hitBy.add(f.id);mods.push(`${S.effects[f.id].name}: ×${b} (${m.type})`)}
   if(g<=2){base=Math.min(base,997)+2;if(g===2&&crit)base*=2;base=Math.floor(base*wm)}
-  else{if(burn)base=Math.floor(base/2);base=Math.floor(base*wm)+2;if(crit)base*=2}
-  base=Math.floor(base*(Number(A.mult)||1));
-  const ts=typesAt(g),each=(d.e.types||[]).filter(t=>ts.includes(t)).map(t=>cell(g,m.type,t)),te=each.reduce((x,y)=>x*y,1);
-  const stab=(a.e.types||[]).includes(m.type)?1.5:1,info={m,te,stab,aK,dK,as,ds,screen,burn,weatherHit:wm!==1||sandUp,crit};
-  if(te===0)return {rolls:[0],...info};
-  const finish=x=>{let v=Math.floor(x*stab);for(const t of each)v=Math.floor(v*t);return v};
+  else{if(burn||frost)base=Math.floor(base/2);base=Math.floor(base*wm)+2;if(crit){const cm=abWith(boA,'critMult'),k=cm?cm.x.critMult:1.5;if(cm){usedA.add(cm.name);mods.push(`${cm.name}: critical hits do ×${k}`)}base=Math.floor(base*k)}}
+  const vs=D.status&&abWith(boA,'vsStatus');if(vs){base=Math.floor(base*vs.x.vsStatus);usedA.add(vs.name);mods.push(`${vs.name}: ×${vs.x.vsStatus} against a target with a status condition`)}
+  base=Math.floor(base*(Number(A.mult)||1));if(Number(A.mult)!==1&&A.mult!=null)mods.push(`Extra multiplier ×${A.mult}`);
+  const ts=typesAt(g),ii=boA.find(y=>(y.x.ignoreImmune||[]).includes(m.type));let each=(d.e.types||[]).filter(t=>ts.includes(t)).map(t=>cell(g,m.type,t));
+  if(ii&&each.includes(0)){each=each.map(t=>t===0?1:t);usedA.add(ii.name);mods.push(`${ii.name}: ${m.type} moves hit ${(d.e.types||[]).filter(t=>cell(g,m.type,t)===0).join(' and ')} types`)}
+  const te=each.reduce((x,y)=>x*y,1);
+  const stab=(a.e.types||[]).includes(m.type)?1.5:1,hits=split?[split,split]:x.hits&&x.hits[1]>1?x.hits:null;
+  // Damage taken by effectiveness (Titan Body, Deep Scales); 0 for moves that aren't super effective means only those hurt (Wonder Guard).
+  if(!immuneBy&&te!==0)for(const y of abD.own){const b=te>1?y.x.seTaken:y.x.notSeTaken;if(b==null||b===1)continue;if(b===0){immuneBy=y.name;break}dm*=b;usedD.add(y.name);mods.push(`${y.name}: ×${b} damage taken from ${te>1?'super-effective':'not super-effective'} moves`)}
+  const note=[pw.note,hits&&(hits[0]===hits[1]?`${hits[0]} hits`:`${hits[0]}–${hits[1]} hits`)].filter(Boolean).join(', ');
+  if(crit)mods.push(g<=2?'Critical hit ×2':abWith(boA,'critMult')?'Critical hit':'Critical hit ×1.5');
+  if(stab!==1)mods.push('Same-type bonus ×1.5');
+  if(te!==1)mods.push(`Type effectiveness ×${mult(te)}`);
+  if(immuneBy)mods.splice(0,mods.length,`${immuneBy}: immune`);else if(te===0)mods.splice(0,mods.length,'Type: no effect');
+  const info={m,te,stab,aK,dK,as,ds,screen,burn,fieldHit:[...hitBy].map(id=>S.effects[id].name),crit,hits,note,mods,abA:[...usedA],abD:immuneBy?[immuneBy]:[...usedD],immuneBy};
+  if(te===0||immuneBy)return {rolls:[0],dist:[[0,1]],lo:0,hi:0,...info};
+  const finish=x=>{let v=Math.floor(x*stab);for(const t of each)v=Math.floor(v*t);if(dm!==1)v=Math.floor(v*dm);return v};
   const rolls=[];
   if(g<=2){const b=finish(base);for(let r=217;r<=255;r++)rolls.push(Math.max(1,Math.floor(b*r/255)))}
   else for(let r=85;r<=100;r++)rolls.push(Math.max(1,finish(Math.floor(base*r/100))));
-  return {rolls,...info};
+  // Hyper Cutter and Supreme Wit: the attacker's highest roll. Battle Armor: the target's lowest roll. Both: the middle roll.
+  const hiR=boA.find(y=>(y.x.maxRoll||[]).includes(phys?'Physical':'Special')),loR=abWith(abD.own,'minRoll');
+  if(loR&&hiR){const mid=Math.max(1,finish(Math.floor(base*92.5/100)));rolls.length=0;rolls.push(mid);usedA.add(hiR.name);usedD.add(loR.name);mods.push(`${hiR.name} and ${loR.name}: the middle roll (92.5%)`)}
+  else if(loR){const low=rolls[0];rolls.length=0;rolls.push(low);usedD.add(loR.name);mods.push(`${loR.name}: takes the lowest roll`)}
+  else if(hiR){const top=rolls[rolls.length-1];rolls.length=0;rolls.push(top);usedA.add(hiR.name);mods.push(`${hiR.name}: does the highest roll`)}
+  info.abA=[...usedA];info.abD=[...usedD];
+  const dist=hits?multiHitDist(rolls,hits[0],hits[1]):rolls.map(r=>[r,1/rolls.length]);
+  return {rolls,dist,lo:dist[0][0],hi:dist[dist.length-1][0],...info};
 }
-// Chance that n hits in a row (every roll equally likely) do at least hp damage, for n = 1 to 4.
-function koText(rolls,hp){
-  if(!rolls.length||rolls[rolls.length-1]===0)return 'no damage';
-  let dist=new Map([[0,1]]);const p=1/rolls.length,name=n=>n===1?'OHKO':n+'HKO';
+// Chance that n uses in a row do at least hp damage, for n = 1 to 4. one is [damage, chance] for a single use.
+function koText(one,hp){
+  if(!one.length||one[one.length-1][0]===0)return 'no damage';
+  let dist=new Map([[0,1]]);const name=n=>n===1?'OHKO':n+'HKO';
   for(let n=1;n<=4;n++){
-    const next=new Map();for(const [s,q] of dist)for(const r of rolls){const t=Math.min(s+r,hp);next.set(t,(next.get(t)||0)+q*p)}
+    const next=new Map();for(const [s,q] of dist)for(const [r,p] of one){const t=Math.min(s+r,hp);next.set(t,(next.get(t)||0)+q*p)}
     dist=next;const ko=dist.get(hp)||0;
     if(ko>=.99995)return `guaranteed ${name(n)}`;
     if(ko>0)return `${(ko*100).toFixed(1).replace(/\.0$/,'')}% chance to ${name(n)}`;
   }
-  const lo=Math.ceil(hp/rolls[rolls.length-1]),hi=Math.ceil(hp/rolls[0]);
+  const lo=Math.ceil(hp/one[one.length-1][0]),hi=Math.ceil(hp/Math.max(1,one[0][0]));
   return lo===hi?`guaranteed ${name(lo)}`:`possible ${name(lo)}`;
 }
 // The one-line summary, like "+1 Lv. 50 252+ Atk Venusaur Razor Leaf vs. 0 HP / 0 Def Charizard: 23-28 (15 - 18.3%) -- guaranteed 6HKO".
@@ -846,12 +1155,13 @@ function dmgDesc(g,A,a,D,d,mid,r,hp){
   const stage=n=>n?(n>0?'+'+n:String(n))+' ':'',lv=s=>s.level&&s.level!==100?`Lv. ${s.level} `:'';
   const sign=(s,k)=>{const x=natureMods(s.nature)[k];return x>1?'+':x<1?'-':''};
   const ev=(s,k)=>g>=3?`${s.ev[k]||0}${sign(s,k)} ${STAT_SHORT[k]} `:'';
+  const lo=r.lo,hi=r.hi,pct=x=>+(x/d.raw.hp*100).toFixed(1),mv=`${esc(label('moves',mid))}${r.note?` (${esc(r.note)})`:''}`;
+  if(r.fixed)return `${lv(A)}${esc(label('pokemon',A.p))} ${mv} vs. ${lv(D)}${esc(label('pokemon',D.p))}: ${lo} (${pct(lo)}%) -- ${r.leaves!=null?`leaves it at ${r.leaves} HP`:koText(r.dist,hp)}`;
   const aS=r.as,dS=r.ds;
-  const left=`${stage(aS)}${lv(A)}${ev(A,r.aK)}${r.burn?'burned ':''}${esc(label('pokemon',A.p))}${Number(A.mult)!==1?` (×${A.mult})`:''} ${esc(label('moves',mid))}`;
-  const right=`${stage(dS)}${lv(D)}${g>=3?`${D.ev.hp||0} HP / `:''}${ev(D,r.dK).trim()} ${esc(label('pokemon',D.p))}`.replace(/\s+/g,' ').trim();
-  const extra=[r.screen?`through ${r.aK==='atk'?'Barrier':'Light Screen'}`:'',r.weatherHit?WEATHER_IN[dmgState().weather]:'',r.crit?'on a critical hit':''].filter(Boolean).join(' ');
-  const lo=r.rolls[0],hi=r.rolls[r.rolls.length-1],pct=x=>+(x/d.raw.hp*100).toFixed(1);
-  return `${left} vs. ${right}${extra?' '+extra:''}: ${lo}-${hi} (${pct(lo)} - ${pct(hi)}%) -- ${koText(r.rolls,hp)}`;
+  const left=`${stage(aS)}${lv(A)}${ev(A,r.aK)}${r.burn?'burned ':''}${(r.abA||[]).map(x=>esc(x)+' ').join('')}${esc(label('pokemon',A.p))}${Number(A.mult)!==1?` (×${A.mult})`:''} ${mv}`;
+  const right=`${stage(dS)}${lv(D)}${g>=3?`${D.ev.hp||0} HP / `:''}${ev(D,r.dK).trim()} ${(r.abD||[]).map(x=>esc(x)+' ').join('')}${esc(label('pokemon',D.p))}`.replace(/\s+/g,' ').trim();
+  const extra=[r.screen?`through ${r.aK==='atk'?'Barrier':'Light Screen'}`:'',(r.fieldHit||[]).length?'in '+r.fieldHit.join(' and '):'',r.crit?'on a critical hit':''].filter(Boolean).join(' ');
+  return `${left} vs. ${right}${extra?' '+extra:''}: ${lo}-${hi} (${pct(lo)} - ${pct(hi)}%) -- ${koText(r.dist,hp)}`;
 }
 function dmgPanel(i,g){
   const s=dmgState().sides[i],p=S.pokemon[s.p],old=g<=2,st=p?dmgStats(s,g):null,pfx=`dc-${i}-`;
@@ -873,32 +1183,45 @@ function dmgPanel(i,g){
     return `<tr><th scope="row">${STAT_SHORT[k]}<span class="natmark" id="${pfx}nat-${k}"></span></th><td class="num mono">${b}</td><td>${a}</td><td>${c}</td><td class="num mono calcres" id="${pfx}out-${k}"></td><td>${k==='hp'?'':stageSel(k)}</td></tr>`;
   };
   const nat=old?'':`<label class="ctl">Nature<select id="${pfx}nature"><option value="">Neutral</option>${NATURES.map((r,x)=>r.map((n,y)=>x===y?'':`<option${s.nature===n?' selected':''} value="${n}">${n} (+${STAT_SHORT[NATURE_STATS[x][0]]}, −${STAT_SHORT[NATURE_STATS[y][0]]})</option>`).join('')).join('')}</select></label>`;
-  const moveRow=(m,j)=>`<div class="dcmove"><input class="calcin" id="${pfx}mv-${j}" list="dl-moves" value="${esc(m)}" autocomplete="off" aria-label="Move ${j+1}"><span class="mono muted" id="${pfx}mvbp-${j}"></span><span id="${pfx}mvtype-${j}"></span><span class="muted" id="${pfx}mvcat-${j}"></span><label class="check dccrit"><input type="checkbox" id="${pfx}crit-${j}"${s.crits[j]?' checked':''}>Crit</label></div>`;
+  const moveRow=(m,j)=>`<div class="dcmove"><input class="calcin" id="${pfx}mv-${j}" list="dl-moves" value="${esc(m)}" autocomplete="off" aria-label="Move ${j+1}"><span class="mono muted" id="${pfx}mvbp-${j}"></span><span id="${pfx}mvtype-${j}"></span><span class="muted" id="${pfx}mvcat-${j}"></span><label class="check dccrit"><input type="checkbox" id="${pfx}crit-${j}"${s.crits[j]?' checked':''}>Crit</label><span class="dcmx" id="${pfx}mvx-${j}"></span></div>`;
   return `<section class="card dcpanel">${pick}
   <div class="dcid">${pokeTile(p,e,g,56)}<div style="min-width:0"><a class="name" href="#p-${esc(s.p)}" style="font-size:18px">${esc(pname(p))}</a>${(e.types||[]).length?chips(e.types):''}</div><label class="ctl" style="margin-left:auto;width:84px">Level<input id="${pfx}level" type="number" min="1" max="100" value="${esc(s.level)}"></label></div>
   <div class="box" style="border:0"><table class="calc"><thead><tr><th></th><th class="num">Base</th><th>${old?'DVs':'IVs'}</th><th>${old?'Stat Exp':'EVs'}</th><th class="num"></th><th>Boost</th></tr></thead><tbody>${statsAt(e,g).map(row).join('')}</tbody></table></div>
   <p class="hint" id="${pfx}evtot"></p>
-  <div class="fgrid">${nat}<label class="ctl">Status<select id="${pfx}status">${STATUS_OPTS.map(([v,l])=>`<option value="${v}"${s.status===v?' selected':''}>${l}</option>`).join('')}</select></label><label class="ctl">Extra multiplier<input id="${pfx}mult" type="number" min="0" step="0.1" value="${esc(s.mult)}" title="Items and abilities, like 1.5 for a boosting item. Applies to this Pokémon's attacks."></label></div>
+  <div class="fgrid">${nat}<label class="ctl">Status<select id="${pfx}status"><option value="">Healthy</option>${majorStatuses(g).map(x=>`<option value="${esc(x.id)}"${s.status===x.id?' selected':''}>${esc(x.name)}</option>`).join('')}</select></label><label class="ctl">Extra multiplier<input id="${pfx}mult" type="number" min="0" step="0.1" value="${esc(s.mult)}" title="Held items, like 1.5 for a boosting item. Applies to this Pokémon's attacks."></label></div>
+  ${dmgAbilityPanel(i,g,s,st)}
   <div class="dchp"><span style="font-weight:600">Current HP</span><input class="calcin" id="${pfx}hpv" type="number" min="0" max="${st.raw.hp}" value="${dmgCurHP(s,st)}" aria-label="Current HP"><span class="mono">/ ${st.raw.hp}</span><input class="calcin" id="${pfx}hp" type="number" min="0" max="100" value="${Math.floor(dmgCurHP(s,st)/st.raw.hp*100)}" aria-label="Current HP percent" style="width:64px"><span>%</span></div>
   <div class="hpbar" aria-hidden="true"><i id="${pfx}hpbar"></i></div>
   <div class="dcmoves">${s.moves.map(moveRow).join('')}</div></section>`;
+}
+/* Each side's abilities: one line per slot, with a choice from Gen IV when a slot has several. Below them, ticks for things the
+   calculator can't see: a condition like Flash Fire's, or a partner's boost like Director's. */
+function dmgAbilityPanel(i,g,s,st){
+  if(g<3)return '';
+  const pfx=`dc-${i}-`,ab=dmgAbilities(s,st,g),D=dmgState(),opp=dmgAbilities(D.sides[1-i],D.sides[1-i].p?dmgStats(D.sides[1-i],g):null,g);
+  if(!ab.slots.length)return '<p class="hint" style="margin:0">No abilities set for this Pokémon.</p>';
+  const slot=(o,k)=>`<div class="dcab"><span class="dclbl">${esc(SLOT_NAMES[k]||'Ability')}</span>${g>=4&&o.length>1?`<select class="dcabsel" id="${pfx}ab-${k}" aria-label="${esc(SLOT_NAMES[k]||'Ability')}">${o.map(a=>`<option value="${esc(a)}"${(o.includes(s.abil?.[k])?s.abil[k]:o[0])===a?' selected':''}>${esc(label('abilities',a))}</option>`).join('')}</select>`:o.map(a=>`<a href="#a-${esc(a)}">${esc(label('abilities',a))}</a>`).join(' / ')}</div>`;
+  const ticks=[];let n=0;
+  for(const y of ab.own)for(const c of [y.x.typeBoostIf,y.x.boostIf])if(manualCond(c)&&!ticks.some(t=>t.a===y.a)){const auto=c.k==='partner'&&opp.own.some(z=>z.a===c.a);ticks.push({a:y.a,html:`<label class="check"><input type="checkbox" id="${pfx}flag-${n++}" data-ab="${esc(y.a)}"${auto||s.flags?.[y.a]?' checked':''}${auto?' disabled':''}>${esc(y.name)}: ${esc(condText(c))}${auto?' (the other side has it)':''}</label>`})}
+  for(const y of ab.ext)ticks.push({a:y.a,html:`<label class="check"><input type="checkbox" id="${pfx}ext-${n++}" data-ab="${esc(y.a)}"${s.ext?.[y.a]?' checked':''}>Boosted by a partner's ${esc(y.name)}${y.from.length?` (${y.from.map(q=>esc(pname(q,g))).join(' or ')})`:''}</label>`});
+  return `<div class="dcabs"><span style="font-weight:600">Abilities</span>${ab.slots.map(slot).join('')}${ticks.length?`<div class="dcticks">${ticks.map(t=>t.html).join('')}</div>`:''}${grounded(st,ab)?'':'<p class="hint" style="margin:0">Not grounded: terrain boosts don’t hit it.</p>'}</div>`;
 }
 function dmgField(g){
   const D=dmgState(),name=i=>esc(S.pokemon[D.sides[i].p]?pname(D.sides[i].p):`Pokémon ${i+1}`);
   const tog=(i,k,l)=>`<button type="button" class="btn small" data-act="dmg-tog" data-v="${i}|${k}" aria-pressed="${!!D.sides[i][k]}">${l}</button>`;
   return `<section class="card dcfield"><h2>Field</h2>
-  ${g>=2?`<div class="dcgroup"><span class="dclbl">Weather</span><div class="btns" role="group" aria-label="Weather">${WEATHER.filter(x=>x[2]<=g).map(([v,l])=>`<button type="button" class="btn small" data-act="dmg-weather" data-v="${v}" aria-pressed="${D.weather===v}">${l}</button>`).join('')}</div></div>`:''}
+  ${[['Weather','dmg-weather',fieldOn(D.weather,'Weather',g)],['Terrain','dmg-terrain',fieldOn(D.terrain,'Terrain',g)]].map(([grp,act,cur])=>{const o=fieldOpts(grp,g);return o.length?`<div class="dcgroup"><span class="dclbl">${grp}</span><div class="btns" role="group" aria-label="${grp}">${[{id:'',name:'None'},...o].map(x=>`<button type="button" class="btn small" data-act="${act}" data-v="${esc(x.id)}" aria-pressed="${cur===x.id}">${esc(x.name)}</button>`).join('')}</div></div>`:''}).join('')}
   <div class="dcsides">${[0,1].map(i=>`<div class="dcgroup"><span class="dclbl">${name(i)}'s side</span><div class="btns" style="flex-direction:column;align-items:stretch">${SIDE_TOGGLES.map(([k,l])=>tog(i,k,l)).join('')}</div></div>`).join('')}</div>
   <div class="dcgroup"><span class="dclbl">Speed</span><div id="dc-speed" class="hint"></div></div>
   <button type="button" class="btn" data-act="dmg-swap" style="width:100%">Swap sides</button></section>`;
 }
 function calcPage(){
   const g=UI.gen,D=dmgState();
-  if(loaded&&S.pokemon[UI.arg]&&D.applied!==UI.arg){D.applied=UI.arg;const s=D.sides[0];s.p=UI.arg;s.moves=['','','',''];s.stages={};s.hpv=null;s.crits=[false,false,false,false]}
+  if(loaded&&S.pokemon[UI.arg]&&D.applied!==UI.arg){D.applied=UI.arg;const s=D.sides[0];s.p=UI.arg;s.moves=['','','',''];s.stages={};s.hpv=null;s.crits=[false,false,false,false];s.ups=[false,false,false,false];s.cnts=[1,1,1,1];s.abil=[];s.flags={};s.ext={}}
   const top=titleBar('Damage Calculator',`Gen ${ROMAN[g]} formulas, from the Battle Mechanics page.`);
   if(!loaded)return top+loading();
   return top+`<section class="card dcres" id="dc-res"></section><div class="dcgrid">${dmgPanel(0,g)}${dmgField(g)}${dmgPanel(1,g)}</div>
-  <p class="hint">Every random roll is worked out. KO chances assume each hit lands with the same settings. Fixed-damage moves, multi-hit moves and other move effects aren't worked out. Barrier and Light Screen double the defending stat, and crits ignore them.</p>`;
+  <p class="hint">Every random roll is worked out. KO chances assume each use lands with the same settings. Multi-hit moves count every hit, each number of hits equally likely. Fixed damage, power that changes (HP, friendship at its best, the target's weight, Weather Ball, hits in a row, Stockpiles) and power multipliers you tick are worked out. Abilities use the numbers saved on them: power for qualifiers and types, stat multipliers, damage taken by type and immunities, with their conditions checked against HP, status, weather and terrain. Weather and terrain use the numbers saved on each one in Battle Mechanics; terrain boosts only hit grounded targets, so not Flying types or Pokémon with a Not grounded ability. Items, counterattacks and other move effects aren't worked out. Barrier and Light Screen double the defending stat, and crits ignore them. Critical hits do ×2 in Gens I–II and ×1.5 from Gen III.</p>`;
 }
 // Fills every number and the results. Called after drawing and on every edit, so the box you're typing in keeps focus.
 function dmgFill(){
@@ -916,30 +1239,40 @@ function dmgFill(){
     const bar=$(pfx+'hpbar');if(bar){bar.style.width=pc.toFixed(1)+'%';bar.className=pc>50?'good':pc>20?'mid':'low'}
     s.moves.forEach((nm,j)=>{const mid=byName('moves',nm),m=mid?effMove(S.moves[mid],g):{};
       const bp=$(pfx+'mvbp-'+j),ty=$(pfx+'mvtype-'+j),ca=$(pfx+'mvcat-'+j);
-      if(bp)bp.textContent=m.power?m.power+' BP':'';if(ty)ty.innerHTML=m.type?chipText(m.type):'';if(ca)ca.textContent=m.category||''});
+      if(bp)bp.textContent=m.power?m.power+' BP':'';if(ty)ty.innerHTML=m.type?chipText(m.type):'';if(ca)ca.textContent=m.category||'';
+      // Options for moves whose power depends on the situation: hits in a row or Stockpiles, and when a power multiplier applies.
+      const mx=$(pfx+'mvx-'+j),x=m.mech||{},cnt=x.powerBy==='streak'?[5,'Hit']:x.powerBy==='stockpile'?[3,'Stockpiles']:null,key=[mid,cnt?.[1],x.powerUp?.when,!!x.powerUp?.if].join('|');
+      if(mx&&mx.dataset.k!==key){mx.dataset.k=key;s.ups=s.ups||[];s.cnts=s.cnts||[];
+        mx.innerHTML=(cnt?`<label class="check">${cnt[1]}<select class="calcin" id="${pfx}cnt-${j}" style="width:56px">${Array.from({length:cnt[0]},(_,n)=>`<option value="${n+1}"${(s.cnts[j]||1)===n+1?' selected':''}>${n+1}</option>`).join('')}</select></label>`:'')+(x.powerUp&&!x.powerUp.if?`<label class="check"><input type="checkbox" id="${pfx}up-${j}"${s.ups[j]?' checked':''}>×${esc(x.powerUp.mult)} ${esc(x.powerUp.when)}</label>`:'')}});
   });
   if(ok[0]&&ok[1]){
-    const a=dmgSpeed(D.sides[0],st[0]),b=dmgSpeed(D.sides[1],st[1]);
-    $('dc-speed').innerHTML=a===b?`Speed tie at ${a}.`:`<b>${name(a>b?0:1)}</b> moves first: ${Math.max(a,b)} to ${Math.min(a,b)}.`;
+    const ab=[0,1].map(i=>dmgAbilities(D.sides[i],st[i],g)),field=fieldAfter({w:fieldOn(D.weather,'Weather',g),t:fieldOn(D.terrain,'Terrain',g)},ab[0],ab[1]).f;
+    const sp=[0,1].map(i=>dmgSpeed(D.sides[i],st[i],g,field,ab[i],ab[1-i])),a=sp[0].v,b=sp[1].v;
+    const tie=a===b&&[0,1].filter(i=>abWith(ab[i].own,'winsTies'));
+    $('dc-speed').innerHTML=(a===b?(tie.length===1?`<b>${name(tie[0])}</b> moves first.`:`Speed tie: each has a <b>50%</b> chance to go first.`):(()=>{const f=a>b?0:1,w=1-f,fs=sp[f],o=slowFirst(sp[f].v,sp[w].v);
+      if(fs.up.length||!o.chance)return `<b>${name(f)}</b> moves first.`;
+      
+      return `<b>${name(f)}</b> moves first. ${name(w)} has a <b>${o.chance}%</b> chance to go first.`})());
   }else $('dc-speed').textContent='Pick two Pokémon.';
   const res=$('dc-res');
   if(!ok[0]||!ok[1]){res.innerHTML='<p class="muted" style="margin:0">Pick a Pokémon on each side to see damage.</p>';return}
   // Every move's result, then the one picked for details.
   const R=[0,1].map(i=>{const j=1-i,A=D.sides[i],Df=D.sides[j],hp=Math.max(1,dmgCurHP(Df,st[j]));
-    return A.moves.map((nm,k)=>{if(!nm.trim())return null;const mid=byName('moves',nm);return {mid,nm,hp,r:mid?dmgRolls(g,A,st[i],Df,st[j],mid,D.weather,A.crits[k]):{why:'Not in your Moves list'}}})});
+    return A.moves.map((nm,k)=>{if(!nm.trim())return null;const mid=byName('moves',nm);return {mid,nm,hp,r:mid?dmgRolls(g,A,st[i],Df,st[j],mid,{w:D.weather,t:D.terrain},A.crits[k],{up:A.ups?.[k],cnt:A.cnts?.[k]}):{why:'Not in your Moves list'}}})});
   const valid=(i,k)=>R[i][k]&&!R[i][k].r.why;
   if(!valid(D.sel.i,D.sel.j)){const f=[[0,0],[0,1],[0,2],[0,3],[1,0],[1,1],[1,2],[1,3]].find(([i,k])=>valid(i,k));if(f)D.sel={i:f[0],j:f[1]}}
   const btns=i=>`<div class="dcmovebtns"><span class="dclbl">${name(i)}'s moves (select one for details)</span>${R[i].map((x,k)=>{if(!x)return '';const r=x.r,mx=st[1-i].raw.hp;
-    const val=r.why?`<small>${esc(r.why==='Status move'?'Status':r.why)}</small>`:`<small class="mono">${+(r.rolls[0]/mx*100).toFixed(1)} - ${+(r.rolls[r.rolls.length-1]/mx*100).toFixed(1)}%</small>`;
+    const val=r.why?`<small>${esc(r.why==='Status move'?'Status':r.why)}</small>`:r.immuneBy?`<small>${esc(r.immuneBy)}: immune</small>`:`<small class="mono">${+(r.lo/mx*100).toFixed(1)} - ${+(r.hi/mx*100).toFixed(1)}%</small>`;
     return `<button type="button" class="btn dcmb" data-act="dmg-sel" data-v="${i}|${k}" aria-pressed="${D.sel.i===i&&D.sel.j===k}"${r.why?' disabled':''}><span>${esc(x.mid?label('moves',x.mid):x.nm)}</span>${val}</button>`}).join('')}</div>`;
   const pick=valid(D.sel.i,D.sel.j)?R[D.sel.i][D.sel.j]:null;
   let detail='<p class="muted" style="margin:0">None of the moves do damage yet.</p>';
   if(pick){
-    const i=D.sel.i,j=1-i,r=pick.r,mx=st[j].raw.hp,lo=r.rolls[0],hi=r.rolls[r.rolls.length-1],cur=pick.hp/mx*100,lp=Math.min(lo/mx*100,cur),hp2=Math.min(hi/mx*100,cur);
+    const i=D.sel.i,j=1-i,r=pick.r,mx=st[j].raw.hp,lo=r.lo,hi=r.hi,cur=pick.hp/mx*100,lp=Math.min(lo/mx*100,cur),hp2=Math.min(hi/mx*100,cur);
     detail=`<p class="dcdesc">${dmgDesc(g,D.sides[i],st[i],D.sides[j],st[j],pick.mid,r,pick.hp)}</p>
     <div class="dmgbar" aria-hidden="true"><i class="cur" style="width:${cur.toFixed(1)}%"></i><i class="lo" style="width:${lp.toFixed(1)}%"></i><i class="hi" style="left:${lp.toFixed(1)}%;width:${Math.max(0,hp2-lp).toFixed(1)}%"></i></div>
     <p class="hint" style="margin:6px 0 0"><span class="key lo"></span>lowest roll <span class="key hi"></span>highest roll <span class="key cur"></span>HP left</p>
-    <p class="hint" style="margin-top:8px">Possible damage amounts: (${r.rolls.join(', ')})</p>`;
+    ${(r.mods||[]).length?`<div class="dcmods"><span class="dclbl">What went into it</span><ul>${r.mods.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+    <p class="hint" style="margin-top:8px">${r.fixed?'Fixed damage, no random roll.':`Possible damage amounts${r.hits?' per hit':''}: (${r.rolls.join(', ')})`}</p>`;
   }
   res.innerHTML=`<div class="dcbtnrow">${btns(0)}${btns(1)}</div>${detail}`;
 }
@@ -947,8 +1280,11 @@ function dmgInput(el){
   const D=dmgState(),x=el.id.match(/^dc-(\d)-(\w+)(?:-(\w+))?$/);if(!x)return;
   const i=+x[1],s=D.sides[i],f=x[2],k=x[3];
   if(f==='p'||f==='load')return; // handled on change
-  if(el.type==='checkbox'){if(f==='crit')s.crits[+k]=el.checked}
-  else if(f==='nature'||f==='status')s[f]=el.value;
+  if(el.type==='checkbox'){if(f==='crit')s.crits[+k]=el.checked;else if(f==='up')(s.ups=s.ups||[])[+k]=el.checked;else if(f==='flag')(s.flags=s.flags||{})[el.dataset.ab]=el.checked;else if(f==='ext')(s.ext=s.ext||{})[el.dataset.ab]=el.checked}
+  else if(f==='ab'){(s.abil=s.abil||[])[+k]=el.value;render();return}
+  else if(f==='status'){s.status=el.value;render();return}
+  else if(f==='cnt')(s.cnts=s.cnts||[])[+k]=+el.value;
+  else if(f==='nature')s[f]=el.value;
   else if(f==='mv')s.moves[+k]=el.value;
   else if(f==='st')s.stages[k]=+el.value;
   else{
@@ -965,7 +1301,7 @@ function dmgInput(el){
 }
 function dmgPick(el){
   const D=dmgState(),i=+el.id[3],s=D.sides[i];
-  if(el.id.endsWith('-p')){const id=byName('pokemon',el.value);if(!id||id===s.p)return;Object.assign(s,{p:id,moves:['','','',''],stages:{},hpv:null,crits:[false,false,false,false]});render();return}
+  if(el.id.endsWith('-p')){const id=byName('pokemon',el.value);if(!id||id===s.p)return;Object.assign(s,{p:id,moves:['','','',''],stages:{},hpv:null,crits:[false,false,false,false],ups:[false,false,false,false],cnts:[1,1,1,1],abil:[],flags:{},ext:{}});render();return}
   const [tid,ei,ti,mi]=el.value.split('|'),e=S.trainers[tid]?.encounters?.[+ei];if(!e)return;
   const m=encTeams(e)[+ti]?.team?.[+mi];if(!m)return;
   const num=o=>Object.fromEntries(Object.entries(o||{}).filter(([,v])=>v!==''&&v!=null).map(([k,v])=>[k,Number(v)||0]));
@@ -982,26 +1318,56 @@ function abilityPage(id){
   const e=eff(a,g),mults=Object.entries(e.statMults||{}).filter(([k,m])=>m>0&&m!==1).map(([k,m])=>`${(BOOST_STATS.find(s=>s[0]===k)||[,k])[1]} ×${m}`);
   const users=rows('pokemon').filter(p=>(p.debut||1)<=g).map(p=>({p,i:(eff(p,g).abilitySlots||[]).findIndex(o=>o.includes(id))})).filter(x=>x.i>=0)
     .sort((x,y)=>(x.p.dex??1e9)-(y.p.dex??1e9)||pname(x.p,g).localeCompare(pname(y.p,g)));
-  const defs=[e.immuneTo&&`<div><dt>Grants immunity to</dt><dd>${chip(e.immuneTo)}</dd></div>`,mults.length&&`<div><dt>Stat multipliers</dt><dd>${esc(mults.join(', '))}${e.boostWhen?` <span class="muted">(${esc(e.boostWhen)})</span>`:''}</dd></div>`].filter(Boolean).join('');
+  const qb=Object.entries(e.moveBoosts||{}),qx=e.blocksMoves||[],qAll=[...new Set([...qb.map(x=>x[0]),...qx])];
+  // Moves this ability touches: by qualifier (boost or immunity) or, for damaging moves, by type boost. mult is the combined power multiplier.
+  const tbAll=e.typeBoosts||{},anyTb=Object.keys(tbAll).length;
+  const qMoves=qAll.length||anyTb?rows('moves').filter(m=>(m.debut||1)<=g).map(m=>{const me=effMove(m,g),q=qAll.length?moveQuals(me,g).filter(x=>qAll.includes(x)):[],tb=me.category!=='Status'&&tbAll[me.type]!=null?tbAll[me.type]:null,mult=[...new Set(q)].reduce((t,x)=>e.moveBoosts?.[x]!=null?t*e.moveBoosts[x]:t,tb??1);return {m,me,q,tb,mult}}).filter(x=>x.q.length||x.tb!=null).sort((p,q)=>p.m.name.localeCompare(q.m.name)):[];
+  const boostedPow=x=>{const pw=x.me.power;if(pw==null||pw==='')return '<span class="muted">—</span>';return x.mult!==1?`<span class="mono">${pw} → <b>${Math.floor(pw*x.mult)}</b></span>`:`<span class="mono">${pw}</span>`};
+  const tm=Object.entries(abTypeMults(e)),tmGroup=(lab,f)=>{const x=tm.filter(([t,m])=>f(m));return x.length&&`<div><dt>${lab}</dt><dd><span class="chips">${x.map(([t,m])=>`<span class="abimm">${chip(t)}<small>×${mult(m)}</small></span>`).join('')}</span></dd></div>`};
+  const defs=[e.airborne&&'<div><dt>Not grounded</dt><dd>Terrain boosts don’t hit it</dd></div>',...abExtraLines(e),tmGroup('Grants immunity to',m=>m===0),tmGroup('Takes less damage from',m=>m>0&&m<1),tmGroup('Takes more damage from',m=>m>1),Object.keys(e.typeBoosts||{}).length&&`<div><dt>Powers up types</dt><dd><span class="chips">${Object.entries(e.typeBoosts).map(([t,x])=>`<span class="abimm">${chip(t)}<small>×${x}</small></span>`).join('')}</span>${e.typeBoostIf?` <span class="muted">(${esc(condText(e.typeBoostIf))})</span>`:''}</dd></div>`,qb.length&&`<div><dt>Powers up moves</dt><dd><span class="chips">${qb.map(([q,x])=>`<span class="abimm">${qualPill(q)}<small>×${x}</small></span>`).join('')}</span></dd></div>`,qx.length&&`<div><dt>Immune to moves</dt><dd><span class="chips">${qx.map(qualPill).join('')}</span></dd></div>`,(e.induces||[]).length&&`<div><dt>Induces</dt><dd>${e.induces.map(x=>`${effLink(x.e)}${x.how?` <span class="muted">(${esc(x.how)})</span>`:''}`).join('<br>')}</dd></div>`,mults.length&&`<div><dt>Stat multipliers</dt><dd>${esc(mults.join(', '))}${e.boostIf?` <span class="muted">(${esc(condText(e.boostIf))})</span>`:''}${(e.appliesTo||[]).length?`<br><span class="muted">Applies to</span> ${e.appliesTo.map(p=>S.pokemon[p]?`<a href="#p-${esc(p)}">${esc(pname(p,g))}</a>`:esc(p)).join(', ')}`:''}</dd></div>`].filter(Boolean).join('');
   return `<a href="#abilities" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Abilities</a>
   <section class="hero"><div class="grow"><span class="mono">Debuted in Gen ${ROMAN[a.debut||3]}</span><h1>${esc(a.name)}</h1></div>${canEdit?`<button type="button" class="btn" data-act="edit-abilities" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} data</button>`:''}</section>
   <section class="card"><h2>Effect</h2>${defs?`<dl class="defs" style="margin-bottom:14px">${defs}</dl>`:''}<p style="margin:0">${dash(e.effect)}</p>${e.flavor?`<p class="flavor" style="margin:10px 0 0">${esc(e.flavor)}</p>`:''}</section>
+  ${qAll.length||anyTb?`<section class="card"><h2>Moves it affects in Gen ${ROMAN[g]}</h2>${qMoves.length?`<div class="box" style="border:0"><table><thead><tr><th>Move</th><th>Type</th><th>Qualifier</th><th>Effect</th><th style="width:28%">Power</th></tr></thead><tbody>${qMoves.map(x=>{const {m,me,q,tb}=x;return `<tr><td class="name"><a href="#m-${esc(m.id)}">${esc(m.name)}</a></td><td>${me.type?chip(me.type):'—'}</td><td>${q.length?`<span class="chips">${q.map(qualPill).join('')}</span>`:'<span class="muted">—</span>'}</td><td>${[tb!=null&&`×${tb} power (${esc(me.type)} type${e.typeBoostIf?`, ${esc(condText(e.typeBoostIf))}`:''})`,...q.map(y=>e.moveBoosts?.[y]!=null?`×${e.moveBoosts[y]} power`:'Doesn’t affect the holder')].filter((y,i,a)=>y&&a.indexOf(y)===i).join(', ')}</td><td>${boostedPow(x)}</td></tr>`}).join('')}</tbody></table></div>`:`<p class="muted" style="margin:0">${qAll.length?`No moves have ${qAll.map(esc).join(' or ')} set yet. Add qualifiers when editing a move.`:'No damaging moves of the boosted types yet.'}</p>`}</section>`:''}
   <section class="card"><h2>Pokémon with it in Gen ${ROMAN[g]}</h2>${users.length?`<div class="box" style="border:0"><table><thead><tr><th>No.</th><th>Pokémon</th><th>Slot</th></tr></thead><tbody>${users.map(x=>`<tr><td class="mono muted">${pad(x.p.dex)}</td><td class="name">${pokeLink(x.p.id)}</td><td>${SLOT_NAMES[x.i]||'—'}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No Pokémon have it yet.</p>'}</section>`;
+}
+/* A status condition or battle/field effect's own page: its effect, plus longer notes saved per generation like its other data. */
+const paras=t=>String(t||'').split(/\n[ \t]*\n/).map(x=>x.replace(/^\n+/,'').trimEnd()).filter(x=>x.trim()).map(x=>`<p class="wide ptext" style="margin:0 0 10px">${esc(x)}</p>`).join('');
+function effectPage(id){
+  const raw=S.effects[id];
+  if(!raw)return loaded?emptyMsg('This effect is not in your list.'):loading();
+  const x={id,...raw},g=UI.gen;
+  if((x.debut||1)>g)return notThere(x.name,x.debut,'#mechanics');
+  const e=eff(x,g),kind=x.kind==='status'?'Status condition':'Battle & field effect';
+  const byMoves=rows('moves').filter(m=>(m.debut||1)<=g).map(m=>({m,i:(effMove(m,g).inflicts||[]).filter(y=>y.e===id)})).filter(y=>y.i.length).sort((p,q)=>p.m.name.localeCompare(q.m.name));
+  const causers=g<3?[]:rows('abilities').filter(a=>(a.debut||3)<=g).map(a=>({a,i:(eff(a,g).induces||[]).find(y=>y.e===id)})).filter(y=>y.i).sort((p,q)=>p.a.name.localeCompare(q.a.name));
+  const hist=[];GENS.filter(y=>y>=(x.debut||1)).forEach(y=>{const f=eff(x,y),k=JSON.stringify([f.group,f.effect]);const last=hist[hist.length-1];if(last&&last.k===k)last.to=y;else hist.push({k,from:y,to:y,f})});
+  return `<a href="#mechanics" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Battle Mechanics</a>
+  <section class="hero"><div class="grow"><span class="mono">${esc(kind)}${e.group?` · ${esc(e.group)}`:''} · Debuted in Gen ${ROMAN[x.debut||1]}</span><h1>${esc(x.name)}</h1></div>${canEdit?`<button type="button" class="btn" data-act="edit-effects" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} data</button>`:''}</section>
+  <section class="card"><h2>Effect</h2>${(()=>{const l=[...Object.entries(e.typeBoosts||{}).map(([t,m])=>`${chip(t)} moves ×${m}${e.grounded?' against grounded Pokémon':''}`),...(e.typeStats||[]).map(z=>`${chip(z.type)} Pokémon: ${esc(typeStatText(z).split(': ')[1])}`),...(e.speedMult?[`Speed ×${e.speedMult} for Pokémon that aren't ${(e.speedExcept||[]).map(chip).join(' or ')||'any type'}`]:[])];return l.length?`<dl class="defs" style="margin-bottom:14px"><div><dt>In battle</dt><dd>${l.join('<br>')}</dd></div></dl>`:''})()}<p style="margin:0">${dash(e.effect)}</p>${e.flavor?`<p class="flavor" style="margin:10px 0 0">${esc(e.flavor)}</p>`:''}</section>
+  ${byMoves.length?`<section class="card"><h2>Moves that cause it in Gen ${ROMAN[g]}</h2><div class="box" style="border:0"><table><thead><tr><th>Move</th><th>Type</th><th>Affects</th><th>Chance</th></tr></thead><tbody>${byMoves.flatMap(({m,i})=>i.map(y=>{const me=effMove(m,g);return `<tr><td class="name"><a href="#m-${esc(m.id)}">${esc(m.name)}</a></td><td>${me.type?chip(me.type):'—'}</td><td>${y.who==='user'?'User':y.who==='field'?'Field':'Target'}</td><td class="mono">${y.chance!=null?y.chance+'%':'Always'}</td></tr>`})).join('')}</tbody></table></div></section>`:''}
+  ${causers.length?`<section class="card"><h2>Abilities that cause it in Gen ${ROMAN[g]}</h2><div class="box" style="border:0"><table><thead><tr><th>Ability</th><th>When</th></tr></thead><tbody>${causers.map(y=>`<tr><td class="name"><a href="#a-${esc(y.a.id)}">${esc(y.a.name)}</a></td><td>${dash(y.i.how)}</td></tr>`).join('')}</tbody></table></div></section>`:''}
+  <section class="card"><h2>More information</h2>${e.details?paras(e.details):`<p class="muted" style="margin:0">Nothing here yet.${canEdit?' Use Edit to add notes for this generation.':''}</p>`}</section>
+  ${hist.length>1?`<section class="card"><h2>By generation</h2><div class="box" style="border:0"><table><thead><tr><th>Gens</th><th>Group</th><th>Actual effect</th></tr></thead><tbody>${hist.map(h=>`<tr><td class="name">${h.from===h.to?ROMAN[h.from]:ROMAN[h.from]+' to '+ROMAN[h.to]}</td><td>${dash(h.f.group)}</td><td>${dash(h.f.effect)}</td></tr>`).join('')}</tbody></table></div></section>`:''}`;
 }
 function movePage(id){
   const raw=S.moves[id];
   if(!raw)return loaded?emptyMsg('This move is not in your list.'):loading();
-  const m={id,...raw},g=UI.gen;
+  const g=UI.gen,m={id,...raw,name:mname(raw,g)};
   if((m.debut||1)>g)return notThere(m.name,m.debut,'#moves');
   const e=effMove(m,g);
-  const hist=[];GENS.filter(x=>x>=(m.debut||1)).forEach(x=>{const f=effMove(m,x),k=JSON.stringify([f.type,f.category,f.power,f.accuracy,f.pp,f.target,f.priority,x>=CONTACT_FROM?f.contact:null]);const last=hist[hist.length-1];if(last&&last.k===k)last.to=x;else hist.push({k,from:x,to:x,f})});
-  const learn=(e.learners||[]).slice().sort((a,b)=>(S.pokemon[a.p]?.dex??1e9)-(S.pokemon[b.p]?.dex??1e9)||label('pokemon',a.p).localeCompare(label('pokemon',b.p))||learnOrder(a.how,b.how));
+  const hist=[];GENS.filter(x=>x>=(m.debut||1)).forEach(x=>{const f=effMove(m,x),k=JSON.stringify([mname(raw,x),f.type,f.category,f.power,f.accuracy,f.pp,f.target,f.priority,x>=CONTACT_FROM?f.contact:null]);const last=hist[hist.length-1];if(last&&last.k===k)last.to=x;else hist.push({k,from:x,to:x,f})});
+  const renamed=new Set(GENS.filter(x=>x>=(m.debut||1)).map(x=>mname(raw,x))).size>1;
+  const learn=(e.learners||[]).slice().sort((a,b)=>(S.pokemon[a.p]?.dex??1e9)-(S.pokemon[b.p]?.dex??1e9)||label('pokemon',a.p).localeCompare(label('pokemon',b.p))||learnOrder(a.how,b.how,evoLevel(a.p,g)));
   return `<a href="#moves" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Moves</a>
   <section class="hero"><div class="grow"><h1>${esc(m.name)}</h1><div class="chips">${e.type?chip(e.type):''}${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:''}</div></div>
   <dl class="bigstats"><div><dt>Power</dt><dd>${dash(e.power)}</dd></div><div><dt>Accuracy</dt><dd>${dash(e.accuracy)}</dd></div><div><dt>PP</dt><dd>${dash(e.pp)}</dd></div><div><dt>Priority</dt><dd>${dash(prioText(e.priority))}</dd></div><div><dt>Debut</dt><dd>Gen ${ROMAN[m.debut||1]}</dd></div></dl>${canEdit?`<button type="button" class="btn" data-act="edit-moves" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} data</button>`:''}</section>
-  <section class="card"><h2>Effect</h2><dl class="defs" style="margin-bottom:14px"><div><dt>Target</dt><dd>${dash(TARGETS[e.target])}</dd></div>${g>=CONTACT_FROM?`<div><dt>Makes contact</dt><dd>${dash(contactText(e.contact))}</dd></div>`:''}</dl><p style="margin:0">${dash(e.effect)}</p>${e.flavor?`<p class="flavor" style="margin:10px 0 0">${esc(e.flavor)}</p>`:''}</section>
-  <section class="card"><h2>By generation</h2><div class="box" style="border:0"><table><thead><tr><th>Gens</th><th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">PP</th><th class="num">Priority</th><th>Target</th><th>Contact</th></tr></thead><tbody>${hist.map(h=>`<tr><td class="name">${h.from===h.to?ROMAN[h.from]:ROMAN[h.from]+' to '+ROMAN[h.to]}</td><td>${dash(h.f.type)}</td><td>${dash(h.f.category)}</td><td class="num mono">${dash(h.f.power)}</td><td class="num mono">${dash(h.f.accuracy)}</td><td class="num mono">${dash(h.f.pp)}</td><td class="num mono">${dash(prioText(h.f.priority))}</td><td>${dash(TARGETS[h.f.target])}</td><td>${h.to<CONTACT_FROM?'<span class="muted">—</span>':dash(contactText(h.f.contact))}</td></tr>`).join('')}</tbody></table></div></section>
-  <section class="card"><h2>Pokémon that learn it in Gen ${ROMAN[g]}</h2>${learn.length?`<div class="box" style="border:0"><table><thead><tr><th>No.</th><th>Pokémon</th><th>How</th></tr></thead><tbody>${learn.map(l=>`<tr><td class="mono muted">${pad(S.pokemon[l.p]?.dex)}</td><td class="name">${pokeLink(l.p)}</td><td>${dash(l.how)}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No learners added yet.</p>'}</section>`;
+  <section class="card"><h2>Effect</h2><dl class="defs" style="margin-bottom:14px"><div><dt>Target</dt><dd>${dash(TARGETS[e.target])}</dd></div>${g>=CONTACT_FROM?`<div><dt>Makes contact</dt><dd>${dash(contactText(e.contact))}</dd></div>`:''}${(e.inflicts||[]).length?`<div><dt>Causes</dt><dd>${e.inflicts.map(inflictText).join('<br>')}</dd></div>`:''}${(e.statChanges||[]).length?`<div><dt>Stat changes</dt><dd>${statChangeLines(e.statChanges).join('<br>')}</dd></div>`:''}${mechLines(e.mech).length?`<div><dt>Mechanics</dt><dd>${mechLines(e.mech).join('<br>')}</dd></div>`:''}${(e.tags||[]).length?`<div><dt>Qualifiers</dt><dd><span class="chips">${e.tags.map(qualPill).join('')}</span></dd></div>`:''}</dl><p style="margin:0">${dash(e.effect)}</p>${e.flavor?`<p class="flavor" style="margin:10px 0 0">${esc(e.flavor)}</p>`:''}</section>
+  ${e.outside?`<section class="card"><h2>Outside of battle effect</h2><p style="margin:0">${dash(e.outside)}</p></section>`:''}
+  ${(r=>r.length?`<section class="card"><h2>Abilities that affect it in Gen ${ROMAN[g]}</h2><dl class="defs">${r.map(({a,boost,block,tb})=>`<div><dt><a href="#a-${esc(a.id)}">${esc(a.name)}</a></dt><dd>${[tb&&`Powers up ${esc(tb.t)} moves ×${tb.m}${tb.when?` (${esc(tb.when)})`:''}`,...boost.map(([q,x])=>`Powers up ${esc(q)} moves ×${x}`),...block.map(q=>`Immune to ${esc(q)} moves`)].filter(Boolean).join('; ')}</dd></div>`).join('')}</dl></section>`:'')(abilitiesForMove(moveQuals(e,g),g,e.type))}
+  ${(t=>t.length?`<section class="card"><h2>Form changes it triggers in Gen ${ROMAN[g]}</h2><dl class="defs">${t.map(({p,x})=>`<div><dt>${pokeLink(p)}</dt><dd>${formRef(x)}${x.kind?` <span class="muted">· ${esc(x.kind)}</span>`:''}</dd></div>`).join('')}</dl></section>`:'')(triggersOf('move',id,g))}
+  <section class="card"><h2>By generation</h2><div class="box" style="border:0"><table><thead><tr><th>Gens</th>${renamed?'<th>Name</th>':''}<th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">PP</th><th class="num">Priority</th><th>Target</th><th>Contact</th></tr></thead><tbody>${hist.map(h=>`<tr><td class="name">${h.from===h.to?ROMAN[h.from]:ROMAN[h.from]+' to '+ROMAN[h.to]}</td>${renamed?`<td>${esc(mname(raw,h.from))}</td>`:''}<td>${dash(h.f.type)}</td><td>${dash(h.f.category)}</td><td class="num mono">${dash(h.f.power)}</td><td class="num mono">${dash(h.f.accuracy)}</td><td class="num mono">${dash(h.f.pp)}</td><td class="num mono">${dash(prioText(h.f.priority))}</td><td>${dash(TARGETS[h.f.target])}</td><td>${h.to<CONTACT_FROM?'<span class="muted">—</span>':dash(contactText(h.f.contact))}</td></tr>`).join('')}</tbody></table></div></section>
+  <section class="card"><h2>Pokémon that learn it in Gen ${ROMAN[g]}</h2>${learn.length?`<div class="box" style="border:0"><table><thead><tr><th>No.</th><th>Pokémon</th><th>How</th></tr></thead><tbody>${learn.map(l=>`<tr><td class="mono muted">${pad(S.pokemon[l.p]?.dex)}</td><td class="name">${pokeLink(l.p)}</td><td>${dash(howText(l.how,l.p,g))}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No learners added yet.</p>'}</section>`;
 }
 
 function trainerList(){
@@ -1105,12 +1471,12 @@ function trainerPage(id){
   const ending=endingOf(t,tl);
   const tlPick=tls.length>1?`<div class="btns" role="group" aria-label="Timeline">${tls.map(k=>`<button type="button" class="btn" data-act="timeline" data-v="${esc(k)}" aria-pressed="${k===tl}">${esc(tlName(k))} timeline</button>`).join('')}</div>`:tls.length?`<p class="muted" style="margin:0">${esc(tlName(tl))} timeline</p>`:'';
   // Under the heading: the games in that section, or the region when none are set.
-  const sub=x=>{const games=[...new Set(enc.filter(e=>eraOf(e)===x.id).map(e=>e.game).filter(Boolean))];return games.length?games.join(' · '):eraShared(x)?'':x.region||''};
+  const sub=x=>{const games=new Map();for(const e of enc)if(eraOf(e)===x.id&&e.game&&!games.has(e.game))games.set(e.game,gameRef(e));return games.size?[...games.values()].join(' · '):esc(eraShared(x)?'':x.region||'')};
   const conds=[...new Set(enc.flatMap(e=>encTeams(e).map(x=>x.when)).filter(Boolean))];
   const pick=conds.includes(UI.when)?UI.when:'';
   const filter=conds.length?`<div class="btns" role="group" aria-label="Show teams for">${[['','All teams'],...conds.map(c=>[c,c])].map(([k,l])=>`<button type="button" class="btn small" data-act="when" data-v="${esc(k)}" aria-pressed="${k===pick}">${esc(l)}</button>`).join('')}</div>`:'';
-  const sections=eras.map(era=>{const g=era.gen,intro=t.stories?.[era.id];return `<h2 class="genhead">${esc(eraName(era.id))} <span>${esc(sub(era))}</span></h2>${intro?`<div class="story"><p class="blurb">${esc(intro)}</p></div>`:''}${enc.filter(e=>eraOf(e)===era.id).map(e=>{const prev=encBefore(enc,e);
-    return `${e.story?`<div class="story"><p class="blurb">${esc(e.story)}</p></div>`:''}<article class="enc"><div class="enchead"><div><h3>${esc(e.label||'Battle')}</h3><p class="muted" style="margin:0">${[e.location,e.game].filter(Boolean).map(esc).join(' · ')||'Location not set'}</p></div>${canEdit?`<div class="btns">${encNeighbor(enc,e,-1)?`<button type="button" class="btn small" data-act="enc-move" data-id="${esc(id)}" data-v="${e.i}" data-d="-1">Move up</button>`:''}${encNeighbor(enc,e,1)?`<button type="button" class="btn small" data-act="enc-move" data-id="${esc(id)}" data-v="${e.i}" data-d="1">Move down</button>`:''}<button type="button" class="btn small" data-act="edit-enc" data-id="${esc(id)}" data-v="${e.i}">Edit</button><button type="button" class="btn small" data-act="copy-enc" data-id="${esc(id)}" data-v="${e.i}">Copy teams to new encounter</button><button type="button" class="btn small danger" data-act="del-enc" data-id="${esc(id)}" data-v="${e.i}">Delete</button></div>`:''}</div>
+  const sections=eras.map(era=>{const g=era.gen,intro=t.stories?.[era.id];return `<h2 class="genhead">${esc(eraName(era.id))} <span>${sub(era)}</span></h2>${intro?`<div class="story"><p class="blurb">${esc(intro)}</p></div>`:''}${enc.filter(e=>eraOf(e)===era.id).map(e=>{const prev=encBefore(enc,e);
+    return `${e.story?`<div class="story"><p class="blurb">${esc(e.story)}</p></div>`:''}<article class="enc"><div class="enchead"><div><h3>${esc(e.label||'Battle')}${e.role?` <span class="pill">${esc(e.role)}</span>`:''}</h3><p class="muted" style="margin:0">${[e.location&&esc(e.location),e.game&&gameRef(e)].filter(Boolean).join(' · ')||'Location not set'}</p></div>${canEdit?`<div class="btns">${encNeighbor(enc,e,-1)?`<button type="button" class="btn small" data-act="enc-move" data-id="${esc(id)}" data-v="${e.i}" data-d="-1">Move up</button>`:''}${encNeighbor(enc,e,1)?`<button type="button" class="btn small" data-act="enc-move" data-id="${esc(id)}" data-v="${e.i}" data-d="1">Move down</button>`:''}<button type="button" class="btn small" data-act="edit-enc" data-id="${esc(id)}" data-v="${e.i}">Edit</button><button type="button" class="btn small" data-act="copy-enc" data-id="${esc(id)}" data-v="${e.i}">Copy teams to new encounter</button><button type="button" class="btn small danger" data-act="del-enc" data-id="${esc(id)}" data-v="${e.i}">Delete</button></div>`:''}</div>
     ${shownTeams(e,pick).map(x=>{const pt=prev&&prevTeam(prev,x.when),prevSet=new Set((pt||[]).map(m=>m.p));
       return `<div class="vteam">${x.sprite?tile(t.name,null,['data/sprites/'+x.sprite],96):trainerTile(t,96)}<div class="vbody">${x.when?`<h4>${esc(x.when)}</h4>`:''}${x.team.length?`<div class="teams">${x.team.map(m=>monCard(m,g,pt&&!prevSet.has(m.p))).join('')}</div>`:'<p class="muted" style="margin:0">No team added yet.</p>'}</div></div>`}).join('')}</article>`}).join('')}`}).join('');
   return `<a href="#trainers" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Trainers</a>
@@ -1124,6 +1490,163 @@ function trainerPage(id){
 }
 // Each timeline has its own ending. The older single ending counts as the first timeline's.
 const endingOf=(t,tl)=>t.endings?.[tl]||(tl===TIMELINES[0].id?t.epilogue:'')||'';
+
+/* Games. Each game or paired release is one record in data/games.json:
+   {name, era, gen, versions:[{name, exclusives:[pokemonId]}], region, platform, developer, publisher,
+    releases:[{where, date}], art (a file in data/sprites), sections:[{id, title, kind, body}]}.
+   A section's kind adds data from the rest of the tracker under its text: "versions" lists version-exclusive Pokémon,
+   "trainers" lists the Gym Leaders, Elite Four and Champions whose encounters are in this game. */
+const ROLES=['Gym Leader','Elite Four','Champion','Rival','Villain','Other'];
+const GYM_ROLES=[['Gym Leader','Gym Leaders'],['Elite Four','Elite Four'],['Champion','Champions']];
+const SECTION_KINDS=[['text','Text only'],['versions','Text and version-exclusive Pokémon'],['trainers','Text and Gym Leaders, Elite Four and Champions']];
+const DEFAULT_SECTIONS=[['Overview','text'],['Story','text'],['Gameplay','text'],['New features','text'],['Changes from previous games','text'],['Version differences','versions'],['Gym Leaders and Elite Four','trainers'],['Locations','text'],['Trivia','text']];
+const secId=()=>'s'+Math.random().toString(36).slice(2,8);
+const gameGen=x=>eraGet(eraOf(x))?.gen??x.gen??1;
+const pairText=x=>(x.versions||[]).length>1?x.versions.map(v=>v.name).join(' · '):'';
+const boxArt=(x,cls)=>x.art?`<img class="${cls}" src="data/sprites/${esc(x.art)}" alt="${esc(x.name)} box art" loading="lazy">`:`<span class="${cls} noart" aria-hidden="true">${esc((String(x.name||'?').replace(/^pok[eé]mon\s+/i,'')[0]||'?').toUpperCase())}</span>`;
+
+/* Encounters name their game as text, and newer ones also link to it with gameId. Text is matched loosely, so
+   "Pokemon Gold & Silver", "Pokémon Gold and Silver" and "Gold/Silver Versions" all find the same game.
+   A full title wins over a pair of version names, which wins over a single version name. */
+const gameKey=s=>slug(s).split('-').filter(w=>w&&!['pokemon','and','version','versions'].includes(w)).join('-');
+function gameFor(text){
+  const k=gameKey(text);if(!k)return null;const all=rows('games');
+  return (all.find(g=>gameKey(g.name)===k)||all.find(g=>(g.versions||[]).length>1&&gameKey(g.versions.map(v=>v.name).join(' '))===k)||all.find(g=>(g.versions||[]).some(v=>gameKey(v.name)===k)))?.id||null;
+}
+const encGameId=e=>e.gameId&&S.games[e.gameId]?e.gameId:e.game?gameFor(e.game):null;
+const gameRef=e=>{const gid=encGameId(e),txt=e.game||(gid?S.games[gid].name:'');return gid?`<a href="#g-${esc(gid)}">${esc(txt)}</a>`:esc(txt)};
+const gameEncounters=id=>rows('trainers').flatMap(t=>(t.encounters||[]).filter(e=>encGameId(e)===id).map(e=>({t,e})));
+
+/* Section text formatting. The text is escaped first, so only these marks turn into HTML:
+   # or ## Heading, ### Smaller heading, **bold**, "- " or "1. " list items, [text](https://… or #page),
+   [[Pokémon or move name]], and [[move:Name]] or [[pokemon:Name]] when a Pokémon and a move share a name. */
+const FMT_HINT='Formatting: ## Heading, **bold**, "- " or "1. " at the start of a line for lists, [text](https://example.com) for links, and [[Charizard]] or [[Flamethrower]] to link a Pokémon or move. Use [[move:Psychic]] when a Pokémon and a move share a name.';
+const unesc=s=>s.replace(/&(amp|lt|gt|quot|#39);/g,(m,c)=>({amp:'&',lt:'<',gt:'>',quot:'"','#39':"'"}[c]));
+function fmtInline(s){
+  const keep=[],hold=h=>`\u0000${keep.push(h)-1}\u0000`;
+  let t=esc(s);
+  t=t.replace(/\[\[(?:(pokemon|move):)?([^\]|]+?)(?:\|([^\]]+))?\]\]/gi,(m,kind,name,shown)=>{
+    const n=unesc(name.trim()),k=(kind||'').toLowerCase();
+    const p=k!=='move'?byName('pokemon',n):null,mv=!p&&k!=='pokemon'?byName('moves',n):null;
+    const txt=shown?shown.trim():null;
+    if(p)return hold(`<a href="#p-${esc(p)}">${txt||esc(pname(p))}</a>`);
+    if(mv)return hold(`<a href="#m-${esc(mv)}">${txt||esc(mname(mv))}</a>`);
+    return txt||name.trim()});
+  t=t.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,txt,url)=>{const u=unesc(url);
+    if(/^https?:\/\//i.test(u))return hold(`<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${txt}</a>`);
+    if(/^#[A-Za-z0-9_-]+$/.test(u))return hold(`<a href="${esc(u)}">${txt}</a>`);
+    return m});
+  t=t.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+  return t.replace(/\u0000(\d+)\u0000/g,(m,i)=>keep[+i]);
+}
+function fmt(src){
+  let out='',list=null,para=[];
+  const endPara=()=>{if(para.length){out+=`<p class="wide">${para.map(fmtInline).join('<br>')}</p>`;para=[]}};
+  const endList=()=>{if(list){out+=`</${list}>`;list=null}};
+  for(const raw of String(src||'').replace(/\r/g,'').split('\n')){
+    const l=raw.trimEnd();let m;
+    if(!l.trim()){endPara();endList();continue}
+    if((m=l.match(/^(#{1,3})\s+(.+)$/))){endPara();endList();const h=m[1].length===3?'h4':'h3';out+=`<${h}>${fmtInline(m[2])}</${h}>`;continue}
+    if((m=l.match(/^\s*[-*]\s+(.+)$/))){endPara();if(list!=='ul'){endList();out+='<ul>';list='ul'}out+=`<li>${fmtInline(m[1])}</li>`;continue}
+    if((m=l.match(/^\s*\d+[.)]\s+(.+)$/))){endPara();if(list!=='ol'){endList();out+='<ol>';list='ol'}out+=`<li>${fmtInline(m[1])}</li>`;continue}
+    endList();para.push(l);
+  }
+  endPara();endList();return out;
+}
+
+function gamesPage(){
+  const top=titleBar('Games','Every game in your tracker, grouped by generation.',addBtn('Add game','new-game'));
+  if(!loaded)return top+loading();
+  const list=rows('games');
+  if(!list.length)return top+emptyMsg('No games yet. Add one, like Red and Blue, with its box art, release details and sections.','new-game','Add game');
+  const card=x=>`<a class="gcard" href="#g-${esc(x.id)}">${boxArt(x,'gart')}<span class="name">${esc(x.name)}</span>${pairText(x)?`<span class="muted">${esc(pairText(x))}</span>`:''}</a>`;
+  return top+GENS.map(g=>{const r=list.filter(x=>gameGen(x)===g).sort((a,b)=>eraIdx(eraOf(a))-eraIdx(eraOf(b))||a.name.localeCompare(b.name));
+    return r.length?`<h2 class="genhead">Gen ${ROMAN[g]}</h2><div class="gcards">${r.map(card).join('')}</div>`:''}).join('');
+}
+function gamePage(id){
+  const raw=S.games[id];
+  if(!raw)return loaded?emptyMsg('This game is not in your list.'):loading();
+  const x={id,...raw},era=eraGet(eraOf(x)),g=gameGen(x),region=x.region||era?.region||'',secs=x.sections||[];
+  const dates=(x.releases||[]).filter(r=>r.where||r.date).map(r=>`${r.where?`<span class="muted">${esc(r.where)}:</span> `:''}${esc(r.date||'')}`).join('<br>');
+  const info=[['Generation',esc(`Gen ${ROMAN[g]}`)],TIMELINES.length>1&&era?['Timeline',esc(tlName(tlOfEra(era.id)))]:null,['Region',esc(region)],['Platform',esc(x.platform||'')],['Release dates',dates],['Developer',esc(x.developer||'')],['Publisher',esc(x.publisher||'')]].filter(Boolean);
+  const ibox=`<aside class="card ibox" aria-label="Game details">${boxArt(x,'iart')}<dl>${info.map(([k,v])=>`<div><dt>${k}</dt><dd>${v||'<span class="muted">—</span>'}</dd></div>`).join('')}</dl></aside>`;
+  const toc=secs.length>2?`<nav class="card gtoc" aria-label="Contents"><h2>Contents</h2><ol>${secs.map(s=>`<li><button type="button" data-act="jump" data-v="gsec-${esc(s.id)}">${esc(s.title)}</button></li>`).join('')}</ol></nav>`:'';
+  const exclusives=()=>{const vs=x.versions||[];if(!vs.some(v=>(v.exclusives||[]).length))return '<p class="muted">No version-exclusive Pokémon listed yet.</p>';
+    return `<div class="vexcl">${vs.map(v=>`<div><h3>${esc(v.name)}</h3>${(v.exclusives||[]).length?`<ul class="glinks">${v.exclusives.map(p=>S.pokemon[p]?`<li>${pokeTile({id:p,...S.pokemon[p]},eff(S.pokemon[p],g),g,32)}<a href="#p-${esc(p)}">${esc(pname(p,g))}</a></li>`:`<li class="muted">${esc(p)}</li>`).join('')}</ul>`:'<p class="muted" style="margin:0">None listed.</p>'}</div>`).join('')}</div>`};
+  const trainers=()=>{const all=gameEncounters(id),out=[];
+    for(const [r,plural] of GYM_ROLES){const a=all.filter(o=>o.e.role===r).sort((p,q)=>p.t.name.localeCompare(q.t.name));
+      if(a.length)out.push(`<h3>${plural}</h3><ul class="glinks">${a.map(({t,e})=>`<li>${trainerTile(t,40)}<span><a href="#t-${esc(t.id)}" data-tl="${esc(tlOf(e))}">${esc(t.name)}</a>${[e.label,e.location].filter(Boolean).length?`<span class="muted"> · ${[e.label,e.location].filter(Boolean).map(esc).join(' · ')}</span>`:''}</span></li>`).join('')}</ul>`)}
+    const rest=[...new Map(all.filter(o=>!GYM_ROLES.some(([r])=>r===o.e.role)).map(o=>[o.t.id,o.t])).values()];
+    if(rest.length)out.push(`<p class="muted wide">Other trainers in this game: ${rest.map(t=>`<a href="#t-${esc(t.id)}">${esc(t.name)}</a>`).join(', ')}</p>`);
+    return out.join('')||'<p class="muted wide">No Gym Leader, Elite Four or Champion encounters are linked to this game yet. On a trainer\'s page, edit an encounter and set its Game and Role.</p>'};
+  const sec=s=>{const extra=s.kind==='versions'?exclusives():s.kind==='trainers'?trainers():'',body=fmt(s.body);
+    return `<section class="card gsec" id="gsec-${esc(s.id)}"><h2>${esc(s.title)}</h2>${extra}${body?`<div class="fmt">${body}</div>`:extra?'':'<p class="muted" style="margin:0">Nothing here yet.</p>'}</section>`};
+  return `<a href="#games" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Games</a>
+  <section class="hero"><div class="grow"><span class="mono">${esc(era?eraName(era.id):`Gen ${ROMAN[g]}`)}${region&&!(era&&eraShared(era))?` · ${esc(region)}`:''}</span><h1>${esc(x.name)}</h1>${pairText(x)?`<p class="gvers">${esc(pairText(x))}</p>`:''}</div>${canEdit?`<button type="button" class="btn" data-act="edit-game" data-id="${esc(id)}">Edit game</button>`:''}</section>
+  <div class="glayout">${ibox}<div class="gmain">${toc}${secs.map(sec).join('')||'<div class="empty"><p>This game has no sections. Use Edit game to add some.</p></div>'}</div></div>`;
+}
+
+/* Game editor */
+function openGame(id){
+  const doc=id?S.games[id]:null,x=doc||{},era=doc?eraOf(doc):eraForGen(UI.gen),tl=tlOfEra(era);
+  F={col:'games',id,
+    versions:(x.versions||[]).map(v=>({name:v.name||'',ex:(v.exclusives||[]).map(p=>label('pokemon',p)).join('\n')})),
+    releases:clone(x.releases||[]),
+    sections:doc?clone(x.sections||[]):DEFAULT_SECTIONS.map(([title,kind])=>({id:secId(),title,kind,body:''}))};
+  if(!F.versions.length)F.versions=[{name:'',ex:''}];
+  const known=k=>[...new Set(rows('games').map(g=>g[k]).filter(Boolean))].sort().map(n=>`<option value="${esc(n)}"></option>`).join('');
+  modal(`${id?'Edit':'Add'} game`,`<div class="formbody">
+  <div class="fgrid">${input('name','Title',x.name,{ph:'Pokémon Red and Blue'})}<label class="ctl">Timeline<select id="f-timeline">${TIMELINES.map(t=>`<option value="${esc(t.id)}"${t.id===tl?' selected':''}>${esc(t.name)}</option>`).join('')}</select></label><label class="ctl">Generation<select id="f-era">${eraOptions(tl,era)}</select></label>${input('region','Region',x.region,{ph:'Blank uses the generation\'s region'})}${input('platform','Platform',x.platform,{list:'dl-gplatform',ph:'Game Boy'})}${input('developer','Developer',x.developer,{list:'dl-gdeveloper'})}${input('publisher','Publisher',x.publisher,{list:'dl-gpublisher'})}</div>
+  <datalist id="dl-gplatform">${known('platform')}</datalist><datalist id="dl-gdeveloper">${known('developer')}</datalist><datalist id="dl-gpublisher">${known('publisher')}</datalist>
+  <fieldset><legend>Versions</legend><p class="hint">One version for a single game, or one for each game in a pair, like Red and Blue. List each version's exclusive Pokémon one per line.</p><div id="gversions" class="glist"></div></fieldset>
+  <fieldset><legend>Release dates</legend><div id="greleases" class="glist"></div></fieldset>
+  <fieldset><legend>Box art</legend>${x.art?`<div class="gartrow"><img class="gthumb" src="data/sprites/${esc(x.art)}" alt="Current box art"><label class="check"><input id="f-dropart" type="checkbox">Remove this box art</label></div>`:''}<label class="ctl">${x.art?'Replace it with':'Upload'} an image (PNG, JPG, GIF or WebP)<input id="f-art" type="file" accept="image/png,image/jpeg,image/gif,image/webp"></label><p class="hint">Saved in data/sprites.</p></fieldset>
+  <fieldset><legend>Sections</legend><p class="hint">Shown in this order. ${esc(FMT_HINT)}</p><div id="gsections" class="glist"></div></fieldset>
+  </div>${foot(id,'del-record')}`,saveGame);
+  drawGame();
+}
+function drawGame(){
+  if(!$('gversions'))return;
+  $('gversions').innerHTML=F.versions.map((v,i)=>`<div class="gvrow">${input(`gv${i}-name`,'Version',v.name,{ph:i?'Blue':'Red'})}${area(`gv${i}-ex`,'Exclusive Pokémon, one per line',v.ex)}<div>${F.versions.length>1?`<button type="button" class="btn small" data-act="gv-del" data-v="${i}" aria-label="Remove version ${i+1}">Remove</button>`:''}</div></div>`).join('')+'<div><button type="button" class="btn small" data-act="gv-add">Add version</button></div>';
+  $('greleases').innerHTML=F.releases.map((r,i)=>`<div class="grrow">${input(`gr${i}-where`,'Where',r.where,{ph:'Japan'})}${input(`gr${i}-date`,'Date',r.date,{ph:'February 27, 1996'})}<button type="button" class="btn small" data-act="gr-del" data-v="${i}" aria-label="Remove release date ${i+1}">Remove</button></div>`).join('')+'<div><button type="button" class="btn small" data-act="gr-add">Add release date</button></div>';
+  const last=F.sections.length-1;
+  $('gsections').innerHTML=F.sections.map((s,i)=>`<div class="gedsec"><div class="gedhead">${input(`gs${i}-title`,'Section title',s.title)}${select(`gs${i}-kind`,'Shows',(SECTION_KINDS.find(k=>k[0]===s.kind)||SECTION_KINDS[0])[1],SECTION_KINDS.map(k=>k[1]))}<div class="btns">${i?`<button type="button" class="btn small" data-act="gsec-move" data-v="${i}" data-d="-1" aria-label="Move ${esc(s.title||'section')} up">Move up</button>`:''}${i<last?`<button type="button" class="btn small" data-act="gsec-move" data-v="${i}" data-d="1" aria-label="Move ${esc(s.title||'section')} down">Move down</button>`:''}<button type="button" class="btn small" data-act="gsec-del" data-v="${i}" aria-label="Remove ${esc(s.title||'section')}">Remove</button></div></div>${area(`gs${i}-body`,'Text',s.body,'','autogrow short')}</div>`).join('')+'<div><button type="button" class="btn small" data-act="gsec-add">Add section</button></div>';
+  fitAreas();
+}
+function readGame(){
+  if(!$('gversions'))return;
+  F.versions=F.versions.map((_,i)=>({name:v(`gv${i}-name`),ex:v(`gv${i}-ex`)}));
+  F.releases=F.releases.map((_,i)=>({where:v(`gr${i}-where`),date:v(`gr${i}-date`)}));
+  F.sections=F.sections.map((s,i)=>({id:s.id||secId(),title:v(`gs${i}-title`),kind:(SECTION_KINDS.find(k=>k[1]===v(`gs${i}-kind`))||SECTION_KINDS[0])[0],body:v(`gs${i}-body`)}));
+}
+async function saveGame(){
+  readGame();
+  const {id}=F,name=v('name'),era=eraGet(v('era'));
+  if(!name)return fail('Give the game a title.');
+  const dup=byName('games',name);if(dup&&dup!==id)return fail(`${name} already exists.`);
+  if(!era)return fail('Choose a generation.');
+  const versions=[];
+  for(const x of F.versions){
+    const lines=x.ex.split('\n').map(s=>s.trim()).filter(Boolean);
+    if(!x.name&&!lines.length)continue;
+    if(!x.name)return fail('Give each version a name, or remove the empty one.');
+    const ex=[];for(const l of lines){const k=byName('pokemon',l,era.gen);if(!k)return fail(`${l} is not in your Dex. Check the spelling, or add it to the Dex first.`);if(!ex.includes(k))ex.push(k)}
+    versions.push({name:x.name,exclusives:ex});
+  }
+  if(new Set(versions.map(x=>x.name.toLowerCase())).size<versions.length)return fail('Two versions have the same name. Give each one a different name.');
+  const sections=[];
+  for(const [i,s] of F.sections.entries()){if(!s.title&&!s.body)continue;if(!s.title)return fail(`Section ${i+1} has text but no title.`);sections.push(s)}
+  const doc=id?clone(S.games[id]):{};
+  Object.assign(doc,{name,era:era.id,gen:era.gen,versions,releases:F.releases.filter(r=>r.where||r.date),sections});
+  for(const k of ['region','platform','developer','publisher']){const val=v(k);if(val)doc[k]=val;else delete doc[k]}
+  if($('f-dropart')?.checked)delete doc.art;
+  const f=$('f-art')?.files?.[0];
+  if(f){try{doc.art=await uploadSprite(f)}catch(e){return fail('That image could not be saved. Use a PNG, JPG, GIF or WebP under 25 MB.')}}
+  const key=id||newId('games',name);
+  if(!await put('games/'+key,doc))return;
+  S.games[key]=doc;
+  closeModal();if(!id)location.hash='g-'+key;render();toast('Saved');
+}
 
 /* Saving */
 async function put(path,doc){
@@ -1161,11 +1684,11 @@ const closeModal=()=>{$('modal-root').innerHTML='';F=null};
 function confirmBox(title,msg,yes,fn){
   modal(title,`<div class="formbody"><p style="margin:0">${esc(msg)}</p></div><div class="formfoot"><button type="submit" class="btn primary">${esc(yes)}</button><button type="button" class="btn" data-act="close">Keep it</button></div>`,async()=>{await fn();closeModal();render()});
 }
-const v=k=>($('f-'+k)?.value??'').trim();
+const v=k=>{const el=$('f-'+k);if(!el)return '';return el.tagName==='TEXTAREA'?el.value.replace(/^([ \t]*\n)+/,'').trimEnd():el.value.trim()};
 const n=k=>{const x=v(k);return x===''?null:Number(x)};
 const genSelect=(k,val,lab)=>`<label class="ctl">${esc(lab)}<select id="f-${k}" >${GENS.map(g=>`<option value="${g}"${g===val?' selected':''}>Gen ${ROMAN[g]}</option>`).join('')}</select></label>`;
 const input=(k,lab,val,o={})=>`<label class="ctl">${esc(lab)}<input id="f-${k}" type="${o.type||'text'}" value="${esc(val??'')}"${o.list?` list="${o.list}"`:''}${o.ph?` placeholder="${esc(o.ph)}"`:''}${o.min!=null?` min="${o.min}"`:''}${o.max!=null?` max="${o.max}"`:''}${o.step?` step="${o.step}"`:''}></label>`;
-const area=(k,lab,val,ph)=>`<label class="ctl">${esc(lab)}<textarea id="f-${k}"${ph?` placeholder="${esc(ph)}"`:''}>${esc(val??'')}</textarea></label>`;
+const area=(k,lab,val,ph,cls)=>`<label class="ctl">${esc(lab)}<textarea id="f-${k}"${cls?` class="${cls}"`:''}${ph?` placeholder="${esc(ph)}"`:''}>${esc(val??'')}</textarea></label>`;
 const select=(k,lab,val,opts,none)=>`<label class="ctl">${esc(lab)}<select id="f-${k}">${none!=null?`<option value="">${esc(none)}</option>`:''}${opts.map(o=>`<option${o===val?' selected':''}>${esc(o)}</option>`).join('')}</select></label>`;
 const foot=(id,del)=>`<p class="error" id="f-err" hidden style="padding:0 20px"></p><div class="formfoot"><button type="submit" class="btn primary">Save</button><button type="button" class="btn" data-act="close">Cancel</button>${id&&del?`<button type="button" class="btn danger push" data-act="${del}" data-id="${esc(id)}">Delete</button>`:''}</div>`;
 function fail(m){const e=$('f-err');e.textContent=m;e.hidden=false}
@@ -1181,27 +1704,126 @@ function applyFrom(doc,from,patch){
 const allTypes=()=>(S.chart?.types||[]).map(t=>t.name);
 
 const SPEC={
-  abilities:{title:'ability',debut:3,fields:(d)=>area('flavor','Flavor text',d.flavor)+area('effect','Actual effect',d.effect)+select('immuneTo','Grants immunity to',d.immuneTo,allTypes(),'None')+`<fieldset><legend>Stat multipliers</legend><p class="hint">Leave a stat blank for no change, e.g. 2 for Huge Power's Attack.</p><div class="fnarrow">${BOOST_STATS.map(([k,l])=>input('mult-'+k,l,d.statMults?.[k],{type:'number',min:0,step:'any'})).join('')}</div>${input('boostWhen','Only when (optional)',d.boostWhen,{ph:'in sun'})}</fieldset>`,
-    read:()=>{const m={};for(const [k] of BOOST_STATS){const x=n('mult-'+k);if(x!=null&&x>0&&x!==1)m[k]=x}const any=Object.keys(m).length;return {flavor:v('flavor'),effect:v('effect'),immuneTo:v('immuneTo'),statMults:any?m:null,boostWhen:any&&v('boostWhen')||null}}},
+  abilities:{title:'ability',debut:3,check:p=>{const cb=[p.typeBoostIf,p.boostIf].find(c=>c?.bad);if(cb)return cb.bad;const ut=[...(p.ignoreImmune||[]),...(p.qualTakenExcept||[])].find(t=>!allTypes().includes(t));if(ut)return `${ut} isn't a type in your chart.`;const unk=(p.appliesTo||[]).filter(x=>!S.pokemon[x]);if(unk.length)return `${unk.join(', ')} ${unk.length>1?'are':'is'} not in your Dex. Check the spelling under Applies to.`;const bad=(p.induces||[]).filter(x=>!S.effects[x.e]).map(x=>x.e);return bad.length?`${bad.join(', ')} ${bad.length>1?'are':'is'} not in Battle Mechanics. Add ${bad.length>1?'them':'it'} there first, or check the spelling.`:''},fields:(d)=>area('flavor','Flavor text',d.flavor)+area('effect','Actual effect',d.effect)+area('induces','Status or battle effects it induces',(d.induces||[]).map(x=>label('effects',x.e)+(x.how?': '+x.how:'')).join('\n'),'One per line, with when it happens after a colon, like\nParalysis: 30% chance when hit by a contact move\nRain: On entry, lasts 5 turns')+`<p class="hint">Names come from Battle Mechanics: ${esc(rows('effects').filter(x=>(x.debut||1)<=F.g).map(x=>x.name).sort().join(', ')||'none yet')}.</p>`+`<fieldset><legend>Type matchups</legend><label class="check" style="margin-bottom:10px"><input type="checkbox" id="f-airborne"${d.airborne?' checked':''}>Not grounded, like Levitate: terrain boosts don't hit it</label><p class="hint">Multiplies the damage taken from a type. Leave blank for no change: 0 for an immunity (Levitate), 0.5 to resist (Thick Fat), 2 for a weakness.</p><div class="fnarrow">${allTypes().map(t=>input('tm-'+slug(t),t,abTypeMults(d)[t],{type:'number',min:0,step:'any'})).join('')}</div></fieldset>`+`<fieldset><legend>Move qualifiers</legend><p class="hint">Power multiplier for moves with a qualifier, like 1.5 for Strong Jaw's Biting moves or 1.2 for Iron Fist's Punching moves. Leave blank for no change. Qualifiers are set on each move.</p><div class="fnarrow qualnums">${abQuals(d).map(q=>`<label class="ctl">${esc(q)}<input type="number" min="0" step="any" data-mq="${esc(q)}" value="${esc(d.moveBoosts?.[q]??'')}"></label>`).join('')}</div><p class="hint" style="margin:12px 0 0">Immune to moves that are (like Soundproof for Sound):</p>${qualChecks('data-mb',{list:abQuals(d),has:q=>(d.blocksMoves||[]).includes(q)})}</fieldset>`+`<fieldset><legend>Move power by type</legend><p class="hint">Power multiplier for the holder's moves of a type: 1.5 for +50%, 2 for +100%. Leave blank for no change.</p><div class="fnarrow">${allTypes().map(t=>input('tb-'+slug(t),t,d.typeBoosts?.[t],{type:'number',min:0,step:'any'})).join('')}</div>${condFields('tbc',d.typeBoostIf)}</fieldset>`+`<fieldset><legend>Stat multipliers</legend><p class="hint">Leave a stat blank for no change, e.g. 2 for Huge Power's Attack.</p><div class="fnarrow">${BOOST_STATS.map(([k,l])=>input('mult-'+k,l,d.statMults?.[k],{type:'number',min:0,step:'any'})).join('')}</div>${condFields('sbc',d.boostIf)}${area('appliesTo','Applies to (optional)',(d.appliesTo||[]).map(p=>label('pokemon',p)).join('\n'),'One Pokémon per line, for an ability that boosts a partner, like\nVolbeat\nLeave blank for the Pokémon that has it.')}</fieldset>`+abExtraFields(d),
+    read:()=>{const m={};for(const [k] of BOOST_STATS){const x=n('mult-'+k);if(x!=null&&x>0&&x!==1)m[k]=x}const any=Object.keys(m).length;return {...readAbExtra(),airborne:$('f-airborne')?.checked||null,flavor:v('flavor'),effect:v('effect'),induces:(()=>{const l=v('induces').split('\n').map(x=>x.trim()).filter(Boolean).map(x=>{const i=x.indexOf(':');return {e:ref('effects',i<0?x:x.slice(0,i)),how:i<0?'':x.slice(i+1).trim()}});return l.length?l:null})(),moveBoosts:(()=>{const o={};for(const el of document.querySelectorAll('#modal-root [data-mq]')){const x=el.value.trim()===''?null:Number(el.value);if(x!=null&&x>=0&&x!==1)o[el.dataset.mq]=x}return Object.keys(o).length?o:null})(),blocksMoves:(()=>{const l=checkedQuals('data-mb');return l.length?l:null})(),...(()=>{const o={};for(const t of allTypes()){const x=n('tb-'+slug(t));if(x!=null&&x>=0&&x!==1)o[t]=x}const any=Object.keys(o).length;return {typeBoosts:any?o:null,typeBoostWhen:null,typeBoostIf:any&&readCond('tbc')||null}})(),immuneTo:null,typeMults:(()=>{const o={};for(const t of allTypes()){const x=n('tm-'+slug(t));if(x!=null&&x>=0&&x!==1)o[t]=x}return Object.keys(o).length?o:null})(),statMults:any?m:null,boostWhen:null,boostIf:any&&readCond('sbc')||null,appliesTo:(()=>{const l=v('appliesTo').split('\n').map(x=>x.trim()).filter(Boolean).map(x=>ref('pokemon',x));return any&&l.length?l:null})()}}},
   items:{title:'item',debut:1,fields:(d)=>input('category','Category',d.category,{list:'dl-itemcats',ph:'Hold items'})+area('flavor','Flavor text',d.flavor)+area('effect','Actual effect',d.effect),read:()=>({category:v('category'),flavor:v('flavor'),effect:v('effect')})},
-  moves:{title:'move',debut:1,del:'del-moves',fields:(d)=>`<div class="fgrid">${select('type','Type',d.type,allTypes(),'Choose')}${UI.gen<SPLIT_FROM?select('category','Category',d.category&&!['Status','Variable'].includes(d.category)?'Damaging':d.category,UI.gen>=VARIABLE_FROM?['Damaging','Variable','Status']:['Damaging','Status'],'Choose'):select('category','Category',d.category,catsAt(UI.gen),'Choose')}${input('power','Power',d.power,{type:'number',min:0})}${input('accuracy','Accuracy',d.accuracy,{type:'number',min:0})}${input('pp','PP',d.pp,{type:'number',min:0})}</div>${UI.gen<SPLIT_FROM?`<p class="hint">Before Gen ${ROMAN[SPLIT_FROM]}, a damaging move is physical or special by its type: ${PHYSICAL_TYPES.join(', ')} are physical; ${SPECIAL_TYPES.join(', ')} are special.</p>`:''}<div class="fgrid"><label class="ctl">Target<select id="f-target"><option value="">Choose</option>${targetsAt(UI.gen).map(k=>`<option value="${k}"${d.target===k?' selected':''}>${TARGETS[k]}</option>`).join('')}</select></label>${input('priority','Priority',d.priority,{type:'number',ph:'0'})}${UI.gen>=CONTACT_FROM?`<label class="ctl">Makes contact<select id="f-contact"><option value="">Not set</option><option value="yes"${d.contact===true?' selected':''}>Yes</option><option value="no"${d.contact===false?' selected':''}>No</option></select></label>`:''}</div><p class="hint">${UI.gen<3?'The opposing side and the entire field are double-battle targets, so they start in Gen III. Contact also starts in Gen III.':'Priority is a whole number. Higher goes first, and blank counts as 0.'}</p>`+area('effect','Effect',d.effect)+area('flavor','Flavor text',d.flavor)+area('learners','Pokémon that learn it',(d.learners||[]).map(l=>label('pokemon',l.p)+(l.how?': '+l.how:'')).join('\n'),'One per line, like\nGengar: Level 33\nHaunter: TM30'),
+  moves:{title:'move',debut:1,del:'del-moves',after:d=>{F.inflicts=(d.inflicts||[]).map(x=>({...x,e:label('effects',x.e)}));F.statChanges=(d.statChanges||[]).map(x=>({...x}));drawMoveFx();drawMoveStats()},fields:(d)=>`<div class="fgrid">${select('type','Type',d.type,F.g>=TYPELESS_FROM?[...allTypes(),TYPELESS]:allTypes(),'Choose')}${F.g<SPLIT_FROM?select('category','Category',d.category&&!['Status','Variable'].includes(d.category)?'Damaging':d.category,F.g>=VARIABLE_FROM?['Damaging','Variable','Status']:['Damaging','Status'],'Choose'):select('category','Category',d.category,catsAt(F.g),'Choose')}${input('power','Power',d.power,{type:'number',min:0})}${input('accuracy','Accuracy',d.accuracy,{type:'number',min:0})}${input('pp','PP',d.pp,{type:'number',min:0})}</div>${F.g<SPLIT_FROM?`<p class="hint">Before Gen ${ROMAN[SPLIT_FROM]}, a damaging move is physical or special by its type: ${physicalTypes(F.g).join(', ')} are physical; ${specialTypes(F.g).join(', ')} are special.${F.g<3?' In Gen III, Ghost is special and Dark is physical.':''}</p>`:''}<div class="fgrid"><label class="ctl">Target<select id="f-target"><option value="">Choose</option>${targetsAt(F.g).map(k=>`<option value="${k}"${d.target===k?' selected':''}>${TARGETS[k]}</option>`).join('')}</select></label>${input('priority','Priority',d.priority,{type:'number',ph:'0'})}${F.g>=CONTACT_FROM?`<label class="ctl">Makes contact<select id="f-contact"><option value="">Not set</option><option value="yes"${d.contact===true?' selected':''}>Yes</option><option value="no"${d.contact===false?' selected':''}>No</option></select></label>`:''}</div><p class="hint">${F.g<3?'The opposing side and the entire field are double-battle targets, so they start in Gen III. Contact also starts in Gen III.':'Priority is a whole number. Higher goes first, and blank counts as 0.'}</p>`+(F.g<3?'':`<fieldset><legend>Qualifiers</legend><p class="hint">Abilities can power up or block moves by qualifier, like Strong Jaw for Biting moves.${F.g>=CONTACT_FROM?' Contact has its own setting above.':''}</p>${qualChecks('data-qual',{list:knownQuals(),has:q=>(d.tags||[]).includes(q)})}${input('qother','New qualifiers (comma separated)','',{ph:'Arrow, Beam'})}</fieldset>`)+`<fieldset><legend>Status and battle effects it causes</legend><p class="hint">Pick from Battle Mechanics, like Paralysis or Confusion${F.g>=2?', or a weather or terrain, which affects the field':''}. Leave Chance blank if it always happens.</p><div id="mvfx" style="display:flex;flex-direction:column;gap:8px"></div><datalist id="dl-mvfx">${rows('effects').filter(x=>(x.debut||1)<=F.g).map(x=>`<option value="${esc(x.name)}"></option>`).join('')}</datalist></fieldset><fieldset><legend>Stat changes</legend><p class="hint">Stages the move raises or lowers, like −1 Defense on the target for Tail Whip. Changes with the same chance, stages and side happen together on one roll, like AncientPower raising all five stats at once.${F.g===1?' Gen I has a single Special stat.':''}</p><div id="mvst" style="display:flex;flex-direction:column;gap:8px"></div></fieldset>`+mechFields(d)+area('flavor','Flavor text',d.flavor)+area('effect','Effect',d.effect)+area('outside','Outside of battle effect',d.outside,'What it does in the overworld, like cutting down small trees for Cut. Leave blank if it does nothing.')+area('learners','Pokémon that learn it',(d.learners||[]).map(l=>label('pokemon',l.p)+(l.how?': '+l.how:'')).join('\n'),'One per line, like\nGengar: Level 33\nHaunter: TM30'),
     from3:['contact'],
-    check:(p,from)=>p.category==='Damaging'?`Before Gen ${ROMAN[SPLIT_FROM]}, a damaging move is physical or special by its type. Choose a type first.`:p.category==='Variable'&&from<VARIABLE_FROM?`The Variable category starts in Gen ${ROMAN[VARIABLE_FROM]}. Save starting from Gen ${ROMAN[VARIABLE_FROM]}, or choose another category.`:DOUBLES_TARGETS.includes(p.target)&&from<3?`${TARGETS[p.target]} is a double-battle target, which starts in Gen III. Save starting from Gen III, or choose another target.`:p.priority!=null&&!Number.isInteger(p.priority)?'Priority must be a whole number, like 1, 0 or -3.':'',
-    read:()=>({type:v('type'),category:v('category')==='Damaging'?typeCat(v('type'))||'Damaging':v('category'),power:n('power'),accuracy:n('accuracy'),pp:n('pp'),target:v('target'),priority:n('priority'),...($('f-contact')?{contact:v('contact')==='yes'?true:v('contact')==='no'?false:null}:{}),effect:v('effect'),flavor:v('flavor'),learners:v('learners').split('\n').map(x=>x.trim()).filter(Boolean).map(x=>{const i=x.indexOf(':');return {p:ref('pokemon',i<0?x:x.slice(0,i)),how:i<0?'':x.slice(i+1).trim()}})})},
-  effects:{title:'effect',debut:1,fields:(d)=>input('group','Group',d.group,{list:'dl-groups',ph:'Weather'})+area('flavor','Flavor text',d.flavor)+area('effect','Actual effect',d.effect),read:()=>({group:v('group'),flavor:v('flavor'),effect:v('effect')})}
+    check:(p,from)=>moveFxProblem(p,from)||(p.category==='Damaging'?`Before Gen ${ROMAN[SPLIT_FROM]}, a damaging move is physical or special by its type. Choose a type first.`:p.category==='Variable'&&from<VARIABLE_FROM?`The Variable category starts in Gen ${ROMAN[VARIABLE_FROM]}. Save starting from Gen ${ROMAN[VARIABLE_FROM]}, or choose another category.`:from<(TARGET_FROM[p.target]||1)?`${TARGETS[p.target]} as a target starts in Gen ${ROMAN[TARGET_FROM[p.target]]}. Save starting from Gen ${ROMAN[TARGET_FROM[p.target]]}, or choose another target.`:p.priority!=null&&!Number.isInteger(p.priority)?'Priority must be a whole number, like 1, 0 or -3.':''),
+    read:()=>({type:v('type'),category:v('category')==='Damaging'?typeCat(v('type'),F.g)||(v('type')===TYPELESS?'Physical':'Damaging'):v('category'),power:n('power'),accuracy:n('accuracy'),pp:n('pp'),target:v('target'),priority:n('priority'),...($('f-contact')?{contact:v('contact')==='yes'?true:v('contact')==='no'?false:null}:{}),...(()=>{const x=readMech();return x===undefined?{}:{mech:x}})(),...(()=>{readMoveFx();const fx=(F.inflicts||[]).filter(x=>x.e).map(x=>({e:ref('effects',x.e),...(x.chance!=null?{chance:x.chance}:{}),who:x.who})),st=(F.statChanges||[]).filter(x=>x.stat).map(x=>({stat:x.stat,stages:x.stages,...(x.chance!=null?{chance:x.chance}:{}),who:x.who}));return {inflicts:fx.length?fx:null,statChanges:st.length?st:null}})(),...($('f-qother')?{tags:(()=>{const t=checkedQuals('data-qual'),k=knownQuals();for(const x of v('qother').split(',')){const q=x.trim();if(!q||q.toLowerCase()==='contact')continue;const n=k.find(y=>y.toLowerCase()===q.toLowerCase())||q.charAt(0).toUpperCase()+q.slice(1);if(!t.includes(n))t.push(n)}return t.length?t:null})()}:{}),effect:v('effect'),outside:v('outside'),flavor:v('flavor'),learners:v('learners').split('\n').map(x=>x.trim()).filter(Boolean).map(x=>{const i=x.indexOf(':');return {p:ref('pokemon',i<0?x:x.slice(0,i)),how:i<0?'':x.slice(i+1).trim()}})})},
+  effects:{title:'effect',debut:1,check:p=>{const b=(p.typeStats||[]).find(z=>z.bad);if(b)return `Write each stat boost like Grass: Sp. Def ×1.25. This line didn't fit: ${b.bad}`;const u=[...(p.typeStats||[]).map(z=>z.type),...(p.speedExcept||[])].find(t=>!allTypes().includes(t));return u?`${u} isn't a type in your chart.`:''},fields:(d)=>input('group','Group',d.group,{list:'dl-groups',ph:'Weather'})+area('flavor','Flavor text',d.flavor)+area('effect','Actual effect',d.effect)+area('details','More information',d.details,'Shown on its own page. Leave a blank line between paragraphs.','autogrow')+fieldFxFields(d),read:()=>({group:v('group'),flavor:v('flavor'),effect:v('effect'),details:v('details'),...readFieldFx()})}
 };
+/* Battle numbers for weather and terrain, used by the damage calculator: power by move type, whether terrain boosts only hit
+   grounded Pokémon, and stat boosts for Pokémon of a type, written one per line like "Grass: Sp. Def ×1.25". */
+const FX_STATS=[['atk','Attack'],['def','Defense'],['spa','Sp. Atk'],['spd','Sp. Def'],['spc','Special'],['spe','Speed']];
+const typeStatText=z=>`${z.type}: ${(FX_STATS.find(x=>x[0]===z.stat)||[,z.stat])[1]} ×${z.mult}`;
+const fieldFxFields=d=>`<fieldset><legend>In battle (weather and terrain)</legend><p class="hint">Used by the damage calculator. Power multiplier for moves of each type, like 1.5 for Fire in Harsh Sunlight and 0.5 for Water. Leave blank for no change.</p><div class="fnarrow">${allTypes().map(t=>input('wb-'+slug(t),t,d.typeBoosts?.[t],{type:'number',min:0,step:'any'})).join('')}</div><label class="check"><input type="checkbox" id="f-wgrounded"${d.grounded?' checked':''}>Power changes only hit grounded Pokémon (not Flying types), like terrain</label><div class="fgrid">${input('wspd','Speed multiplier for other types',d.speedMult,{type:'number',min:0,step:'any',ph:'0.5'})}${input('wspdx','…every type except',(d.speedExcept||[]).join(', '),{ph:'Water'})}</div>${area('wstats','Stat boosts for Pokémon of a type',(d.typeStats||[]).map(typeStatText).join('\n'),'One per line, like\nGrass: Sp. Def ×1.25\nRock: Sp. Def ×1.5')}</fieldset>`;
+function readFieldFx(){
+  if(!$('f-wstats'))return {};
+  const tb={};for(const t of allTypes()){const x=n('wb-'+slug(t));if(x!=null&&x>=0&&x!==1)tb[t]=x}
+  const ts=v('wstats').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{const m=l.match(/^(.+?):\s*(.+?)\s*[×x*]?\s*([\d.]+)$/i);if(!m)return {bad:l};const st=FX_STATS.find(x=>x[1].toLowerCase()===m[2].trim().toLowerCase().replace(/\s*[×x*]$/,''));return st?{type:m[1].trim(),stat:st[0],mult:+m[3]}:{bad:l}});
+  const sm=n('wspd'),sx=v('wspdx').split(',').map(x=>x.trim()).filter(Boolean).map(x=>allTypes().find(t=>t.toLowerCase()===x.toLowerCase())||x);
+  return {typeBoosts:Object.keys(tb).length?tb:null,grounded:$('f-wgrounded').checked||null,typeStats:ts.length?ts:null,speedMult:sm!=null&&sm!==1?sm:null,speedExcept:sm!=null&&sm!==1&&sx.length?sx:null};
+}
+/* What a move does besides damage, saved per generation like its other data:
+   inflicts    [{e: effect id, chance: % or null for always, who: 'target' | 'user'}]
+   statChanges [{stat, stages: -6 to 6, chance, who}]
+   Stats follow the generation: Gen I has one Special stat, Gen II on splits it into Sp. Atk and Sp. Def. */
+const MOVE_STAT_LABEL={atk:'Attack',def:'Defense',spa:'Sp. Atk',spd:'Sp. Def',spc:'Special',spe:'Speed',acc:'Accuracy',eva:'Evasion'};
+const moveStatsAt=g=>g===1?['atk','def','spc','spe','acc','eva']:['atk','def','spa','spd','spe','acc','eva'];
+const chanceText=c=>c!=null&&c<100?` (${c}% chance)`:'';
+const whoText=w=>w==='user'?'the user':'the target';
+// Battle effects (weather, terrain) affect the whole field, from Gen II: who is 'field' and the move starts them.
+const isFieldFx=e=>S.effects[e]?.kind==='battle';
+const inflictText=x=>x.who==='field'?`Starts ${effLink(x.e)}${chanceText(x.chance)}`:`${effLink(x.e)} on ${whoText(x.who)}${chanceText(x.chance)}`;
+/* Stat changes with the same chance, side and stages happen together on one roll (AncientPower's 10% raises all five stats at
+   once), so they're shown as one line: "Raises the user's Attack, Defense and Speed by 1 stage (10% chance, all at once)". */
+const andList=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a[a.length-1];
+const statChangeText=(x,stats=[x.stat])=>`${x.stages>0?'Raises':'Lowers'} ${x.who==='user'?"the user's":"the target's"} ${andList(stats.map(k=>esc(MOVE_STAT_LABEL[k]||k)))} by ${Math.abs(x.stages)} stage${Math.abs(x.stages)===1?'':'s'}${x.chance!=null&&x.chance<100&&stats.length>1?` (${x.chance}% chance, all at once)`:chanceText(x.chance)}`;
+const statChangeLines=list=>{const groups=[];for(const x of list||[]){const k=[x.who,x.stages,x.chance??null].join('|'),g=groups.find(y=>y.k===k);if(g)g.stats.push(x.stat);else groups.push({k,x,stats:[x.stat]})}return groups.map(g=>statChangeText(g.x,g.stats))};
+const whoSel=(id,val,field)=>`<label class="ctl">Affects<select id="f-${id}"><option value="target"${val!=='user'&&val!=='field'?' selected':''}>Target</option><option value="user"${val==='user'?' selected':''}>User</option>${field?`<option value="field"${val==='field'?' selected':''}>Field</option>`:''}</select></label>`;
+function drawMoveFx(){
+  const box=$('mvfx');if(!box)return;
+  box.innerHTML=F.inflicts.map((x,i)=>`<div class="msrow fxrow">${input(`fx${i}-e`,'Effect',x.e,{list:'dl-mvfx',ph:'Paralysis'})}${input(`fx${i}-c`,'Chance %',x.chance,{type:'number',min:1,max:100,ph:'100'})}${whoSel(`fx${i}-w`,x.who,F.g>=2)}<button type="button" class="btn small" data-act="mvfx-del" data-v="${i}" aria-label="Remove effect ${i+1}">Remove</button></div>`).join('')+'<div><button type="button" class="btn small" data-act="mvfx-add">Add a status or battle effect</button></div>';
+}
+function drawMoveStats(){
+  const box=$('mvst');if(!box)return;const ks=moveStatsAt(UI.gen);
+  box.innerHTML=F.statChanges.map((x,i)=>`<div class="msrow strow"><label class="ctl">Stat<select id="f-st${i}-s">${[...ks,...(x.stat&&!ks.includes(x.stat)?[x.stat]:[])].map(k=>`<option value="${k}"${x.stat===k?' selected':''}>${MOVE_STAT_LABEL[k]||esc(k)}</option>`).join('')}</select></label><label class="ctl">Stages<select id="f-st${i}-n">${[6,5,4,3,2,1,-1,-2,-3,-4,-5,-6].map(n=>`<option value="${n}"${x.stages===n?' selected':''}>${n>0?'+'+n:'−'+(-n)}</option>`).join('')}</select></label>${input(`st${i}-c`,'Chance %',x.chance,{type:'number',min:1,max:100,ph:'100'})}${whoSel(`st${i}-w`,x.who)}<button type="button" class="btn small" data-act="mvst-del" data-v="${i}" aria-label="Remove stat change ${i+1}">Remove</button></div>`).join('')+'<div><button type="button" class="btn small" data-act="mvst-add">Add a stat change</button></div>';
+}
+function readMoveFx(){
+  if($('mvfx'))F.inflicts=(F.inflicts||[]).map((_,i)=>{const e=v(`fx${i}-e`),k=byName('effects',e),w=v(`fx${i}-w`)||'target';return {e,chance:n(`fx${i}-c`),who:k&&isFieldFx(k)?'field':w==='field'?'target':w}});
+  if($('mvst'))F.statChanges=(F.statChanges||[]).map((_,i)=>({stat:v(`st${i}-s`),stages:+v(`st${i}-n`)||-1,chance:n(`st${i}-c`),who:v(`st${i}-w`)||'target'}));
+}
+/* Other move mechanics, saved as mech: {hits: [min, max], drain: % of damage, heal: % of max HP, crit: extra crit stages,
+   recoil: {amt: '1/3' or '25%', of: 'max' | 'dealt'}, crash: '1/4', fixed: 'level' | 'half' | 'ohko',
+   charge, invuln, recharge, rampage, selfFaint, neverMiss and the other MECH_FLAGS: true,
+   powerBy: a POWER_BY key, powerUp: {mult, when} like {mult: 2, when: 'the target is switching out'}}. */
+const FIXED_DMG={level:"Deals damage equal to the user's level",half:"Deals damage equal to half the target's current HP",ohko:'Knocks out the target in one hit',matchHP:"Brings the target's HP down to the user's"};
+// What a move's power depends on, for moves without a set power or whose power changes during battle.
+const POWER_BY={hpHigh:'Stronger the more HP the user has',hpLow:'Stronger the less HP the user has',streak:'Stronger with each consecutive hit',friendHigh:'Stronger the more the Pokémon likes its trainer',friendLow:'Stronger the less the Pokémon likes its trainer',stockpile:'Stronger with each Stockpile use',weight:'Stronger the heavier the target',weightRatio:'Stronger the heavier the user is than the target',height:'Stronger the taller the target',weather:'Type and power change with the weather',terrain:'Type and power change with the terrain',random:'Power is random'};
+const MECH_FLAGS=[['charge','Charges on the first turn, attacks on the second'],['invuln','Semi-invulnerable while charging'],['recharge','User must recharge next turn'],['rampage','Rampages for 2–3 turns (can’t switch out)'],['selfFaint','User faints'],['neverMiss','Never misses'],['firstTurn',"Only works on the user's first turn out"],['preempt','Goes first, but only works if the user is attacked that turn'],['strikeBack','Strikes back for double the damage taken'],['delayed','Takes effect on a later turn'],['switchOut','The user switches out'],['protect','Protects from attacks this turn'],['userAsleep','Only works while the user is asleep'],['targetAsleep','Only works on a sleeping target'],['item','Takes, gives, swaps or restores a held item'],['hazard','Sets a hazard that hurts Pokémon switching in'],['clearHazards','Clears trapping and hazards'],['otherDef',"Hits the target's Defense instead of Sp. Def"]];
+const isAmount=x=>/^\d+\/\d+$|^\d+(\.\d+)?%$/.test(x);
+function mechLines(x){
+  if(!x)return [];const out=[];
+  if(x.hits)out.push(x.hits[0]===x.hits[1]?`Hits ${x.hits[0]} times`:`Hits ${x.hits[0]}–${x.hits[1]} times`);
+  if(x.fixed)out.push(FIXED_DMG[x.fixed]||x.fixed);
+  if(x.crit)out.push(`Critical-hit ratio raised by ${x.crit} stage${x.crit===1?'':'s'}`);
+  if(x.drain)out.push(`User recovers ${x.drain}% of the damage dealt`);
+  if(x.heal)out.push(x.heal>=100?"Fully restores the user's HP":`Restores ${x.heal}% of the user's max HP`);
+  if(x.recoil)out.push(`Recoil: ${x.recoil.amt} of ${x.recoil.of==='dealt'?'the damage dealt':"the user's max HP"}`);
+  if(x.crash)out.push(`If it misses, the user loses ${x.crash} of its max HP`);
+  if(x.powerBy)out.push(POWER_BY[x.powerBy]||x.powerBy);
+  if(x.powerUp)out.push(`×${x.powerUp.mult} power when ${x.powerUp.when}`);
+  for(const [k,l] of MECH_FLAGS)if(x[k])out.push(l);
+  return out.map(esc);
+}
+const mechFields=d=>{const x=d.mech||{};return `<fieldset><legend>Mechanics</legend><p class="hint">Leave anything that doesn't apply blank. Amounts are fractions or percentages, like 1/3 or 25%.</p><div class="fgrid">${input('mh-min','Hits (fewest)',x.hits?.[0],{type:'number',min:1,ph:'1'})}${input('mh-max','Hits (most)',x.hits?.[1],{type:'number',min:1,ph:'1'})}<label class="ctl">Fixed damage<select id="f-mfixed"><option value="">None</option>${Object.entries(FIXED_DMG).map(([k,l])=>`<option value="${k}"${x.fixed===k?' selected':''}>${esc(l)}</option>`).join('')}</select></label>${input('mcrit','Extra critical-hit stages',x.crit,{type:'number',min:0,max:4,ph:'0'})}${input('mdrain','Drains (% of damage)',x.drain,{type:'number',min:0,max:100,ph:'50'})}${input('mheal','Heals (% of user’s max HP)',x.heal,{type:'number',min:0,max:100,ph:'50'})}${input('mrecoil','Recoil amount',x.recoil?.amt,{ph:'1/3'})}<label class="ctl">Recoil is taken from<select id="f-mrecoilof"><option value="max"${x.recoil?.of!=='dealt'?' selected':''}>User's max HP</option><option value="dealt"${x.recoil?.of==='dealt'?' selected':''}>Damage dealt</option></select></label>${input('mcrash','Crash on a miss (of max HP)',x.crash,{ph:'1/4'})}<label class="ctl">Power depends on<select id="f-mpowerby"><option value="">Nothing</option>${Object.entries(POWER_BY).map(([k,l])=>`<option value="${k}"${x.powerBy===k?' selected':''}>${esc(l)}</option>`).join('')}</select></label>${input('mupmult','Power multiplier',x.powerUp?.mult,{type:'number',min:0,step:'any',ph:'2'})}${input('mupwhen','…when',x.powerUp?.when,{ph:'the target is switching out'})}</div>${condFields('mupc',x.powerUp?.if,MOVE_COND_KINDS,'The calculator checks it when')}<div class="qualgrid">${MECH_FLAGS.map(([k,l])=>`<label class="check"><input type="checkbox" id="f-mf-${k}"${x[k]?' checked':''}>${esc(l)}</label>`).join('')}</div></fieldset>`};
+function readMech(){
+  if(!$('f-mfixed'))return undefined;
+  const o={},lo=n('mh-min'),hi=n('mh-max');
+  if(lo!=null||hi!=null){const a=lo??hi,b=hi??lo;if(!(a===1&&b===1))o.hits=[a,b]}
+  if(v('mfixed'))o.fixed=v('mfixed');
+  for(const [k,id] of [['crit','mcrit'],['drain','mdrain'],['heal','mheal']]){const x=n(id);if(x)o[k]=x}
+  if(v('mrecoil'))o.recoil={amt:v('mrecoil'),of:v('mrecoilof')||'max'};
+  if(v('mcrash'))o.crash=v('mcrash');
+  if(v('mpowerby'))o.powerBy=v('mpowerby');
+  {const mu=n('mupmult'),w=v('mupwhen');if(mu!=null||w){o.powerUp={mult:mu,when:w};const c=$('f-mupck')?readCond('mupc'):null;if(c)o.powerUp.if=c}}
+  for(const [k] of MECH_FLAGS)if($('f-mf-'+k)?.checked)o[k]=true;
+  return Object.keys(o).length?o:null;
+}
+const mechProblem=x=>!x?'':x.powerUp?.if?.bad?x.powerUp.if.bad:x.hits&&!(x.hits[0]>=1&&x.hits[1]>=x.hits[0]&&Number.isInteger(x.hits[0])&&Number.isInteger(x.hits[1]))?'Hits must be whole numbers, with the most at least the fewest.':
+  [x.recoil?.amt,x.crash].some(a=>a!=null&&!isAmount(a))?'Write recoil and crash amounts as a fraction or percentage, like 1/3 or 25%.':
+  x.powerUp&&!(x.powerUp.mult>0&&x.powerUp.when)?'Give the power multiplier both a number and when it applies, like 2 when the target is switching out.':'';
+const moveFxProblem=(p,from)=>{const mp=mechProblem(p.mech);if(mp)return mp;const bad=(p.inflicts||[]).filter(x=>!S.effects[x.e]).map(x=>x.e);
+  const late=(p.inflicts||[]).find(x=>S.effects[x.e]&&(S.effects[x.e].debut||1)>from);if(late){const x=S.effects[late.e];return `${x.name} starts in Gen ${ROMAN[x.debut]}. Save starting from Gen ${ROMAN[x.debut]}, or remove it.`}
+  const st=(p.statChanges||[]).find(x=>!moveStatsAt(from).includes(x.stat));if(st)return from===1?`Gen I has a single Special stat, not ${MOVE_STAT_LABEL[st.stat]||st.stat}. Change that stat change to Special.`:`Special splits into Sp. Atk and Sp. Def from Gen II. Change the Special stat change to one of them.`;if(bad.length)return `${bad.join(', ')} ${bad.length>1?'are':'is'} not in Battle Mechanics. Add ${bad.length>1?'them':'it'} there first, or check the spelling.`;
+  return [...(p.inflicts||[]),...(p.statChanges||[])].some(x=>x.chance!=null&&!(x.chance>0&&x.chance<=100))?'Chances are percentages from 1 to 100. Leave it blank if it always happens.':''};
 function openForm(col,id,kind){
   const sp=SPEC[col],doc=id?S[col][id]:null,d=id?eff(doc,UI.gen):{},debut=doc?(doc.debut||sp.debut):Math.max(UI.gen,sp.debut);
-  F={col,id,kind:doc?.kind||kind};
-  modal(`${id?'Edit':'Add'} ${sp.title}`,`<div class="formbody">${genNote(doc,debut)}<div class="fgrid">${input('name','Name',doc?.name)}${genSelect('debut',debut,'Generation introduced')}</div>${sp.fields(d)}</div>${foot(id,'del-record')}`,saveForm);
+  F={col,id,kind:doc?.kind||kind,g:UI.gen,d};
+  modal(`${id?'Edit':'Add'} ${sp.title}`,`<div class="formbody">${genNote(doc,debut)}<div class="fgrid">${input('name','Name',col==='moves'&&doc?mname(doc,UI.gen):doc?.name)}${genSelect('debut',debut,'Generation introduced')}</div><div id="specdyn" style="display:flex;flex-direction:column;gap:14px"></div></div>${foot(id,'del-record')}`,saveForm);
+  redrawSpec();
+}
+/* Draws the editor's fields for the generation being saved: Generation introduced for something new, or Save starting from
+   when editing. Fields that start in a later generation aren't shown, like the Pokémon editor. Changing the generation
+   redraws them, keeping what has been typed. */
+function redrawSpec(){
+  const sp=SPEC[F?.col],box=$('specdyn');if(!sp||!box)return;
+  if(F.drawn)try{F.d={...F.d,...sp.read()}}catch(e){}
+  F.g=F.id?(+v('from')||UI.gen):(+v('debut')||UI.gen);
+  box.innerHTML=sp.fields(F.d);sp.after?.(F.d);F.drawn=true;fitAreas();
 }
 async function saveForm(){
   const {col,id,kind}=F,name=v('name'),debut=+v('debut');
   if(!name)return fail('Give it a name.');
   const dup=byName(col,name);if(dup&&dup!==id)return fail(`${name} already exists.`);
   const doc=id?clone(S[col][id]):{gens:{}};
-  doc.name=name;doc.debut=debut;if(kind)doc.kind=kind;
+  doc.debut=debut;if(kind)doc.kind=kind;
   const sp=SPEC[col],patch=sp.read(),from=id?(+v('from')||UI.gen):debut;
+  /* Moves work like Pokémon: saved from the debut generation, the name is the move's own name and later renames up to this
+     generation are cleared; saved from a later generation, it's a rename from that generation on. */
+  if(col!=='moves'||!id||from<=debut){doc.name=name;if(col==='moves')patch.name=null}
+  else{const prev=eff(doc,from-1).name;patch.name=name===mname(doc,from-1)?prev:name}
   if(sp.check){const bad=sp.check(patch,from);if(bad)return fail(bad)}
   // Fields that only exist from Gen III (like contact) are saved from Gen III at the earliest.
   const late={};for(const k of sp.from3||[])if(k in patch){late[k]=patch[k];delete patch[k]}
@@ -1220,7 +1842,7 @@ function pokeDyn(g,d){
   const st=statsAt(d,g);
   return `<fieldset><legend>Base stats</legend><div class="fnarrow">${st.map(s=>input('st-'+s[0],s[1],s[2],{type:'number',min:0,max:255})).join('')}</div></fieldset>
   ${g>=3?`<fieldset><legend>Abilities</legend><div id="slots"></div><p class="hint">Up to three slots.${g>=4?` A slot can hold up to ${SLOT_OPTS} abilities that are switched outside battle.`:' Shared slots start in Gen IV.'} New names are added to Abilities.</p></fieldset>`:'<p class="hint">Abilities arrive in Gen III.</p>'}
-  ${g>=2?`<fieldset><legend>Breeding</legend><div class="fgrid">${input('egg1','Egg group 1',(d.eggGroups||[])[0],{list:'dl-eggs'})}${input('egg2','Egg group 2',(d.eggGroups||[])[1],{list:'dl-eggs'})}${input('cycles','Egg cycles',d.eggCycles,{type:'number',min:0})}${input('hatch','Hatches as',d.hatchesAs,{list:'dl-pokemon'})}${input('male','Percent male',d.genderM,{type:'number',min:0,max:100,ph:'Blank = genderless'})}</div><div id="hatchalts" style="display:flex;flex-direction:column;gap:8px;margin-top:12px"></div><p class="hint">Special hatches: an egg that only becomes a different Pokémon under a condition, like Munchlax when a parent Snorlax holds Full Incense.</p></fieldset><fieldset><legend>Form changes</legend><div id="forms" style="display:flex;flex-direction:column;gap:8px"></div><p class="hint">Each form it can change into, what triggers the change, and whether it lasts.</p></fieldset>`:'<p class="hint">Breeding arrives in Gen II.</p>'}`;
+  ${g>=2?`<fieldset><legend>Breeding</legend><div class="fgrid">${input('egg1','Egg group 1',(d.eggGroups||[])[0],{list:'dl-eggs'})}${input('egg2','Egg group 2',(d.eggGroups||[])[1],{list:'dl-eggs'})}${input('cycles','Egg cycles',d.eggCycles,{type:'number',min:0})}${input('hatch','Hatches as',d.hatchesAs,{list:'dl-pokemon'})}${input('male','Percent male',d.genderM,{type:'number',min:0,max:100,ph:'Blank = genderless'})}</div><div id="hatchalts" style="display:flex;flex-direction:column;gap:8px;margin-top:12px"></div><p class="hint">Special hatches: an egg that only becomes a different Pokémon under a condition, like Munchlax when a parent Snorlax holds Full Incense.</p></fieldset><fieldset><legend>Form changes</legend><div id="forms" style="display:flex;flex-direction:column;gap:8px"></div><p class="hint">Each form it can change into, what triggers the change, and whether it lasts. Pick the form from your Dex to link it to its own entry, which needs Form of set to this Pokémon. An item or move from your lists is linked too.</p></fieldset>`:'<p class="hint">Breeding arrives in Gen II.</p>'}`;
 }
 function drawSlots(){
   const box=$('slots');if(!box)return;const g=F.g;
@@ -1229,13 +1851,28 @@ function drawSlots(){
 /* Species names are stored as "Seed Pokémon"; the editor only asks for "Seed". */
 const speciesBase=x=>String(x||'').replace(/s*Pok[eé]mons*$/i,'').trim();
 const speciesFull=x=>{const b=speciesBase(x);return b?b+' Pokémon':''};
-const FORM_KINDS=['Permanent','Reversible','Battle only'];
+const FORM_KINDS=['Permanent','Reversible','Battle only',MEGA];
 function drawForms(){
   const box=$('forms');if(!box)return;
-  box.innerHTML=F.forms.map((x,i)=>`<div class="formrow">${input(`fm${i}-name`,'Form',x.name,{ph:'Sky Forme'})}${input(`fm${i}-trigger`,'Item or event that triggers it',x.trigger,{list:'dl-items',ph:'Gracidea'})}${select(`fm${i}-kind`,'Lasts',x.kind,FORM_KINDS,'Choose')}<button type="button" class="btn small" data-act="form-del" data-v="${i}" aria-label="Remove form ${i+1}">Remove</button></div>`).join('')+'<div><button type="button" class="btn small" data-act="form-add">Add form change</button></div>';
+  box.innerHTML=F.forms.map((x,i)=>`<div class="formrow">${input(`fm${i}-name`,'Form',x.form&&S.pokemon[x.form]?pname(x.form,F.g):x.name,{list:'dl-pokemon',ph:'Shaymin-Sky'})}${input(`fm${i}-trigger`,'Item, move or event that triggers it',x.item&&S.items[x.item]?S.items[x.item].name:x.move&&S.moves[x.move]?mname(x.move):x.trigger,{list:'dl-triggers',ph:'Gracidea'})}${select(`fm${i}-kind`,'Lasts',x.kind,F.g>=MEGA_FROM?FORM_KINDS:FORM_KINDS.filter(k=>k!==MEGA),'Choose')}<button type="button" class="btn small" data-act="form-del" data-v="${i}" aria-label="Remove form ${i+1}">Remove</button></div>`).join('')+'<div><button type="button" class="btn small" data-act="form-add">Add form change</button></div>';
+}
+/* Each form change links to the form's own record when its name is in your Dex, and its trigger to an item or move.
+   Returns the entries to save, or a message saying what to fix. */
+function formPatch(id){
+  readForms();const out=[],seen=new Set();
+  for(const x of F.forms){const name=x.name.trim(),trigger=x.trigger.trim();if(!name)continue;
+    if(x.kind===MEGA&&F.g<MEGA_FROM)return `Mega Evolution starts in Gen ${ROMAN[MEGA_FROM]}. Choose another kind for ${name}, or save it from Gen ${ROMAN[MEGA_FROM]}.`;
+    const r={name,trigger,kind:x.kind},k=byName('pokemon',name,F.g);
+    if(k){if(k===id)return `${name} is this Pokémon. Choose one of its forms.`;
+      if(S.pokemon[k].formOf!==id)return `${pname(k,F.g)} is not a form of this Pokémon. Set its Form of to this Pokémon first, or give the form change a name that is not in your Dex.`;
+      if(seen.has(k))return `${pname(k,F.g)} is listed twice under Form changes.`;seen.add(k);r.form=k;r.name=pname(k,F.g)}
+    const it=trigger?byName('items',trigger):null,mv=trigger&&!it?byName('moves',trigger):null;
+    if(it){r.item=it;r.trigger=S.items[it].name}else if(mv){r.move=mv;r.trigger=S.moves[mv].name}
+    out.push(r)}
+  return out;
 }
 function readForms(){if(!$('forms'))return;F.forms=F.forms.map((_,i)=>({name:v(`fm${i}-name`),trigger:v(`fm${i}-trigger`),kind:v(`fm${i}-kind`)}))}
-const formsHtml=(a,g)=>g<2?'<p class="muted" style="margin:0">Form changes arrive in Gen II.</p>':blank(a)?'<p class="muted" style="margin:0">No form changes.</p>':`<dl class="defs">${a.map(x=>`<div><dt>${hatchLink(x.name)}</dt><dd>${dash(x.trigger)}${x.kind?` <span class="muted">· ${esc(x.kind)}</span>`:''}</dd></div>`).join('')}</dl>`;
+const formsHtml=(a,g)=>g<2?'<p class="muted" style="margin:0">Form changes arrive in Gen II.</p>':blank(a)?'<p class="muted" style="margin:0">No form changes.</p>':`<dl class="defs">${a.map(x=>`<div><dt>${x.form&&S.pokemon[x.form]?pokeLink(x.form):hatchLink(x.name)}</dt><dd>${x.item&&S.items[x.item]?`<span class="withicon">${itemIcon(x.item)}${esc(S.items[x.item].name)}</span>`:x.move&&S.moves[x.move]?moveLink(x.move):dash(x.trigger)}${x.kind?` <span class="muted">· ${esc(x.kind)}</span>`:''}</dd></div>`).join('')}</dl>`;
 function drawEvoAlts(){
   const box=$('evoalts');if(!box)return;
   box.innerHTML=F.evoAlts.map((x,i)=>`<div class="msrow">${input(`ea${i}-from`,'Evolves from',x.from,{list:'dl-pokemon',ph:'Bagon'})}${input(`ea${i}-method`,'Method',x.method,{ph:'Jump from a cliff (chance equal to its level %)'})}<button type="button" class="btn small" data-act="evoalt-del" data-v="${i}" aria-label="Remove other source ${i+1}">Remove</button></div>`).join('')+'<div><button type="button" class="btn small" data-act="evoalt-add">Add another Pokémon it evolves from</button></div>';
@@ -1277,7 +1914,7 @@ async function savePokemon(){
   const abPatch={},brPatch={};
   if(g>=3){const out=[];for(const o of F.slots){const ids=[];for(const a of o)if(a.trim())ids.push(await ensure('abilities',a,Math.max(g,3)));if(ids.length)out.push(ids)}abPatch.abilitySlots=out}
   if(g>=2){brPatch.eggGroups=[v('egg1'),v('egg2')].filter(Boolean);brPatch.eggCycles=n('cycles');brPatch.hatchesAs=v('hatch');brPatch.genderM=n('male');readHatch();brPatch.hatchAlts=F.hatch.map(x=>{const o={as:x.as.trim()};if(x.chance!=null)o.chance=x.chance;o.when=x.when.trim();return o}).filter(x=>x.as);
-    {const cs=brPatch.hatchAlts.map(x=>x.chance).filter(c=>c!=null);if(cs.some(c=>!(c>0&&c<100)))return fail('Each special hatch chance must be more than 0% and less than 100%.');const t=cs.reduce((a,b)=>a+b,0);if(t>=100)return fail(`Special hatch chances add up to ${pct(t)}. Keep the total under 100% so some eggs still hatch as normal.`)}readForms();brPatch.forms=F.forms.map(x=>({name:x.name.trim(),trigger:x.trigger.trim(),kind:x.kind})).filter(x=>x.name)}
+    {const cs=brPatch.hatchAlts.map(x=>x.chance).filter(c=>c!=null);if(cs.some(c=>!(c>0&&c<100)))return fail('Each special hatch chance must be more than 0% and less than 100%.');const t=cs.reduce((a,b)=>a+b,0);if(t>=100)return fail(`Special hatch chances add up to ${pct(t)}. Keep the total under 100% so some eggs still hatch as normal.`)}const fp=formPatch(id);if(typeof fp==='string')return fail(fp);brPatch.forms=fp}
   const f=$('f-sprite')?.files?.[0];
   if(f){try{patch.sprite=await uploadSprite(f)}catch(e){return fail('That image could not be saved. Use a PNG, JPG, GIF or WebP under 25 MB.')}}
   const key=id||newId('pokemon',name);
@@ -1331,22 +1968,26 @@ function prevEvos(pid,g){
 }
 function drawMoveset(){
   const imports=prevEvos(F.pid,F.g).map(e=>`<button type="button" class="btn small" data-act="ms-import" data-v="${esc(e)}">Import ${esc(pname(e,F.g))}'s moves</button>`).join('');
-  $('ms').innerHTML=F.ms.map((x,i)=>`<div class="msrow">${input(`ms${i}-m`,'Move',x.m,{list:'dl-moves'})}${input(`ms${i}-how`,'How it learns it',x.how,{ph:'Level 12, TM30, Egg move'})}<button type="button" class="btn small" data-act="ms-del" data-v="${i}" aria-label="Remove move ${i+1}">Remove</button></div>`).join('')+`<div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="btn small" data-act="ms-add">Add move</button>${imports}</div>`;
+  $('ms').innerHTML=F.ms.map((x,i)=>`<div class="msrow">${input(`ms${i}-m`,'Move',x.m,{list:'dl-moves'})}${input(`ms${i}-how`,'How it learns it',x.how,{ph:F.g>=EVO_MOVE_FROM?'Level 12, Evolution, TM30, Egg move':'Level 12, TM30, Egg move'})}<button type="button" class="btn small" data-act="ms-del" data-v="${i}" aria-label="Remove move ${i+1}">Remove</button></div>`).join('')+`<div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="btn small" data-act="ms-add">Add move</button>${imports}</div>`;
 }
 // Adds an earlier stage's Gen moveset to the form. Rows that already match (same move and same "how") are skipped. Nothing is saved until you press Save.
 function importMoveset(from){
   readMoveset();
   const key=x=>String(x.m).trim().toLowerCase()+'|'+String(x.how||'').trim().toLowerCase();
   const have=new Set(F.ms.filter(x=>x.m).map(key));
-  const add=movesetOf(from,F.g).map(x=>({m:label('moves',x.m),how:x.how})).filter(x=>!have.has(key(x)));
+  /* An earlier evolution's evolution moves are learned when that Pokémon evolves, so here they become that level: Ivysaur's
+     Evolution move at Lv. 18 imports as Level 18. One with no level (a stone or trade evolution) is left as is to fix by hand. */
+  const lv=evoLevel(from,F.g),noLv=[];
+  const add=movesetOf(from,F.g).map(x=>{let how=x.how;if(isEvoMove(how)){if(lv!=null)how='Level '+lv;else noLv.push(label('moves',x.m))}return {m:label('moves',x.m),how}}).filter(x=>!have.has(key(x)));
   if(add.length)F.ms=F.ms.filter(x=>x.m||x.how).concat(add);
   drawMoveset();
-  toast(add.length?`Added ${add.length} move${add.length===1?'':'s'} from ${pname(from,F.g)}. Review them, then Save.`:`${pname(from,F.g)} has no Gen ${ROMAN[F.g]} moves that aren't already here.`);
+  toast(add.length?`Added ${add.length} move${add.length===1?'':'s'} from ${pname(from,F.g)}. Review them, then Save.${noLv.length?` ${andList(noLv)} ${noLv.length>1?'are evolution moves':'is an evolution move'} for ${pname(from,F.g)}, which doesn't evolve at a level, so give ${noLv.length>1?'them':'it'} a level.`:''}`:`${pname(from,F.g)} has no Gen ${ROMAN[F.g]} moves that aren't already here.`);
 }
 function readMoveset(){F.ms=F.ms.map((_,i)=>({m:v(`ms${i}-m`),how:v(`ms${i}-how`)}))}
 async function saveMoveset(){
   readMoveset();
   const {pid,g}=F,list=F.ms.filter(x=>x.m);
+  if(g<EVO_MOVE_FROM&&list.some(x=>isEvoMove(x.how)))return fail(`Evolution moves start in Gen ${ROMAN[EVO_MOVE_FROM]}. Use a level or another way to learn it.`);
   for(const x of list){const id=byName('moves',x.m);if(id&&(S.moves[id].debut||1)>g)return fail(`${S.moves[id].name} debuts in Gen ${ROMAN[S.moves[id].debut]}, so it can't be in a Gen ${ROMAN[g]} moveset.`)}
   const want={};
   for(const x of list){const id=await ensure('moves',x.m,g);(want[id]=want[id]||[]).push(x.how)}
@@ -1446,7 +2087,7 @@ function openEncounter(tid,idx,from,tlView){
   const tl=tlOfEra(era);
   F={col:'enc',tid,idx,gen:eraGet(era)?.gen??UI.gen,teams:clone(encTeams(e)),cur:0};F.team=F.teams[0].team;
   const conds=[...new Set((t.encounters||[]).flatMap(x=>encTeams(x).map(y=>y.when)).filter(Boolean))];
-  modal(`${idx!=null?'Edit':'Add'} encounter`,`<div class="formbody"><div class="fgrid"><label class="ctl">Timeline<select id="f-timeline">${TIMELINES.map(x=>`<option value="${esc(x.id)}"${x.id===tl?' selected':''}>${esc(x.name)}</option>`).join('')}</select></label><label class="ctl">Generation<select id="f-era">${eraOptions(tl,era)}</select></label>${input('label','Encounter',from?'':e.label,{ph:'Gym battle'})}${input('location','Battle location',from?'':e.location)}${input('game','Game',e.game)}</div>${area('story','Story leading into this encounter',from?'':e.story,'Optional. Shown on the trainer page just above this encounter.')}
+  modal(`${idx!=null?'Edit':'Add'} encounter`,`<div class="formbody"><div class="fgrid"><label class="ctl">Timeline<select id="f-timeline">${TIMELINES.map(x=>`<option value="${esc(x.id)}"${x.id===tl?' selected':''}>${esc(x.name)}</option>`).join('')}</select></label><label class="ctl">Generation<select id="f-era">${eraOptions(tl,era)}</select></label>${input('label','Encounter',from?'':e.label,{ph:'Gym battle'})}${input('location','Battle location',from?'':e.location)}${input('game','Game',e.game,{list:'dl-games',ph:'Pokémon Red and Blue'})}${select('role','Role',from?'':e.role,ROLES,'None')}</div>${area('story','Story leading into this encounter',from?'':e.story,'Optional. Shown on the trainer page just above this encounter.')}
   <datalist id="dl-when">${conds.map(c=>`<option value="${esc(c)}"></option>`).join('')}</datalist>
   <fieldset><legend>Teams</legend><p class="hint">Add another team when this trainer's team depends on something, like which starter the player chose. Each team can have its own picture of the trainer.</p><div id="teamtabs"></div><div id="teamhead"></div></fieldset>
   <div id="team" style="display:flex;flex-direction:column;gap:12px"></div></div>${foot(null)}`,saveEncounter);
@@ -1481,7 +2122,7 @@ async function saveEncounter(){
   const up=new Map();
   for(const x of teams)if(x.file){try{if(!up.has(x.file))up.set(x.file,await uploadSprite(x.file));x.sprite=up.get(x.file)}catch(e){return fail('That picture could not be saved. Use a PNG, JPG, GIF or WebP under 25 MB.')}delete x.file}
   const doc=clone(S.trainers[tid]);doc.encounters=doc.encounters||[];
-  const enc={era,gen,label:v('label'),location:v('location'),game:v('game'),story:v('story'),teams:teams.map(x=>{const o={};if(x.when)o.when=x.when;if(x.sprite)o.sprite=x.sprite;o.team=x.team;return o})};
+  const enc={era,gen,label:v('label'),location:v('location'),game:v('game'),...(()=>{const gid=gameFor(v('game'));return gid?{gameId:gid}:{}})(),...(v('role')?{role:v('role')}:{}),story:v('story'),teams:teams.map(x=>{const o={};if(x.when)o.when=x.when;if(x.sprite)o.sprite=x.sprite;o.team=x.team;return o})};
   if(idx!=null)doc.encounters[idx]=enc;else doc.encounters.push(enc);
   S.trainers[tid]=doc;
   if(!await put('trainers/'+tid,doc))return;
@@ -1500,7 +2141,7 @@ function cycleCell(a,d){
   const nx=order[(order.indexOf(cell(g,a,d,c))+1)%4],nextOld=g<4?cell(g+1,a,d,c):null;
   setCell(c,g,a,d,nx);
   if(g<4){
-    if(UI.chartFuture)for(let i=g+1;i<=4;i++){if(c.gens?.[i]?.cells)delete c.gens[i].cells[k]}
+    if(UI.chartFuture)for(let i=g+1;i<=MAX_GEN;i++){if(c.gens?.[i]?.cells)delete c.gens[i].cells[k]}
     else setCell(c,g+1,a,d,nextOld);
   }
   saveChart(c);
@@ -1522,7 +2163,7 @@ const ACT={
   when:(d)=>{UI.when=d.v;render()},
   timeline:(d)=>{UI.timeline=d.v;UI.when='';render()},
   tgroup:(d)=>{UI.tgroup=d.v;try{localStorage.setItem('tgroup',d.v)}catch(e){}render()},
-  page:(d)=>{UI.page+=+d.v;renderBody();const t=$('body');if(t&&t.getBoundingClientRect().top<0)t.scrollIntoView()},
+  page:(d)=>{UI.page+=+d.v;renderBody()},
   msort:(d)=>{if(UI.msort===d.v)UI.mdir=-UI.mdir;else{UI.msort=d.v;UI.mdir=['power','accuracy','pp'].includes(d.v)?-1:1}renderBody()},
   'stat-ab':(d)=>{UI.statAb=d.v||null;render()},
   'match-ab':(d)=>{UI.matchAb={...UI.matchAb,[d.k]:d.v};render()},
@@ -1541,12 +2182,24 @@ const ACT={
   'new-effect':(d)=>openForm('effects',null,d.v),'edit-effects':(d)=>openForm('effects',d.id),
   'new-trainer':()=>openTrainer(null),'edit-trainer':(d)=>openTrainer(d.id),
   'new-enc':(d)=>openEncounter(d.id,null,null,d.v),
+  'new-game':()=>openGame(null),'edit-game':(d)=>openGame(d.id),
+  'gv-add':()=>{readGame();F.versions.push({name:'',ex:''});drawGame();$(`f-gv${F.versions.length-1}-name`)?.focus()},
+  'gv-del':(d)=>{readGame();F.versions.splice(+d.v,1);drawGame()},
+  'gr-add':()=>{readGame();F.releases.push({where:'',date:''});drawGame();$(`f-gr${F.releases.length-1}-where`)?.focus()},
+  'gr-del':(d)=>{readGame();F.releases.splice(+d.v,1);drawGame()},
+  'gsec-add':()=>{readGame();F.sections.push({id:secId(),title:'',kind:'text',body:''});drawGame();$(`f-gs${F.sections.length-1}-title`)?.focus()},
+  'gsec-del':(d)=>{readGame();F.sections.splice(+d.v,1);drawGame()},
+  'gsec-move':(d)=>{readGame();const i=+d.v,j=i+ +d.d;if(!F.sections[j])return;[F.sections[i],F.sections[j]]=[F.sections[j],F.sections[i]];drawGame();$(`f-gs${j}-title`)?.focus()},
   'edit-enc':(d)=>openEncounter(d.id,+d.v),
   'copy-enc':(d)=>openEncounter(d.id,null,S.trainers[d.id].encounters[+d.v]),
   'del-enc':(d)=>confirmBox('Delete encounter','Delete this encounter and its teams?','Delete',async()=>{const doc=clone(S.trainers[d.id]);doc.encounters.splice(+d.v,1);S.trainers[d.id]=doc;await put('trainers/'+d.id,doc)}),
-  'del-record':(d)=>{const col=F.col,name=S[col][d.id].name;confirmBox(`Delete ${name}`,`Delete ${name} from every generation?`,'Delete',async()=>{delete S[col][d.id];await remove(col+'/'+d.id);if(UI.arg===d.id)location.hash=({pokemon:'dex',moves:'moves',trainers:'trainers'})[col]||UI.route})},
+  'del-record':(d)=>{const col=F.col,name=S[col][d.id].name;confirmBox(`Delete ${name}`,`Delete ${name} from every generation?`,'Delete',async()=>{delete S[col][d.id];await remove(col+'/'+d.id);if(UI.arg===d.id)location.hash=({pokemon:'dex',moves:'moves',effects:'mechanics',trainers:'trainers',games:'games'})[col]||UI.route})},
   'form-add':()=>{readForms();F.forms.push({name:'',trigger:'',kind:''});drawForms();$(`f-fm${F.forms.length-1}-name`)?.focus()},
   'form-del':(d)=>{readForms();F.forms.splice(+d.v,1);drawForms()},
+  'mvfx-add':()=>{readMoveFx();F.inflicts.push({e:'',chance:null,who:'target'});drawMoveFx();$(`f-fx${F.inflicts.length-1}-e`)?.focus()},
+  'mvfx-del':(d)=>{readMoveFx();F.inflicts.splice(+d.v,1);drawMoveFx()},
+  'mvst-add':()=>{readMoveFx();F.statChanges.push({stat:moveStatsAt(F.g)[0],stages:-1,chance:null,who:'target'});drawMoveStats();$(`f-st${F.statChanges.length-1}-s`)?.focus()},
+  'mvst-del':(d)=>{readMoveFx();F.statChanges.splice(+d.v,1);drawMoveStats()},
   'evoalt-add':()=>{readEvoAlts();F.evoAlts.push({from:'',method:''});drawEvoAlts();$(`f-ea${F.evoAlts.length-1}-from`)?.focus()},
   'evoalt-del':(d)=>{readEvoAlts();F.evoAlts.splice(+d.v,1);drawEvoAlts()},
   'hatch-add':()=>{readHatch();F.hatch.push({as:'',when:''});drawHatch();$(`f-ha${F.hatch.length-1}-as`)?.focus()},
@@ -1574,6 +2227,7 @@ const ACT={
   'dmg-swap':()=>{const D=dmgState();D.sides.reverse();D.sel.i=1-D.sel.i;render()},
   'dmg-tog':(d)=>{const [i,k]=d.v.split('|'),s=dmgState().sides[+i];s[k]=!s[k];render()},
   'dmg-weather':(d)=>{dmgState().weather=d.v;render()},
+  'dmg-terrain':(d)=>{dmgState().terrain=d.v;render()},
   'dmg-sel':(d)=>{const [i,j]=d.v.split('|');dmgState().sel={i:+i,j:+j};dmgFill()},
   'new-tms':()=>openTms(null),
   'edit-tms':(d)=>openTms(d.id),
@@ -1586,7 +2240,10 @@ const ACT={
 // A trainer card under a timeline or game opens the trainer page on that timeline.
 document.addEventListener('click',e=>{const a=e.target.closest('a[data-tl]');if(a)UI.timeline=a.dataset.tl});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const f=ACT[b.dataset.act];if(f){e.preventDefault();f(b.dataset)}});
-document.addEventListener('input',e=>{
+// A textarea marked autogrow is as tall as its text, up to most of the screen; past that it scrolls.
+const fitArea=t=>{t.style.height='auto';t.style.height=t.scrollHeight+2+'px'};
+const fitAreas=()=>document.querySelectorAll('textarea.autogrow').forEach(fitArea);
+document.addEventListener('input',e=>{if(e.target.matches?.('textarea.autogrow'))fitArea(e.target);
   const ev=F?.col==='enc'&&e.target.id.match(/^f-m(\d+)-ev-/);
   if(ev){const i=+ev[1],h=$(`m${i}-evtotal`);if(h)h.textContent=evText(EV_KEYS.reduce((a,[k])=>a+(n(`m${i}-ev-${k}`)||0),0));return}
   if(e.target.id==='f-when'&&F?.col==='enc'){const b=document.querySelector(`[data-act="team-pick"][data-v="${F.cur}"]`);if(b)b.textContent=e.target.value.trim()||`Team ${F.cur+1}`;return}
@@ -1595,11 +2252,15 @@ document.addEventListener('input',e=>{
   if(e.target.id?.startsWith('dc-')){dmgInput(e.target);return}
   const m=e.target.dataset.model;if(!m)return;UI.page=0;if(m==='perPage')try{localStorage.setItem('perPage',e.target.value)}catch(x){}UI[m]=e.target.type==='checkbox'?e.target.checked:e.target.value;renderBody()});
 document.addEventListener('change',e=>{
+  {const m=/^f-fx(d+)-e$/.exec(e.target.id),k=m&&byName('effects',e.target.value),w=m&&$(`f-fx${m[1]}-w`);if(w&&k)w.value=isFieldFx(k)?'field':w.value==='field'?'target':w.value}
+  if(((e.target.id==='f-debut'&&!F?.id)||e.target.id==='f-from')&&SPEC[F?.col])redrawSpec();
   if(e.target.id==='f-debut'&&F?.col==='pokemon'&&!F.id){readSlots();readHatch();readForms();const g=+e.target.value;F.g=g;const keep={};
     statsAt({},g).forEach(s=>{const x=$('f-st-'+s[0]);if(x&&x.value!=='')keep[s[0]]=Number(x.value)});
     $('dyn').innerHTML=pokeDyn(g,{stats:keep});drawSlots();drawHatch();drawForms()}
   if(/^cmp-\d$/.test(e.target.id)){cmpPick();return}
   if(/^dc-\d-(p|load)$/.test(e.target.id)){dmgPick(e.target);return}
+  // In the game editor a new timeline swaps the Generation list, keeping the same generation when it can.
+  if(F?.col==='games'&&e.target.id==='f-timeline'){const cur=eraGet($('f-era').value),inTl=erasIn(e.target.value),x=inTl.find(y=>y.gen===cur?.gen)||inTl[0];if(x)$('f-era').innerHTML=eraOptions(e.target.value,x.id);return}
   // The era's generation decides which fields each team member has.
   if(F?.col==='enc'&&e.target.id==='f-era'){readTeam();F.gen=eraGet(e.target.value)?.gen??F.gen;drawTeam();return}
   // A new timeline swaps the Generation list, keeping the same generation when that timeline has it.
@@ -1610,13 +2271,31 @@ document.addEventListener('change',e=>{
 });
 document.addEventListener('error',e=>{const i=e.target;if(i.tagName!=='IMG')return;const a=(i.dataset.alt||'').split('|').filter(Boolean);if(a.length){i.dataset.alt=a.slice(1).join('|');i.src=a[0]}else i.remove()},true);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',renderChrome);
+/* Tab in a text box indents the line (or every selected line) by four spaces; Shift+Tab outdents. Shift+Tab with nothing
+   to outdent, and Tab with Ctrl/Alt/Meta, still move focus, so the keyboard is never trapped. */
+const INDENT='    ';
+document.addEventListener('keydown',e=>{
+  const ta=e.target;if(e.key!=='Tab'||ta.tagName!=='TEXTAREA'||e.ctrlKey||e.altKey||e.metaKey)return;
+  const val=ta.value,a=ta.selectionStart,b=ta.selectionEnd,ls=val.lastIndexOf('\n',a-1)+1,multi=val.slice(a,b).includes('\n');
+  const le=(i=>i<0?val.length:i)(val.indexOf('\n',multi&&val[b-1]==='\n'?b-1:b));
+  const block=val.slice(ls,le),lines=block.split('\n');
+  let out,na,nb;
+  if(e.shiftKey){const cut=lines.map(l=>(l.match(/^( {1,4}|\t)/)||[''])[0].length);if(!cut.some(Boolean))return;
+    out=lines.map((l,i)=>l.slice(cut[i])).join('\n');na=Math.max(ls,a-cut[0]);nb=multi?ls+out.length:Math.max(ls,b-cut[0])}
+  else if(multi){out=lines.map(l=>l?INDENT+l:l).join('\n');na=a+(lines[0]?INDENT.length:0);nb=ls+out.length}
+  else{e.preventDefault();ta.setRangeText(INDENT,a,b,'end');ta.dispatchEvent(new Event('input',{bubbles:true}));return}
+  e.preventDefault();ta.setSelectionRange(ls,le);
+  // insertText keeps Ctrl+Z working; setRangeText is the fallback.
+  if(!document.execCommand('insertText',false,out))ta.setRangeText(out,ls,le);
+  ta.setSelectionRange(na,nb);ta.dispatchEvent(new Event('input',{bubbles:true}));
+});
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&$('modal-root').firstChild)closeModal();
   // Left and right arrow keys step through the Dex on a Pokémon page, unless you are typing or a dialog is open.
   if(UI.route==='p'&&(e.key==='ArrowLeft'||e.key==='ArrowRight')&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!$('modal-root').firstChild&&!e.target.closest('input,select,textarea')){const a=document.querySelector(`[data-nav="${e.key==='ArrowLeft'?'prev':'next'}"]`);if(a){e.preventDefault();location.hash=a.getAttribute('href').slice(1)}}
 });
 /* Search everything, from the bar at the top of every page. Press / or Ctrl+K to jump to it. */
-const GS_KINDS=[['pokemon','Pokémon'],['types','Types'],['moves','Moves'],['abilities','Abilities'],['items','Items'],['effects','Effects'],['trainers','Trainers']];
+const GS_KINDS=[['pokemon','Pokémon'],['types','Types'],['moves','Moves'],['abilities','Abilities'],['items','Items'],['effects','Effects'],['trainers','Trainers'],['games','Games']];
 const GS_PER_KIND=6;
 let gsHits=[],gsActive=-1,gsPendingQ=null;
 function gsFind(q){
@@ -1646,6 +2325,7 @@ function gsRow(h,i){
   else if(k==='moves'){const e=effMove(x,g);if(e.type)pic=typeIcon(e.type);sub=`${e.type?chipText(e.type):''}${e.category?`<span class="muted">${esc(e.category)}</span>`:''}`}
   else if(k==='items'){pic=`<span class="gsicon">${itemIcon(x.id)}</span>`;sub=`<span class="muted">${esc(eff(x,g).category||'Item')}</span>`}
   else if(k==='trainers'){pic=trainerTile(x,32);sub=`<span class="muted">${esc(x.title||'Trainer')}</span>`}
+  else if(k==='games'){pic=tile(x.name,null,x.art?['data/sprites/'+x.art]:[],32);sub=`<span class="muted">${esc(eraName(eraOf(x)))}${pairText(x)?' · '+esc(pairText(x)):''}</span>`}
   else if(k==='abilities')sub='<span class="muted">Ability</span>';
   else{const gr=eff(x,g).group;sub=`<span class="muted">${x.kind==='status'?'Status effect':'Battle effect'}${gr?' · '+esc(gr):''}</span>`}
   return `<a class="gsrow${pic?'':' nopic'}" id="gs-${i}" role="option" aria-selected="${i===gsActive}" href="#" data-act="gs-open" data-v="${i}">${pic}<span class="gsname">${esc(x.name)}</span><span class="gssub">${sub}</span></a>`;
@@ -1667,7 +2347,7 @@ function gsOpen(i){
   const {k,x}=h;gsClose(true);$('gq').blur();
   if(k==='types'){if(UI.gen<x.debut){UI.gen=x.debut;try{localStorage.setItem('gen',x.debut)}catch(e){}}location.hash='ty-'+encodeURIComponent(x.id);return}
   if(k==='abilities'){const d=x.debut||3;if(UI.gen<d){UI.gen=d;try{localStorage.setItem('gen',d)}catch(e){}}if(location.hash==='#a-'+x.id)render();else location.hash='a-'+x.id;return}
-  const page={pokemon:'p-',moves:'m-',trainers:'t-'}[k];
+  const page={pokemon:'p-',moves:'m-',effects:'e-',trainers:'t-',games:'g-'}[k];
   if(page){location.hash=page+x.id;return}
   const r=k==='effects'?'mechanics':k;
   const debut=x.debut||(k==='abilities'?3:1);
@@ -1689,14 +2369,16 @@ document.addEventListener('keydown',e=>{
 });
 function route(){
   let h=location.hash.slice(1)||'dex';if(h==='effects'||h==='status')h='mechanics';
-  const m=h.match(/^(ty|cmp|calc|[pmta])-(.+)$/),prev=UI.route;
+  const m=h.match(/^(ty|cmp|calc|[pmtaeg])-(.+)$/),prev=UI.route;
   const prevArg=UI.arg;
-  if(m){UI.route=m[1];try{UI.arg=m[1]==='ty'?decodeURIComponent(m[2]):m[2]}catch(e){UI.arg=m[2]}}else{UI.route=PAGES[h]&&!['p','m','a','t','ty'].includes(h)?h:'dex';UI.arg=null}
+  if(m){UI.route=m[1];try{UI.arg=m[1]==='ty'?decodeURIComponent(m[2]):m[2]}catch(e){UI.arg=m[2]}}else{UI.route=PAGES[h]&&!['p','m','a','e','g','t','ty'].includes(h)?h:'dex';UI.arg=null}
   if(prevArg!==UI.arg)UI.when='';
   if(!['dex','p'].includes(UI.route))UI.page=0;
-  if(prev!==UI.route){UI.q='';UI.type='All';UI.cat='All';UI.group='All';UI.newOnly=false;UI.editChart=false;UI.when=''}
-  if(gsPendingQ!=null){UI.q=gsPendingQ;gsPendingQ=null}
-  window.scrollTo(0,0);render();
+  if(prev!==UI.route){UI.q='';UI.type='All';UI.cat='All';UI.mq='All';UI.group='All';UI.newOnly=false;UI.megaOnly=false;UI.editChart=false;UI.when=''}
+  // Switching pages or tabs keeps the scroll position; only a global search result starts at the top.
+  let y=window.scrollY;
+  if(gsPendingQ!=null){UI.q=gsPendingQ;gsPendingQ=null;y=0}
+  render();window.scrollTo(0,y);
 }
 window.addEventListener('hashchange',route);
 

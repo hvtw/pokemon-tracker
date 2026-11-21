@@ -1,1 +1,476 @@
-{}
+{
+  "badly-poison": {
+    "gens": {
+      "1": {
+        "group": "Major"
+      }
+    },
+    "name": "Badly Poison",
+    "debut": 1,
+    "kind": "status"
+  },
+  "barrier": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "Doubles the Pokémon's Defense against physical attacks until it switches out."
+      }
+    },
+    "name": "Barrier",
+    "debut": 1,
+    "kind": "status"
+  },
+  "burn": {
+    "gens": {
+      "1": {
+        "group": "Major"
+      }
+    },
+    "name": "Burn",
+    "debut": 1,
+    "kind": "status"
+  },
+  "confusion": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "The Pokémon may hurt itself instead of using its move. It wears off after a few turns or when it switches out."
+      }
+    },
+    "name": "Confusion",
+    "debut": 1,
+    "kind": "status"
+  },
+  "disabled": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "The last move the Pokémon used is disabled for 3–5 turns and cannot be used."
+      }
+    },
+    "name": "Disabled",
+    "debut": 1,
+    "kind": "status"
+  },
+  "drowsy": {
+    "gens": {
+      "3": {
+        "group": "Major"
+      }
+    },
+    "name": "Drowsy",
+    "debut": 3,
+    "kind": "status"
+  },
+  "electric-terrain": {
+    "gens": {
+      "3": {
+        "group": "Terrain",
+        "effect": "Increases the power of Electric-type moves by 50%.",
+        "typeBoosts": {
+          "Electric": 1.5
+        },
+        "grounded": true
+      }
+    },
+    "name": "Electric Terrain",
+    "debut": 3,
+    "kind": "battle"
+  },
+  "fiery-terrain": {
+    "gens": {
+      "3": {
+        "group": "Terrain",
+        "effect": "Increases the power of Fire-type moves by 50%.",
+        "typeBoosts": {
+          "Fire": 1.5
+        },
+        "grounded": true
+      }
+    },
+    "name": "Fiery Terrain",
+    "debut": 3,
+    "kind": "battle"
+  },
+  "flinch": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "The Pokémon can't move this turn. Only happens when the attacker moves first."
+      }
+    },
+    "name": "Flinch",
+    "debut": 1,
+    "kind": "status"
+  },
+  "focus-energy": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "Raises the Pokémon's critical-hit ratio by one stage."
+      }
+    },
+    "name": "Focus Energy",
+    "debut": 1,
+    "kind": "status"
+  },
+  "freeze": {
+    "gens": {
+      "1": {
+        "group": "Major"
+      }
+    },
+    "name": "Freeze",
+    "debut": 1,
+    "kind": "status"
+  },
+  "frostbite": {
+    "gens": {
+      "3": {
+        "group": "Major",
+        "flavor": "At the end of each turn, the Pokémon is hurt by its frostbite. Any damage it deals with special moves will also be reduced.",
+        "effect": "A Pokémon with frostbite takes damage equal to 1/16 of its max HP at the end of every turn. Halves the damage a frostbitten Pokémon does with special moves."
+      }
+    },
+    "name": "Frostbite",
+    "debut": 3,
+    "kind": "status"
+  },
+  "full-moon": {
+    "gens": {
+      "4": {
+        "group": "Weather"
+      }
+    },
+    "name": "Full Moon",
+    "debut": 4,
+    "kind": "battle"
+  },
+  "grassy-terrain": {
+    "gens": {
+      "2": {
+        "group": "Terrain",
+        "effect": "Increases the power of Grass-type moves by 50%.",
+        "typeBoosts": {
+          "Grass": 1.5
+        },
+        "grounded": true
+      }
+    },
+    "name": "Grassy Terrain",
+    "debut": 2,
+    "kind": "battle"
+  },
+  "harsh-sunlight": {
+    "gens": {
+      "2": {
+        "group": "Weather",
+        "details": "- The power of Fire-type moves increases by 50%\n- The power of Water-type moves decreases by 50%\n- Wildfire ignores accuracy\n- The accuracy of Blizzard, Hurricane, and Thunder lowers to 50%\n- Solar Beam does not require a charging turn\n- The moves Synthesis and Morning Sun heal 1/2 of the user's max HP\n- Moonlight heals 1/8 of the user's max HP\n- Prevents Pokémon from getting Frozen",
+        "typeBoosts": {
+          "Fire": 1.5
+        },
+        "effect": "Increases the power of Fire-type moves by 50%."
+      },
+      "3": {
+        "effect": "Increases the power of Fire-type moves by 50%. Decreases the power of Water-type moves by 50%. Increases the Special Defense of Grass-type Pokémon by 25%.",
+        "details": "- The power of Fire-type moves increases by 50%\n- The power of Water-type moves decreases by 50%\n- The Special Defense of Grass-types increases by 25%\n- Wildfire ignores accuracy\n- The accuracy of Blizzard, Hurricane, and Thunder lowers to 50%\n- Solar Beam does not require a charging turn\n- The moves Synthesis and Morning Sun heal 1/2 of the user's max HP\n- Moonlight heals 1/8 of the user's max HP\n- Weather Ball changes to Fire type\n- Pokémon with the ability Sunbathe heal 1/8 of their max HP every turn\n- Pokémon with the ability Solar Power increase their Special Attack by 50% \n- Pokémon with the ability Chlorophyll increase their Speed by 50%\n- Pokémon cannot be Frozen or Frostbitten\n- Castform changes to Sunny Form",
+        "typeStats": [
+          {
+            "type": "Grass",
+            "stat": "spd",
+            "mult": 1.25
+          }
+        ],
+        "typeBoosts": {
+          "Fire": 1.5,
+          "Water": 0.5
+        }
+      },
+      "4": {
+        "details": "- The power of Fire-type moves increases by 50%\n- The power of Water-type moves decreases by 50%\n- The Special Defense of Grass-types increases by 25%\n- Wildfire ignores accuracy\n- The accuracy of Blizzard, Hurricane, and Thunder lowers to 50%\n- Solar Beam does not require a charging turn\n- The moves Synthesis and Morning Sun heal 1/2 of the user's max HP\n- Moonlight heals 1/8 of the user's max HP\n- Weather Ball changes to Fire type\n- Pokémon with the ability Sunbathe heal 1/8 of their max HP every turn\n- Pokémon with the ability Dry Skin lose 1/8 of their max HP every turn\n- Pokémon with the ability Flower Gift increases the Attack and Special Attack of them and their allies by 50% each\n- Pokémon with the ability Solar Power increase their Special Attack by 50% \n- Pokémon with the ability Chlorophyll increase their Speed by 50%\n- Pokémon cannot be Frozen or Frostbitten\n- Castform changes to Sunny Form\n- Cherrim changes into Sunshine Form"
+      }
+    },
+    "name": "Harsh Sunlight",
+    "debut": 2,
+    "kind": "battle"
+  },
+  "heavy-rain": {
+    "gens": {
+      "2": {
+        "group": "Weather",
+        "typeBoosts": {
+          "Water": 1.5
+        },
+        "effect": "Increases the power of Water-type moves by 50%."
+      },
+      "3": {
+        "flavor": "The Heavy Rain weather condition. It boosts the power of Water-type moves.",
+        "effect": "Increases the power of Water-type moves by 50%. Decreases the power of Fire-type moves by 50%. Increases the Defense of Grass-type Pokémon by 25%. The move Thunder ignores accuracy.",
+        "typeStats": [
+          {
+            "type": "Grass",
+            "stat": "def",
+            "mult": 1.25
+          }
+        ],
+        "typeBoosts": {
+          "Water": 1.5,
+          "Fire": 0.5
+        }
+      }
+    },
+    "name": "Heavy Rain",
+    "debut": 2,
+    "kind": "battle"
+  },
+  "heavy-smog": {
+    "gens": {
+      "4": {
+        "group": "Weather"
+      }
+    },
+    "name": "Heavy Smog",
+    "debut": 4,
+    "kind": "battle"
+  },
+  "icy-terrain": {
+    "gens": {
+      "2": {
+        "group": "Terrain",
+        "effect": "Increases the power of Ice-type moves by 50%.",
+        "typeBoosts": {
+          "Ice": 1.5
+        },
+        "grounded": true
+      }
+    },
+    "name": "Icy Terrain",
+    "debut": 2,
+    "kind": "battle"
+  },
+  "infatuation": {
+    "gens": {
+      "2": {
+        "group": "Volatile",
+        "effect": "The Pokémon can't move half the time while infatuated with a Pokémon of the opposite gender. It wears off when either Pokémon switches out."
+      }
+    },
+    "name": "Infatuation",
+    "debut": 2,
+    "kind": "status"
+  },
+  "light-screen": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "Doubles the Pokémon's Special against special attacks until it switches out."
+      }
+    },
+    "name": "Light Screen",
+    "debut": 1,
+    "kind": "status"
+  },
+  "mist": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "The Pokémon's stats can't be changed until it switches out or the battle ends."
+      }
+    },
+    "name": "Mist",
+    "debut": 1,
+    "kind": "status"
+  },
+  "paralysis": {
+    "gens": {
+      "1": {
+        "group": "Major"
+      }
+    },
+    "name": "Paralysis",
+    "debut": 1,
+    "kind": "status"
+  },
+  "poison": {
+    "gens": {
+      "1": {
+        "group": "Major"
+      }
+    },
+    "name": "Poison",
+    "debut": 1,
+    "kind": "status"
+  },
+  "sandstorm": {
+    "gens": {
+      "3": {
+        "group": "Weather"
+      },
+      "4": {
+        "typeStats": [
+          {
+            "type": "Rock",
+            "stat": "spd",
+            "mult": 1.5
+          }
+        ]
+      }
+    },
+    "name": "Sandstorm",
+    "debut": 3,
+    "kind": "battle"
+  },
+  "sandy-terrain": {
+    "gens": {
+      "3": {
+        "group": "Terrain",
+        "flavor": "The Ground-type terrain. It boosts the power of Ground-type moves. While active, all non-Ground and Rock-type Pokémon's Speed is lowered.",
+        "effect": "Increases damage done by Ground and Rock-type moves to grounded Pokémon by 50%. Decreases the Speed of non-Ground and Rock-type Pokémon by 50%.",
+        "typeBoosts": {
+          "Ground": 1.5,
+          "Rock": 1.5
+        },
+        "grounded": true,
+        "speedMult": 0.5,
+        "speedExcept": [
+          "Ground",
+          "Rock"
+        ]
+      },
+      "4": {
+        "effect": "Increases damage done by Ground and Rock-type moves to grounded Pokémon by 50%. Decreases the Speed of non-Ground and Rock-type Pokémon by 50%. With Harsh Sunlight all non-Ground, Rock, Water, and Fire-types take 1/16 of their max HP every turn."
+      }
+    },
+    "name": "Sandy Terrain",
+    "debut": 3,
+    "kind": "battle"
+  },
+  "seeded": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "Loses 1/16 of its max HP at the end of each turn, which goes to the Pokémon that planted the seed (or whatever takes its place). If it is also badly poisoned, the damage also increases by 1/16 each turn."
+      }
+    },
+    "name": "Seeded",
+    "debut": 1,
+    "kind": "status"
+  },
+  "sleep": {
+    "gens": {
+      "1": {
+        "group": "Major"
+      }
+    },
+    "name": "Sleep",
+    "debut": 1,
+    "kind": "status"
+  },
+  "snowstorm": {
+    "gens": {
+      "2": {
+        "group": "Weather",
+        "effect": "Increases the power of Ice-type moves by 50%.",
+        "typeBoosts": {
+          "Ice": 1.5
+        }
+      }
+    },
+    "name": "Snowstorm",
+    "debut": 2,
+    "kind": "battle"
+  },
+  "snowy-terrain": {
+    "gens": {
+      "3": {
+        "group": "Terrain",
+        "effect": "Increases the power of Ice-type moves by 50%.",
+        "typeBoosts": {
+          "Ice": 1.5
+        },
+        "grounded": true
+      }
+    },
+    "name": "Snowy Terrain",
+    "debut": 3,
+    "kind": "battle"
+  },
+  "substitute": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "A substitute made from 1/4 of the Pokémon's max HP takes hits in its place."
+      }
+    },
+    "name": "Substitute",
+    "debut": 1,
+    "kind": "status"
+  },
+  "thunderstorm": {
+    "gens": {
+      "2": {
+        "group": "Weather",
+        "effect": "Increases the power of Electric-type moves by 50%. The moves Thunder and Thunderbolt ignore accuracy.",
+        "typeBoosts": {
+          "Electric": 1.5
+        }
+      },
+      "3": {
+        "effect": "Increases the power of Electric-type moves by 50%. The moves Thunder and Thunderbolt ignore accuracy. All Electric-type moves ignore accuracy against Steel-type targets.",
+        "flavor": "The Thunderstorm weather condition. It boosts the power of Electric-type moves."
+      }
+    },
+    "name": "Thunderstorm",
+    "debut": 2,
+    "kind": "battle"
+  },
+  "trapped": {
+    "gens": {
+      "1": {
+        "group": "Volatile",
+        "effect": "The Pokémon can't switch out and loses HP after each turn for 3–5 turns. How much it loses depends on the move: 1/8 of its max HP for Bind and Fire Spin, 1/6 for Clamp and Wrap."
+      }
+    },
+    "name": "Trapped",
+    "debut": 1,
+    "kind": "status"
+  },
+  "underwater-terrain": {
+    "gens": {
+      "3": {
+        "group": "Terrain",
+        "effect": "Increases the power of Water-type moves by 50%.",
+        "typeBoosts": {
+          "Water": 1.5
+        },
+        "grounded": true
+      }
+    },
+    "name": "Underwater Terrain",
+    "debut": 3,
+    "kind": "battle"
+  },
+  "watery-terrain": {
+    "gens": {
+      "2": {
+        "group": "Terrain",
+        "effect": "Increases the power of Water-type moves by 50%.",
+        "typeBoosts": {
+          "Water": 1.5
+        },
+        "grounded": true
+      },
+      "3": {
+        "flavor": "The Water-type terrain. It boosts the power of Water-type moves. While active, all non-Water-type Pokémon Speed is lowered.",
+        "effect": "Increases damage done by Water-type moves to grounded Pokémon by 50%. Decreases the Speed of non-Water-type Pokémon by 50%.",
+        "speedMult": 0.5,
+        "speedExcept": [
+          "Water"
+        ]
+      }
+    },
+    "name": "Watery Terrain",
+    "debut": 2,
+    "kind": "battle"
+  }
+}
