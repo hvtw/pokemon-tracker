@@ -1,1 +1,44 @@
-{}
+{
+  "emerald": {
+    "name": "Emerald",
+    "gen": 3,
+    "tms": [
+      {
+        "n": "TM06",
+        "m": "toxic"
+      },
+      {
+        "n": "TM13",
+        "m": "ice-beam"
+      },
+      {
+        "n": "TM24",
+        "m": "thunderbolt"
+      },
+      {
+        "n": "TM26",
+        "m": "earthquake"
+      },
+      {
+        "n": "TM29",
+        "m": "psychic"
+      },
+      {
+        "n": "TM30",
+        "m": "shadow-ball"
+      },
+      {
+        "n": "TM35",
+        "m": "flamethrower"
+      },
+      {
+        "n": "TM36",
+        "m": "sludge-bomb"
+      },
+      {
+        "n": "TM50",
+        "m": "hyper-beam"
+      }
+    ]
+  }
+}

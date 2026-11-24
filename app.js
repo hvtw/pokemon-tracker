@@ -25,7 +25,7 @@ const SLOT_NAMES=['Ability I','Ability II','Ability III'];
 // From Gen IV a slot can share up to this many abilities, switched outside battle.
 const SLOT_OPTS=3;
 const STAT_MAX=255;
-const NAV=[['dex','National Dex'],['types','Type Chart'],['abilities','Abilities'],['items','Items'],['moves','Moves'],['tms','TMs & HMs'],['mechanics','Battle Mechanics'],['trainers','Trainers'],['games','Games'],['cmp','Compare'],['calc','Damage Calc']];
+const NAV=[['dex','National Dex'],['types','Type Chart'],['abilities','Abilities'],['eggs','Egg Groups'],['items','Items'],['moves','Moves'],['tms','TMs & HMs'],['mechanics','Battle Mechanics'],['trainers','Trainers'],['games','Games'],['cmp','Compare'],['calc','Damage Calc']];
 const CAT={Physical:'var(--hot)',Special:'var(--cool)',Variable:'linear-gradient(90deg,var(--hot) 50%,var(--cool) 50%)',Status:'var(--stat)'};
 // Before Gen IV there is no per-move physical/special split: a damaging move's type decides it.
 const SPLIT_FROM=4;
@@ -306,7 +306,7 @@ function fillLists(){
 }
 function renderChrome(){
   const dark=themeNow()==='dark';$('theme').textContent=dark?'Light mode':'Dark mode';$('addmon').hidden=!canEdit;
-  const cur=({p:'dex',m:'moves',a:'abilities',e:'mechanics',t:'trainers',g:'games',ty:'types',combos:'types'})[UI.route]||UI.route;
+  const cur=({p:'dex',m:'moves',a:'abilities',e:'mechanics',t:'trainers',g:'games',ty:'types',combos:'types',eg:'eggs'})[UI.route]||UI.route;
   $('nav').innerHTML=NAV.map(([k,l])=>`<a href="#${k}"${k===cur?' aria-current="page"':''}>${l}</a>`).join('');
   const allGens=cur==='trainers'||cur==='games';
   $('genpick').innerHTML=allGens?'<span>All generations</span>':'<span>Generation</span>'+GENS.map(g=>`<button type="button" class="genbtn" data-act="gen" data-v="${g}" aria-pressed="${g===UI.gen}" aria-label="Generation ${ROMAN[g]}">${ROMAN[g]}</button>`).join('');
@@ -361,6 +361,8 @@ const PAGES={
   games(){return gamesPage()},
   t(){return trainerPage(UI.arg)},
   ty(){return typePage(UI.arg)},
+  eggs(){return eggGroupsPage()},
+  eg(){return eggGroupPage(UI.arg)},
   cmp(){return comparePage()},
   tms(){return tmPage()},
   calc(){return calcPage()}
@@ -520,6 +522,45 @@ function comboPage(){
 const typeHref=t=>'#ty-'+encodeURIComponent(t);
 // A small square in the type's colour with its first three letters, like the type chart headers.
 function typeIcon(t,size=32){const c=typeColor(t);return `<span class="ticon" style="width:${size}px;height:${size}px;font-size:${Math.round(size*.34)}px;background:${c};color:${fgFor(c)}" aria-hidden="true">${esc(String(t).slice(0,3).toUpperCase())}</span>`}
+/* Egg groups. Each group lists every Pokémon in it for the generation you're viewing (breeding starts in Gen II). */
+const eggHref=n=>'#eg-'+encodeURIComponent(n);
+const eggLink=n=>`<a href="${eggHref(n)}">${esc(n)}</a>`;
+const eggMembers=(name,g)=>rows('pokemon').filter(p=>(p.debut||1)<=g&&(eff(p,g).eggGroups||[]).includes(name)).sort((a,b)=>(a.dex??1e9)-(b.dex??1e9)||isForm(a.id)-isForm(b.id)||a.name.localeCompare(b.name));
+const eggGroupsAt=g=>[...new Set(rows('pokemon').filter(p=>(p.debut||1)<=g).flatMap(p=>eff(p,g).eggGroups||[]))].sort((a,b)=>a.localeCompare(b));
+function eggGroupsPage(){
+  const g=UI.gen,top=titleBar('Egg Groups',`Gen ${ROMAN[g]} egg groups. Pokémon that share a group can breed together.`);
+  if(!loaded)return top+loading();
+  if(g<2)return top+emptyMsg('Breeding and egg groups arrive in Gen II.');
+  const groups=eggGroupsAt(g);
+  if(!groups.length)return top+emptyMsg(`No Pokémon have an egg group in Gen ${ROMAN[g]} yet. Set them under Breeding when editing a Pokémon.`);
+  // Picks that no longer exist in this generation are cleared.
+  for(const k of ['egA','egB'])if(UI[k]&&!groups.includes(UI[k]))UI[k]='';
+  const pick=(k,lab)=>`<label class="ctl" style="flex:0 1 220px">${lab}<select data-model="${k}"><option value="">Any</option>${groups.map(n=>`<option${UI[k]===n?' selected':''}>${esc(n)}</option>`).join('')}</select></label>`;
+  bodyFn=eggBody;
+  return top+`<div class="toolbar">${pick('egA','Egg group')}${pick('egB','And egg group')}</div><div id="body"></div>`;
+}
+/* With no groups picked: a card per group. With one: that group's Pokémon. With two: only Pokémon in both, whichever order they were picked. */
+function eggBody(){
+  const g=UI.gen,groups=eggGroupsAt(g),want=[...new Set([UI.egA,UI.egB].filter(Boolean))];
+  if(!want.length){
+    const none=rows('pokemon').filter(p=>inDex(p,g)&&!isForm(p.id)&&blank(eff(p,g).eggGroups)).length;
+    return `<div class="eggcards">${groups.map(n=>{const list=eggMembers(n,g);return `<a class="eggcard" href="${eggHref(n)}"><span class="name">${esc(n)}</span><span class="muted mono">${list.length} Pokémon</span><span class="eggpeek">${list.slice(0,6).map(p=>pokeTile(p,eff(p,g),g,32)).join('')}</span></a>`}).join('')}</div>${none?`<p class="hint">${none} Pokémon in the Gen ${ROMAN[g]} Dex have no egg group set.</p>`:''}`;
+  }
+  const mons=eggMembers(want[0],g).filter(p=>want.every(n=>(eff(p,g).eggGroups||[]).includes(n)));
+  const title=want.map(esc).join(' and ');
+  if(!mons.length)return emptyMsg(`No Gen ${ROMAN[g]} Pokémon are in both ${want.join(' and ')}.`);
+  return `<section class="card"><h2>${want.length>1?'In both '+title:'Pokémon in '+title} <span class="muted mono" style="font-size:18px">${mons.length}</span></h2><div class="tmons">${mons.map(p=>{const e=eff(p,g),other=(e.eggGroups||[]).filter(x=>!want.includes(x));return `<a class="tmon" href="#p-${esc(p.id)}">${pokeTile(p,e,g,40)}<span><span class="name">${esc(pname(p.id,g))}</span><span class="mono muted" style="display:block;font-size:12px">No. ${pad(p.dex)}${other.length?' · also '+esc(other.join(', ')):''}</span></span></a>`}).join('')}</div></section>`;
+}
+function eggGroupPage(name){
+  if(!loaded)return loading();
+  const g=UI.gen,back='<a href="#eggs" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Egg Groups</a>';
+  if(g<2)return back+emptyMsg('Breeding and egg groups arrive in Gen II.');
+  const mons=eggMembers(name,g);
+  if(!mons.length)return back+emptyMsg(`No Pokémon are in the ${name} egg group in Gen ${ROMAN[g]}.`);
+  const both=mons.filter(p=>(eff(p,g).eggGroups||[]).length>1).length;
+  return `${back}<section class="hero"><div class="grow"><span class="mono">Egg group · Showing Gen ${ROMAN[g]}</span><h1>${esc(name)}</h1><p style="margin:0;color:var(--band-muted)">${mons.length} Pokémon${both?`, ${both} also in a second group`:''}.</p></div></section>
+  <section class="card"><h2>Pokémon in ${esc(name)} <span class="muted mono" style="font-size:18px">${mons.length}</span></h2><div class="tmons">${mons.map(p=>{const e=eff(p,g),other=(e.eggGroups||[]).filter(x=>x!==name);return `<a class="tmon" href="#p-${esc(p.id)}">${pokeTile(p,e,g,40)}<span><span class="name">${esc(pname(p.id,g))}</span><span class="mono muted" style="display:block;font-size:12px">No. ${pad(p.dex)}${other.length?' · also '+esc(other.join(', ')):''}</span></span></a>`}).join('')}</div></section>`;
+}
 function typePage(name){
   if(!S.chart)return loaded?emptyMsg('The type chart has not been set up yet.'):loading();
   const t=(S.chart.types||[]).find(x=>x.name===name);
@@ -714,7 +755,7 @@ function pokemonPage(id){
   const t=on?(shown.some(x=>x[2]==null)?null:shown.reduce((a,x)=>a+x[2],0)):total(e,g);
   const statTab=(v,l,cur)=>`<button type="button" data-act="stat-ab" data-v="${esc(v)}" aria-pressed="${cur}">${esc(l)}</button>`;
   const boostTags=boosts.length?`<div class="stattabs" role="group" aria-label="Show stats with ability">${statTab('','Base',!on)}${boosts.map(b=>statTab(b.a,[b.name,b.ext&&b.from.length&&'from '+b.from.map(p=>pname(p,g)).join(' or ')].filter(Boolean).reduce((t,x,i)=>i?`${t} (${x})`:x,''),b===on)).join('')}${combos.map(x=>statTab(x.a,comboName(x),on===x)).join('')}</div>`:'';
-  const breeding=g<2?'<p class="muted" style="margin:0">Breeding arrives in Gen II.</p>':(blank(e.eggGroups)&&e.eggCycles==null&&e.genderM===undefined&&!e.hatchesAs&&blank(e.hatchAlts))?'<p class="muted" style="margin:0">Not set.</p>':`<dl class="defs"><div><dt>Egg groups</dt><dd>${dash((e.eggGroups||[]).join(', '))}</dd></div><div><dt>Egg cycles</dt><dd>${dash(e.eggCycles)}</dd></div><div><dt>Hatches as</dt><dd>${hatchLink(e.hatchesAs)}${hatchRest(e.hatchAlts)}</dd></div></dl>${hatchAltsHtml(e.hatchAlts)}<div style="margin-top:12px"><span class="muted" style="font-size:13px">Gender ratio</span>${e.genderM===null||e.genderM===undefined?'<div style="font-weight:600">Genderless</div>':genderBar(e.genderM)}</div>`;
+  const breeding=g<2?'<p class="muted" style="margin:0">Breeding arrives in Gen II.</p>':(blank(e.eggGroups)&&e.eggCycles==null&&e.genderM===undefined&&!e.hatchesAs&&blank(e.hatchAlts))?'<p class="muted" style="margin:0">Not set.</p>':`<dl class="defs"><div><dt>Egg groups</dt><dd>${blank(e.eggGroups)?'—':e.eggGroups.map(eggLink).join(', ')}</dd></div><div><dt>Egg cycles</dt><dd>${dash(e.eggCycles)}</dd></div><div><dt>Hatches as</dt><dd>${hatchLink(e.hatchesAs)}${hatchRest(e.hatchAlts)}</dd></div></dl>${hatchAltsHtml(e.hatchAlts)}<div style="margin-top:12px"><span class="muted" style="font-size:13px">Gender ratio</span>${e.genderM===null||e.genderM===undefined?'<div style="font-weight:600">Genderless</div>':genderBar(e.genderM)}</div>`;
   const hasAlt=slots.some(o=>o.length>1);
   const [prevP,nextP]=dexNeighbours(id,g);
   const step=(q,dir)=>q?`<a class="btn small" href="#p-${esc(q.id)}" data-nav="${dir}" aria-label="${dir==='prev'?'Previous':'Next'} Pokémon: ${esc(q.name)}"><span>${dir==='prev'?`← <span class="mono">${pad(q.dex)}</span> ${esc(q.name)}`:`${esc(q.name)} <span class="mono">${pad(q.dex)}</span> →`}</span></a>`:`<span class="btn small" aria-disabled="true">${dir==='prev'?'← First in Dex':'Last in Dex →'}</span>`;
@@ -729,6 +770,7 @@ function pokemonPage(id){
   <div class="cols"><div class="col">
     <section class="card"><div class="stathead"><h2>Base stats</h2>${boostTags}<span class="mono" style="font-weight:600;margin-left:auto">${t==null?'':'Total '+t}</span></div>${shown.map(s=>{const up=mOf(s[0])!==1&&s[2]!=null;return `<div class="stat${up?' boosted':''}"><span>${s[1]}</span><span class="mono" style="text-align:right"${up?` title="Real base ${s[3]}; ${s[2]} reaches the same Lv. 100 stat with full investment"`:''}>${dash(s[2])}</span><span class="bar" aria-hidden="true"><i style="width:${Math.min((s[2]||0)/STAT_MAX*100,100).toFixed(1)}%"></i></span><span class="mono muted" style="text-align:right">${statRange(s[0],s[3],g,mOf(s[0]))}</span></div>`}).join('')}<p class="muted" style="margin:8px 0 0;font-size:13px">Ranges are Lv. 100 stats, from minimum to maximum investment.</p></section>
     <section class="card"><h2>Vitals</h2>${hasVitals(e)?`<dl class="defs"><div><dt>Species</dt><dd>${dash(e.species)}</dd></div><div><dt>Height</dt><dd>${dash(heightText(e.height))}</dd></div><div><dt>Weight</dt><dd>${dash(weightText(e.weight))}</dd></div><div><dt>Growth rate</dt><dd>${dash(e.growthRate)}</dd></div></dl>`:'<p class="muted" style="margin:0">Not set.</p>'}</section>
+    ${dexEntryCard(id,g)}
     <section class="card"><h2>Evolution chain</h2>${evoHtml}</section>
     <section class="card"><h2>Form changes</h2>${formsHtml(e.forms,g)}</section>
   </div><div class="col">
@@ -739,10 +781,54 @@ function pokemonPage(id){
   ${movesetCard(id,g)}`;
 }
 
+/* Which group a move belongs to on the moveset card, from How it learns it. A bare number counts as a level. */
+const LEARN_GROUPS=[['level','Level up'],['tm','TMs & HMs'],['egg','Egg moves'],['tutor','Move tutor'],['other','Other']];
+function learnGroup(how){
+  const h=String(how||'').trim();
+  if(isEvoMove(h)||/^(?:level|lv\.?)\s*\d+/i.test(h)||/^\d+$/.test(h))return 'level';
+  if(tmParse(h))return 'tm';
+  if(/\begg\b/i.test(h))return 'egg';
+  if(/\btutor\b/i.test(h))return 'tutor';
+  return 'other';
+}
+/* Egg moves can come with a level: the hatched Pokémon only learns it on reaching that level, like "Egg Lv. 37 (Dragonite)"
+   for an Arbok with a Dragonite parent. The parent in brackets is optional. Without a level it's known from hatching. */
+const eggLevel=how=>{const m=String(how||'').match(/\b(?:lv\.?|level)\s*(\d+)/i);return m?+m[1]:null};
+const eggOrder=(a,b)=>{const x=eggLevel(a.how),y=eggLevel(b.how);return (x??-1)-(y??-1)||label('moves',a.m).localeCompare(label('moves',b.m))};
+const eggText=how=>String(how||'').replace(/^\s*egg(?:\s*move)?\b[\s,:;-]*/i,'').replace(/\b(?:lv\.?|level)\s*(\d+)/i,'Level $1').trim()||'From hatching';
+/* Pokédex entries are kept per generation as [{game, text}] in dexEntries, one for each game that has its own entry.
+   A generation without its own entries shows the latest earlier ones, marked with the generation they come from. */
+function dexEntriesAt(id,g){const p=S.pokemon[id];for(let h=g;h>=1;h--){const x=p?.gens?.[h]?.dexEntries;if(x)return {from:h,list:x}}return {from:g,list:[]}}
+function dexEntryCard(id,g){
+  const {from,list}=dexEntriesAt(id,g),btn=canEdit?`<button type="button" class="btn small" data-act="edit-dex" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} entries</button>`:'';
+  return `<section class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;margin-bottom:10px"><h2 style="margin:0">Pokédex entries</h2>${btn}</div>${list.length?`${from<g?`<p class="hint" style="margin:0 0 8px">From Gen ${ROMAN[from]}.</p>`:''}<dl class="dexentries">${list.map(x=>`<div><dt>${dash(x.game)}</dt><dd>${esc(x.text)}</dd></div>`).join('')}</dl>`:'<p class="muted" style="margin:0">No entries yet.</p>'}</section>`;
+}
+function openDexEntries(pid){
+  const g=UI.gen,{list}=dexEntriesAt(pid,g);
+  F={col:'dex',pid,g,de:list.length?list.map(x=>({...x})):[{game:'',text:''}]};
+  const games=[...new Set([...rows('games').filter(x=>gameGen(x)===g).map(x=>x.name),...rows('tms').filter(x=>x.gen===g).map(x=>x.name)])].sort();
+  modal(`${pname(pid,g)}: Gen ${ROMAN[g]} Pokédex entries`,`<div class="formbody"><p class="hint">One entry for each Gen ${ROMAN[g]} game. Games that share an entry can go on one line, like Ruby / Sapphire. Later generations show these until they get their own.</p><div id="de" style="display:flex;flex-direction:column;gap:12px"></div><datalist id="dl-degames">${games.map(n=>`<option value="${esc(n)}"></option>`).join('')}</datalist></div>${foot(null)}`,saveDexEntries);
+  drawDexEntries();
+}
+function drawDexEntries(){
+  $('de').innerHTML=F.de.map((x,i)=>`<div class="derow">${input(`de${i}-game`,'Game',x.game,{list:'dl-degames',ph:'Emerald'})}${area(`de${i}-text`,'Entry',x.text,'It carries a seed on its back right from birth…','autogrow')}<div><button type="button" class="btn small" data-act="de-del" data-v="${i}" aria-label="Remove entry ${i+1}">Remove</button></div></div>`).join('')+'<div><button type="button" class="btn small" data-act="de-add">Add entry</button></div>';
+  fitAreas();
+}
+function readDexEntries(){if(!$('de'))return;F.de=F.de.map((_,i)=>({game:v(`de${i}-game`),text:v(`de${i}-text`)}))}
+async function saveDexEntries(){
+  readDexEntries();
+  const {pid,g}=F,list=F.de.map(x=>({game:x.game.trim(),text:x.text.trim()})).filter(x=>x.game||x.text);
+  const bad=list.find(x=>!x.text);if(bad)return fail(`Write the entry for ${bad.game}, or remove it.`);
+  const doc=clone(S.pokemon[pid]);doc.gens=doc.gens||{};
+  const entry=doc.gens[g]||{};if(list.length)entry.dexEntries=list;else delete entry.dexEntries;
+  if(Object.keys(entry).length)doc.gens[g]=entry;else delete doc.gens[g];
+  if(!await put('pokemon/'+pid,doc))return;
+  S.pokemon[pid]=doc;closeModal();render();toast('Saved');
+}
 function movesetCard(id,g){
   const own=movesetOf(id,g),shared=!own.length&&isForm(id)?movesetOf(baseOf(id),g):[],set=own.length?own:shared,btn=canEdit?`<button type="button" class="btn small" data-act="edit-moveset" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} moveset</button>`:'';
-  const row=x=>{const e=effMove(S.moves[x.m],g);return `<tr><td class="name mid"><a href="#m-${esc(x.m)}">${esc(label('moves',x.m))}</a></td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${dash(howText(x.how,id,g))}</td></tr>`};
-  return `<section class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;margin-bottom:10px"><h2 style="margin:0">Moveset</h2>${btn}</div>${shared.length?`<p class="hint" style="margin-bottom:8px">Same as ${esc(pname(baseOf(id),g))}. Editing gives this form its own moveset.</p>`:''}${set.length?`<div class="box" style="border:0"><table style="min-width:640px"><thead><tr><th>Move</th><th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">PP</th><th>How it learns it</th></tr></thead><tbody>${set.map(row).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No moves added yet.</p>'}</section>`;
+  const row=(x,txt)=>{const e=effMove(S.moves[x.m],g);return `<tr><td class="name mid"><a href="#m-${esc(x.m)}">${esc(label('moves',x.m))}</a></td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${dash(txt||howText(x.how,id,g))}</td></tr>`};
+  return `<section class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;margin-bottom:10px"><h2 style="margin:0">Moveset${set.length?` <span class="muted mono" style="font-size:18px" title="Different moves it can learn">${new Set(set.map(x=>x.m)).size}</span>`:''}</h2>${btn}</div>${shared.length?`<p class="hint" style="margin-bottom:8px">Same as ${esc(pname(baseOf(id),g))}. Editing gives this form its own moveset.</p>`:''}${set.length?`<div class="box" style="border:0"><table style="min-width:640px"><thead><tr><th>Move</th><th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">PP</th><th>How it learns it</th></tr></thead><tbody>${LEARN_GROUPS.map(([k,lab])=>{const list=set.filter(x=>learnGroup(x.how)===k);if(k==='tm')list.sort((a,b)=>tmOrder({n:a.how},{n:b.how}));if(k==='egg')list.sort(eggOrder);return list.length?`<tr class="msgroup"><th colspan="7">${lab} <span class="muted">${list.length}</span></th></tr>${list.map(x=>row(x,k==='egg'?eggText(x.how):'')).join('')}`:''}).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No moves added yet.</p>'}</section>`;
 }
 /* Stat calculator. The formulas match the Battle Mechanics page, including this tracker's IV, EV and DV limits. */
 const SE_MAX=65535;
@@ -1358,7 +1444,8 @@ function movePage(id){
   const e=effMove(m,g);
   const hist=[];GENS.filter(x=>x>=(m.debut||1)).forEach(x=>{const f=effMove(m,x),k=JSON.stringify([mname(raw,x),f.type,f.category,f.power,f.accuracy,f.pp,f.target,f.priority,x>=CONTACT_FROM?f.contact:null]);const last=hist[hist.length-1];if(last&&last.k===k)last.to=x;else hist.push({k,from:x,to:x,f})});
   const renamed=new Set(GENS.filter(x=>x>=(m.debut||1)).map(x=>mname(raw,x))).size>1;
-  const learn=(e.learners||[]).slice().sort((a,b)=>(S.pokemon[a.p]?.dex??1e9)-(S.pokemon[b.p]?.dex??1e9)||label('pokemon',a.p).localeCompare(label('pokemon',b.p))||learnOrder(a.how,b.how,evoLevel(a.p,g)));
+  const learn=(e.learners||[]).slice().sort((a,b)=>(S.pokemon[a.p]?.dex??1e9)-(S.pokemon[b.p]?.dex??1e9)||label('pokemon',a.p).localeCompare(label('pokemon',b.p))||learnOrder(a.how,b.how,evoLevel(a.p,g)))
+    .reduce((acc,l)=>{const last=acc[acc.length-1];if(last&&last.p===l.p){if(!last.hows.includes(l.how||''))last.hows.push(l.how||'')}else acc.push({p:l.p,hows:[l.how||'']});return acc},[]);
   return `<a href="#moves" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Moves</a>
   <section class="hero"><div class="grow"><h1>${esc(m.name)}</h1><div class="chips">${e.type?chip(e.type):''}${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:''}</div></div>
   <dl class="bigstats"><div><dt>Power</dt><dd>${dash(e.power)}</dd></div><div><dt>Accuracy</dt><dd>${dash(e.accuracy)}</dd></div><div><dt>PP</dt><dd>${dash(e.pp)}</dd></div><div><dt>Priority</dt><dd>${dash(prioText(e.priority))}</dd></div><div><dt>Debut</dt><dd>Gen ${ROMAN[m.debut||1]}</dd></div></dl>${canEdit?`<button type="button" class="btn" data-act="edit-moves" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} data</button>`:''}</section>
@@ -1367,7 +1454,7 @@ function movePage(id){
   ${(r=>r.length?`<section class="card"><h2>Abilities that affect it in Gen ${ROMAN[g]}</h2><dl class="defs">${r.map(({a,boost,block,tb})=>`<div><dt><a href="#a-${esc(a.id)}">${esc(a.name)}</a></dt><dd>${[tb&&`Powers up ${esc(tb.t)} moves ×${tb.m}${tb.when?` (${esc(tb.when)})`:''}`,...boost.map(([q,x])=>`Powers up ${esc(q)} moves ×${x}`),...block.map(q=>`Immune to ${esc(q)} moves`)].filter(Boolean).join('; ')}</dd></div>`).join('')}</dl></section>`:'')(abilitiesForMove(moveQuals(e,g),g,e.type))}
   ${(t=>t.length?`<section class="card"><h2>Form changes it triggers in Gen ${ROMAN[g]}</h2><dl class="defs">${t.map(({p,x})=>`<div><dt>${pokeLink(p)}</dt><dd>${formRef(x)}${x.kind?` <span class="muted">· ${esc(x.kind)}</span>`:''}</dd></div>`).join('')}</dl></section>`:'')(triggersOf('move',id,g))}
   <section class="card"><h2>By generation</h2><div class="box" style="border:0"><table><thead><tr><th>Gens</th>${renamed?'<th>Name</th>':''}<th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">PP</th><th class="num">Priority</th><th>Target</th><th>Contact</th></tr></thead><tbody>${hist.map(h=>`<tr><td class="name">${h.from===h.to?ROMAN[h.from]:ROMAN[h.from]+' to '+ROMAN[h.to]}</td>${renamed?`<td>${esc(mname(raw,h.from))}</td>`:''}<td>${dash(h.f.type)}</td><td>${dash(h.f.category)}</td><td class="num mono">${dash(h.f.power)}</td><td class="num mono">${dash(h.f.accuracy)}</td><td class="num mono">${dash(h.f.pp)}</td><td class="num mono">${dash(prioText(h.f.priority))}</td><td>${dash(TARGETS[h.f.target])}</td><td>${h.to<CONTACT_FROM?'<span class="muted">—</span>':dash(contactText(h.f.contact))}</td></tr>`).join('')}</tbody></table></div></section>
-  <section class="card"><h2>Pokémon that learn it in Gen ${ROMAN[g]}</h2>${learn.length?`<div class="box" style="border:0"><table><thead><tr><th>No.</th><th>Pokémon</th><th>How</th></tr></thead><tbody>${learn.map(l=>`<tr><td class="mono muted">${pad(S.pokemon[l.p]?.dex)}</td><td class="name">${pokeLink(l.p)}</td><td>${dash(howText(l.how,l.p,g))}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No learners added yet.</p>'}</section>`;
+  <section class="card"><h2>Pokémon that learn it in Gen ${ROMAN[g]}</h2>${learn.length?`<div class="box" style="border:0"><table><thead><tr><th>No.</th><th>Pokémon</th><th>How</th></tr></thead><tbody>${learn.map(l=>`<tr><td class="mono muted">${pad(S.pokemon[l.p]?.dex)}</td><td class="name">${pokeLink(l.p)}</td><td>${(h=>h.length?h.join('<br>'):dash(''))(l.hows.filter(Boolean).map(x=>dash(howText(x,l.p,g))))}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No learners added yet.</p>'}</section>`;
 }
 
 function trainerList(){
@@ -1957,7 +2044,7 @@ function openMoveset(pid){
   const src=movesetOf(pid,g).length||!isForm(pid)?pid:baseOf(pid);
   F={col:'moveset',pid,g,ms:movesetOf(src,g).map(x=>({m:label('moves',x.m),how:x.how}))};
   if(!F.ms.length)F.ms.push({m:'',how:''});
-  modal(`${pname(pid,g)}: Gen ${ROMAN[g]} moveset`,`<div class="formbody"><p class="hint">Each move here is also listed on that move's page under "Pokémon that learn it" for Gen ${ROMAN[g]}. New move names are added to Moves.</p>${g>1?movesetCopyBar(pid,g):''}<p class="hint" id="ms-note" hidden></p><div id="ms" style="display:flex;flex-direction:column;gap:8px"></div></div>${foot(null)}`,saveMoveset);
+  modal(`${pname(pid,g)}: Gen ${ROMAN[g]} moveset`,`<div class="formbody"><p class="hint">Each move here is also listed on that move's page under "Pokémon that learn it" for Gen ${ROMAN[g]}. New move names are added to Moves.</p><p class="hint">Egg moves: write Egg, or Egg Lv. 37 if it's only learned on reaching a level. The parent can go in brackets: Egg Lv. 37 (Dragonite).</p>${g>1?movesetCopyBar(pid,g):''}<p class="hint" id="ms-note" hidden></p><div id="ms" style="display:flex;flex-direction:column;gap:8px"></div></div>${foot(null)}`,saveMoveset);
   drawMoveset();
 }
 // Earlier stages in this generation, nearest first: Venusaur gives Ivysaur, then Bulbasaur.
@@ -1967,10 +2054,39 @@ function prevEvos(pid,g){
   return out;
 }
 function drawMoveset(){
-  const imports=prevEvos(F.pid,F.g).map(e=>`<button type="button" class="btn small" data-act="ms-import" data-v="${esc(e)}">Import ${esc(pname(e,F.g))}'s moves</button>`).join('');
-  $('ms').innerHTML=F.ms.map((x,i)=>`<div class="msrow">${input(`ms${i}-m`,'Move',x.m,{list:'dl-moves'})}${input(`ms${i}-how`,'How it learns it',x.how,{ph:F.g>=EVO_MOVE_FROM?'Level 12, Evolution, TM30, Egg move':'Level 12, TM30, Egg move'})}<button type="button" class="btn small" data-act="ms-del" data-v="${i}" aria-label="Remove move ${i+1}">Remove</button></div>`).join('')+`<div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="btn small" data-act="ms-add">Add move</button>${imports}</div>`;
+  const line=F.g>=2?lineMembers(F.pid,F.g):[];
+  const imports=(line.length?`<button type="button" class="btn small" data-act="ms-eggs">Import egg moves from the evolution line</button>`:'')+prevEvos(F.pid,F.g).map(e=>`<button type="button" class="btn small" data-act="ms-import" data-v="${esc(e)}">Import ${esc(pname(e,F.g))}'s moves</button>`).join('');
+  $('ms').innerHTML=F.ms.map((x,i)=>`<div class="msrow">${input(`ms${i}-m`,'Move',x.m,{list:'dl-moves'})}${input(`ms${i}-how`,'How it learns it',x.how,{ph:F.g>=EVO_MOVE_FROM?'Level 12, Evolution, TM30, Egg Lv. 37':'Level 12, TM30, Egg Lv. 37'})}<button type="button" class="btn small" data-act="ms-del" data-v="${i}" aria-label="Remove move ${i+1}">Remove</button></div>`).join('')+`<div style="display:flex;flex-wrap:wrap;gap:8px"><button type="button" class="btn small" data-act="ms-add">Add move</button>${imports}</div>`;
 }
 // Adds an earlier stage's Gen moveset to the form. Rows that already match (same move and same "how") are skipped. Nothing is saved until you press Save.
+/* Every other Pokémon in the evolution line, closest first looking down: earlier stages nearest first (Venusaur: Ivysaur,
+   then Bulbasaur), then the rest of the line by how many evolutions away it is. A regional variant keeps its own line. */
+function lineMembers(pid,g){
+  const c=isVariant(pid)?pid:baseOf(pid),all=family({id:c,...S.pokemon[c]},g).flat(),inLine=new Set(all);
+  const out=prevEvos(c,g).filter(x=>inLine.has(x));if(c!==pid)out.unshift(c);
+  const seen=new Set([pid,...out]);let level=[c];
+  const near=x=>{const up=eff(S.pokemon[x],g).evolvesFrom;return [...(up&&inLine.has(up)?[up]:[]),...all.filter(y=>eff(S.pokemon[y],g).evolvesFrom===x)]};
+  const walked=new Set([c]);
+  while(level.length){const next=[];for(const x of level)for(const y of near(x))if(!walked.has(y)){walked.add(y);next.push(y);if(!seen.has(y)){seen.add(y);out.push(y)}}level=next}
+  return out;
+}
+/* Egg moves from the whole line. A move already in this moveset as an egg move is skipped. When two members give the same
+   move at different levels, the closest stage looking down the line wins and the toast says so. */
+function importEggMoves(){
+  readMoveset();
+  const g=F.g,isEgg=x=>learnGroup(x.how)==='egg',have=new Set(F.ms.filter(x=>x.m&&isEgg(x)).map(x=>String(x.m).trim().toLowerCase()));
+  const picked=new Map(),clash=[];
+  for(const from of lineMembers(F.pid,g))for(const x of movesetOf(from,g).filter(isEgg)){
+    const name=label('moves',x.m),k=name.toLowerCase();if(have.has(k))continue;
+    const got=picked.get(k);
+    if(!got)picked.set(k,{m:name,how:x.how,from});
+    else if(eggLevel(got.how)!==eggLevel(x.how)&&!clash.includes(name))clash.push(name);
+  }
+  const add=[...picked.values()].map(({m,how})=>({m,how}));
+  if(add.length)F.ms=F.ms.filter(x=>x.m||x.how).concat(add);
+  drawMoveset();
+  toast(add.length?`Added ${add.length} egg move${add.length===1?'':'s'} from the evolution line. Review them, then Save.${clash.length?` ${andList(clash)} ${clash.length>1?'have':'has'} different levels in the line; the closest earlier stage's was used.`:''}`:`No Gen ${ROMAN[g]} egg moves in the evolution line that aren't already here.`);
+}
 function importMoveset(from){
   readMoveset();
   const key=x=>String(x.m).trim().toLowerCase()+'|'+String(x.how||'').trim().toLowerCase();
@@ -2219,9 +2335,13 @@ const ACT={
   'team-del':()=>{readTeam();F.teams.splice(F.cur,1);F.cur=Math.max(0,F.cur-1);F.team=F.teams[F.cur].team;drawTeams()},
   'team-pic-del':()=>{readTeam();const x=F.teams[F.cur];x.sprite='';x.file=null;drawTeams()},
   'edit-moveset':(d)=>openMoveset(d.id),
+  'edit-dex':(d)=>openDexEntries(d.id),
+  'de-add':()=>{readDexEntries();F.de.push({game:'',text:''});drawDexEntries();$(`f-de${F.de.length-1}-game`)?.focus()},
+  'de-del':(d)=>{readDexEntries();F.de.splice(+d.v,1);drawDexEntries()},
   'ms-add':()=>{readMoveset();F.ms.push({m:'',how:''});drawMoveset();$(`f-ms${F.ms.length-1}-m`)?.focus()},
   'ms-del':(d)=>{readMoveset();F.ms.splice(+d.v,1);drawMoveset()},
   'ms-import':(d)=>importMoveset(d.v),
+  'ms-eggs':()=>importEggMoves(),
   'cmp-clear':()=>{location.hash='cmp'},
   'ms-copyprev':()=>copyPrevMoveset(),
   'dmg-swap':()=>{const D=dmgState();D.sides.reverse();D.sel.i=1-D.sel.i;render()},
@@ -2369,9 +2489,9 @@ document.addEventListener('keydown',e=>{
 });
 function route(){
   let h=location.hash.slice(1)||'dex';if(h==='effects'||h==='status')h='mechanics';
-  const m=h.match(/^(ty|cmp|calc|[pmtaeg])-(.+)$/),prev=UI.route;
+  const m=h.match(/^(ty|eg|cmp|calc|[pmtaeg])-(.+)$/),prev=UI.route;
   const prevArg=UI.arg;
-  if(m){UI.route=m[1];try{UI.arg=m[1]==='ty'?decodeURIComponent(m[2]):m[2]}catch(e){UI.arg=m[2]}}else{UI.route=PAGES[h]&&!['p','m','a','e','g','t','ty'].includes(h)?h:'dex';UI.arg=null}
+  if(m){UI.route=m[1];try{UI.arg=m[1]==='ty'||m[1]==='eg'?decodeURIComponent(m[2]):m[2]}catch(e){UI.arg=m[2]}}else{UI.route=PAGES[h]&&!['p','m','a','e','g','t','ty','eg'].includes(h)?h:'dex';UI.arg=null}
   if(prevArg!==UI.arg)UI.when='';
   if(!['dex','p'].includes(UI.route))UI.page=0;
   if(prev!==UI.route){UI.q='';UI.type='All';UI.cat='All';UI.mq='All';UI.group='All';UI.newOnly=false;UI.megaOnly=false;UI.editChart=false;UI.when=''}

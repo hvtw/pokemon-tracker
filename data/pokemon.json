@@ -615,6 +615,12 @@
           [
             "unnerve"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "This Pokémon has a terrifically strong constricting power. It can even flatten steel oil drums. Once it wraps its body around its foe, escaping is impossible."
+          }
         ]
       }
     },
@@ -1572,6 +1578,12 @@
           [
             "swarm"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Beedrill is extremely territorial. For safety reasons, no one should ever approach its nest. If angered, they will attack in a swarm."
+          }
         ]
       },
       "4": {
@@ -1903,6 +1915,12 @@
           [
             "sharpshooter"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "The waterspouts that protrude from its shell are highly accurate. Their bullets of water can precisely nail tin cans from a distance of over 160 feet."
+          }
         ]
       },
       "4": {
@@ -2324,7 +2342,7 @@
         },
         "eggGroups": [
           "Plant",
-          "Creature"
+          "Amphibian"
         ],
         "hatchesAs": "Bulbasaur",
         "genderM": 50
@@ -2334,6 +2352,12 @@
           [
             "overgrow"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Bulbasaur can be seen napping in bright sunlight. There is a seed on its back. By soaking up the sun’s rays, the seed grows progressively larger."
+          }
         ]
       }
     },
@@ -2470,6 +2494,12 @@
           [
             "honey-gather"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It has a superior ability to search for delicious honey from flowers. It can seek, extract, and carry honey from flowers blooming over ten kilometers away."
+          }
         ]
       },
       "4": {
@@ -3244,7 +3274,16 @@
           ],
           [
             "stench"
+          ],
+          [
+            "gluttony"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its voracious appetite compels it to devour leaves bigger than itself without hesitation. It releases a terribly strong odor from its antennae."
+          }
         ]
       }
     },
@@ -3460,6 +3499,12 @@
           [
             "solar-power"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Charizard flies about in search of strong opponents. It breathes intense flames that can melt any material. However, it will never torch a weaker foe."
+          }
         ]
       },
       "5": {
@@ -3505,8 +3550,7 @@
           "spe": 60
         },
         "eggGroups": [
-          "Reptile",
-          "Creature"
+          "Reptile"
         ],
         "genderM": 50,
         "hatchesAs": "Charmander"
@@ -3516,6 +3560,12 @@
           [
             "blaze"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "The flame that burns at the tip of its tail is an indication of its health. The flame wavers when Charmander is weak, and blazes when it is healthy."
+          }
         ]
       }
     },
@@ -3554,8 +3604,7 @@
           "spe": 75
         },
         "eggGroups": [
-          "Reptile",
-          "Creature"
+          "Reptile"
         ],
         "hatchesAs": "Charmander",
         "genderM": 50
@@ -3568,6 +3617,12 @@
           [
             "competitive"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Without pity, its sharp claws destroy foes. If it encounters a strong enemy, it becomes agitated, and the flame on its tail flares with a bluish white color."
+          }
         ]
       }
     },
@@ -6848,6 +6903,12 @@
           [
             "unnerve"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "An Ekans curls itself up in a spiral while it rests. This position allows it to quickly respond to an enemy from any direction with a threat from its upraised head."
+          }
         ]
       }
     },
@@ -7630,6 +7691,12 @@
           [
             "steady-wings"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its long neck and elongated beak are ideal for catching prey in soil or water. It deftly moves this extended and skinny beak to pluck prey."
+          }
         ]
       },
       "4": {
@@ -11437,7 +11504,7 @@
         },
         "eggGroups": [
           "Plant",
-          "Creature"
+          "Amphibian"
         ],
         "hatchesAs": "Bulbasaur",
         "genderM": 50
@@ -11450,6 +11517,12 @@
           [
             "sunbathe"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "To support its bulb, Ivysaur's legs grow sturdy. If it spends more time lying in the sunlight, the bud will soon bloom into a large flower."
+          }
         ]
       }
     },
@@ -11499,6 +11572,12 @@
           [
             "wind-rider"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Nothing can avoid falling asleep hearing a Jigglypuff's song. The sound waves of its singing voice match the brain waves of someone in a deep sleep."
+          }
         ]
       },
       "4": {
@@ -12022,6 +12101,12 @@
           [
             "shed-skin"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It remains virtually immobile while it clings to a tree. However, on the inside, it busily prepares for evolution. This is evident from how hot its shell becomes."
+          }
         ]
       }
     },
@@ -16248,6 +16333,12 @@
           [
             "shed-skin"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its shell is as hard as an iron slab. A Metapod does not move very much because it is preparing its soft innards for evolution inside the shell."
+          }
         ]
       }
     },
@@ -17454,6 +17545,13 @@
           [
             "battle-armor"
           ]
+        ],
+        "evoMethod": "Level 20 & Moon Stone",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is adept at sending foes flying with harsh tackles using its tough, scaly body. This Pokémon is at its strongest when it is defending its young."
+          }
         ]
       },
       "4": {
@@ -17513,6 +17611,12 @@
           [
             "poison-point"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its highly toxic barbs are thought to have developed as protection for this small-bodied Pokémon. When enraged, it releases a horrible toxin from its horn."
+          }
         ]
       },
       "4": {
@@ -17636,6 +17740,12 @@
           [
             "anticipation"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "When it is with its friends or family, its barbs are tucked away to prevent injury. It appears to become nervous if separated from the others."
+          }
         ]
       },
       "4": {
@@ -19072,6 +19182,12 @@
           [
             "overcharge"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is still inept at retaining electricity. When it is startled, it discharges power accidentally. It gets better at holding power as it grows older."
+          }
         ]
       },
       "4": {
@@ -19139,6 +19255,12 @@
           [
             "steady-wings"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "This Pokémon has gorgeous, glossy feathers. Many trainers are so captivated by the beautiful feathers on its head that they choose Pidgeot as their Pokémon."
+          }
         ]
       },
       "4": {
@@ -19214,6 +19336,12 @@
           [
             "keen-eye"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "This Pokémon flies around, patrolling its large territory. If its living space is violated, it shows no mercy in thoroughly punishing the foe with its sharp claws."
+          }
         ]
       },
       "4": {
@@ -19275,6 +19403,12 @@
           [
             "keen-eye"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It has an extremely sharp sense of direction. It can unerringly return home to its nest, however far it may be removed from its familiar surroundings."
+          }
         ]
       },
       "4": {
@@ -19340,6 +19474,12 @@
           [
             "overcharge"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It stores electricity in the electric sacs on its cheeks. When it releases pent-up energy in a burst, the electric power is equal to a lightning bolt."
+          }
         ]
       },
       "4": {
@@ -20628,7 +20768,13 @@
             "overcharge"
           ]
         ],
-        "evoMethod": "Level 20 & Thunder Stone"
+        "evoMethod": "Level 20 & Thunder Stone",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "If it stores too much electricity, its behavior turns aggressive. To avoid this, it occasionally discharges excess energy and calms itself down."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -20874,7 +21020,16 @@
           ],
           [
             "immunity"
+          ],
+          [
+            "strong-jaw"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Raticate's sturdy fangs grow steadily. To keep them ground down, it gnaws on rocks and logs. It may even chew on the walls of houses."
+          }
         ]
       },
       "4": {
@@ -20939,6 +21094,12 @@
           [
             "immunity"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Rattata is cautious in the extreme. Even while it is asleep, it constantly moves its ears and listens for danger. It will make its nest anywhere."
+          }
         ]
       },
       "4": {
@@ -22017,7 +22178,7 @@
         },
         "growthRate": "Fluctuating",
         "eggGroups": [
-          "Fluctuating"
+          "Undiscovered"
         ],
         "genderM": 50,
         "abilitySlots": [
@@ -24795,6 +24956,12 @@
           [
             "hustle"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Eats bugs in grassy areas. It has to flap its short wings at high speed to stay airborne."
+          }
         ]
       },
       "4": {
@@ -25100,6 +25267,12 @@
           [
             "torrent"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its shell is not just for protection. Its rounded shape and the grooves on its surface minimize resistance in water, enabling Squirtle to swim at high speeds."
+          }
         ]
       }
     },
@@ -27852,6 +28025,12 @@
           [
             "calming-scent"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Venusaur's flower is said to take on vivid colors if it gets plenty of nutrition and sunlight. The flower’s aroma soothes the emotions of people."
+          }
         ]
       },
       "4": {
@@ -28496,6 +28675,12 @@
           [
             "shell-armor"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its large tail is covered with rich, thick fur that deepens in color with age. The scratches on its shell are evidence of this Pokémon’s toughness in battle."
+          }
         ]
       },
       "4": {
@@ -28556,7 +28741,16 @@
           ],
           [
             "poison-point"
+          ],
+          [
+            "odor-sleuth"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Weedle has an extremely acute sense of smell. It distinguishes its favorite kinds of leaves from those it dislikes by sniffing with its big red proboscis."
+          }
         ]
       }
     },
@@ -28808,6 +29002,12 @@
           [
             "huge-power"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its fur is the ultimate in luxuriousness. Sleeping alongside a Wigglytuff is simply divine. Its body expands seemingly without end when it inhales."
+          }
         ]
       },
       "4": {

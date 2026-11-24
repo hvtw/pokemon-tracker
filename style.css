@@ -391,3 +391,18 @@ a.chip,a.chip:hover{text-decoration:none}a.chip:hover{box-shadow:0 0 0 2px var(-
 .dcticks{display:flex;flex-direction:column;gap:4px}
 .dcmods{margin-top:10px}
 .dcmods ul{margin:4px 0 0;padding-left:18px;font-size:14px}
+/* Moveset card: a heading row above each group (level up, TMs & HMs, egg moves, tutor) */
+.msgroup th{padding:14px 10px 6px;background:none;border-bottom:2px solid var(--line);text-align:left;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
+.msgroup th .muted{font-weight:400;margin-left:4px}
+tbody .msgroup:first-child th{padding-top:6px}
+/* Pokédex entries */
+.dexentries{display:flex;flex-direction:column;gap:12px;margin:0}
+.dexentries dt{font-size:13px;font-weight:600;color:var(--muted)}
+.dexentries dd{margin:2px 0 0;line-height:1.5}
+.derow{display:flex;flex-direction:column;gap:6px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+/* Egg Groups */
+.eggcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.eggcard{display:flex;flex-direction:column;gap:4px;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:3px;color:var(--ink);text-decoration:none}
+.eggcard:hover{background:var(--hover)}
+.eggcard .name{font-weight:600;font-size:17px}
+.eggpeek{display:flex;flex-wrap:wrap;gap:2px;margin-top:6px;min-height:32px}
