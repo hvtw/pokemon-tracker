@@ -43,6 +43,12 @@
       "timeline": "updated",
       "gen": 5,
       "region": "Unova"
+    },
+    {
+      "id": "gen6-kalos",
+      "timeline": "updated",
+      "gen": 6,
+      "region": "Kalos"
     }
   ],
   "timelines": [

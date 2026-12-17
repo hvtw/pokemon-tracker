@@ -38,7 +38,7 @@
       }
     },
     "name": "Abomasnow",
-    "dex": 472,
+    "dex": 473,
     "debut": 4,
     "art": 460
   },
@@ -124,6 +124,16 @@
         "species": "Disaster Pokémon",
         "height": 1.2,
         "weight": 47
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Absol",
+            "trigger": "Absolite",
+            "kind": "Mega Evolution",
+            "form": "mega-absol"
+          }
+        ]
       }
     },
     "name": "Absol",
@@ -160,7 +170,8 @@
           "spe": 115
         },
         "eggGroups": [
-          "Reptile"
+          "Reptile",
+          "Mineral"
         ],
         "hatchesAs": "Aerodactyl",
         "genderM": 50
@@ -187,6 +198,48 @@
     "dex": 143,
     "debut": 1,
     "art": 142
+  },
+  "aeschelys": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel",
+          "Flying"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 120,
+          "def": 130,
+          "spa": 70,
+          "spd": 80,
+          "spe": 75
+        },
+        "evoMethod": "Level 48",
+        "growthRate": "Slow",
+        "evolvesFrom": "choldone",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "shell-armor",
+            "impenetrable"
+          ],
+          [
+            "rock-head",
+            "filter"
+          ],
+          [
+            "steady-wings"
+          ]
+        ]
+      }
+    },
+    "dex": 786,
+    "debut": 5,
+    "art": 0,
+    "name": "Aeschelys"
   },
   "aggron": {
     "gens": {
@@ -280,6 +333,46 @@
     "debut": 4,
     "art": 190
   },
+  "akkokuma": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 110,
+          "atk": 125,
+          "def": 130,
+          "spa": 60,
+          "spd": 75,
+          "spe": 65
+        },
+        "growthRate": "Slow",
+        "evolvesFrom": "tanidile",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "battle-armor"
+          ],
+          [
+            "strong-jaw"
+          ],
+          [
+            "sheer-force",
+            "intimidate"
+          ]
+        ]
+      }
+    },
+    "dex": 800,
+    "debut": 5,
+    "art": 0,
+    "name": "Akkokuma"
+  },
   "alakazam": {
     "gens": {
       "1": {
@@ -316,7 +409,7 @@
         "genderM": 62.5
       },
       "3": {
-        "evoMethod": "High Friendship & Max Special Attack EV",
+        "evoMethod": "Max Special Attack EV",
         "abilitySlots": [
           [
             "supreme-wit"
@@ -349,6 +442,46 @@
     "dex": 52,
     "debut": 1,
     "art": 65
+  },
+  "albatrite": {
+    "gens": {
+      "5": {
+        "types": [
+          "Flying",
+          "Ghost"
+        ],
+        "stats": {
+          "hp": 100,
+          "atk": 120,
+          "def": 80,
+          "spa": 105,
+          "spd": 80,
+          "spe": 115
+        },
+        "evoMethod": "Level 60",
+        "growthRate": "Slow",
+        "evolvesFrom": "mollemock",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "wind-rider"
+          ],
+          [
+            "steady-wings"
+          ],
+          [
+            "good-omen"
+          ]
+        ]
+      }
+    },
+    "dex": 798,
+    "debut": 5,
+    "art": 0,
+    "name": "Albatrite"
   },
   "altaria": {
     "gens": {
@@ -451,6 +584,47 @@
     "debut": 4,
     "art": 424
   },
+  "ammomith": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Dark"
+        ],
+        "stats": {
+          "hp": 85,
+          "atk": 112,
+          "def": 100,
+          "spa": 75,
+          "spd": 85,
+          "spe": 73
+        },
+        "evoMethod": "Level 36",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "immodile",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ],
+          [
+            "strong-jaw"
+          ],
+          [
+            "devour",
+            "intimidate"
+          ]
+        ]
+      }
+    },
+    "dex": 769,
+    "debut": 5,
+    "art": 0,
+    "name": "Ammomith"
+  },
   "ampharos": {
     "gens": {
       "2": {
@@ -534,7 +708,8 @@
         },
         "growthRate": "Medium Slow",
         "eggGroups": [
-          "Crustacean"
+          "Crustacean",
+          "Mineral"
         ],
         "hatchesAs": "Anorith",
         "genderM": 50,
@@ -560,12 +735,57 @@
             "swift-swim"
           ]
         ]
+      },
+      "5": {
+        "eggGroups": [
+          "Crustacean",
+          "Mineral"
+        ]
       }
     },
     "name": "Anorith",
     "dex": 375,
     "debut": 3,
     "art": 347
+  },
+  "applin": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 40,
+          "atk": 40,
+          "def": 80,
+          "spa": 40,
+          "spd": 40,
+          "spe": 20
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Reptile",
+          "Plant"
+        ],
+        "hatchesAs": "Applin",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "ripen",
+            "gluttony"
+          ],
+          [
+            "overcoat",
+            "bulletproof"
+          ]
+        ]
+      }
+    },
+    "dex": 613,
+    "debut": 5,
+    "art": 840,
+    "name": "Applin"
   },
   "arbok": {
     "name": "Arbok",
@@ -772,7 +992,8 @@
         "growthRate": "Medium Slow",
         "evolvesFrom": "anorith",
         "eggGroups": [
-          "Crustacean"
+          "Crustacean",
+          "Mineral"
         ],
         "hatchesAs": "Anorith",
         "genderM": 50,
@@ -941,7 +1162,7 @@
         ]
       }
     },
-    "dex": 529,
+    "dex": 530,
     "debut": 4,
     "art": 482,
     "name": "Azelf"
@@ -1090,7 +1311,7 @@
       }
     },
     "name": "Azurill",
-    "dex": 487,
+    "dex": 488,
     "debut": 4,
     "art": 298
   },
@@ -1127,7 +1348,7 @@
     "formOf": "azurill",
     "variant": "Dust",
     "name": "Azurill (Dust)",
-    "dex": 487,
+    "dex": 488,
     "debut": 4,
     "art": 0
   },
@@ -1280,7 +1501,7 @@
       }
     },
     "name": "Barboach",
-    "dex": 465,
+    "dex": 466,
     "debut": 4,
     "art": 339
   },
@@ -1321,7 +1542,7 @@
       }
     },
     "name": "Basculegion (F)",
-    "dex": 480,
+    "dex": 481,
     "debut": 4,
     "art": 10248
   },
@@ -1363,7 +1584,7 @@
     },
     "formOf": "basculegion-f",
     "name": "Basculegion (M)",
-    "dex": 480,
+    "dex": 481,
     "debut": 4,
     "art": 902
   },
@@ -1395,7 +1616,7 @@
       }
     },
     "name": "Basculin",
-    "dex": 479,
+    "dex": 480,
     "debut": 4,
     "art": 10247
   },
@@ -1418,7 +1639,8 @@
         "growthRate": "Medium Slow",
         "evolvesFrom": "shieldon",
         "eggGroups": [
-          "Reptile"
+          "Reptile",
+          "Mineral"
         ],
         "hatchesAs": "Shieldon",
         "genderM": 50,
@@ -1435,7 +1657,7 @@
         ]
       }
     },
-    "dex": 513,
+    "dex": 514,
     "debut": 4,
     "art": 411,
     "name": "Bastiodon"
@@ -1644,6 +1866,45 @@
     "debut": 3,
     "art": 374
   },
+  "belleef": {
+    "gens": {
+      "5": {
+        "types": [
+          "Poison",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 55,
+          "def": 70,
+          "spa": 75,
+          "spd": 80,
+          "spe": 55
+        },
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "glovito",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "poison-point",
+            "aroma-veil"
+          ],
+          [
+            "corrosion",
+            "healer"
+          ]
+        ]
+      }
+    },
+    "dex": 750,
+    "debut": 5,
+    "art": 0,
+    "name": "Belleef"
+  },
   "bellossom": {
     "gens": {
       "2": {
@@ -1677,6 +1938,9 @@
           ],
           [
             "flower-guard"
+          ],
+          [
+            "own-tempo"
           ]
         ]
       },
@@ -1943,7 +2207,8 @@
           {
             "name": "Mega Blastoise",
             "trigger": "Blastoisinite",
-            "kind": "Mega Evolution"
+            "kind": "Mega Evolution",
+            "form": "mega-blastoise"
           }
         ]
       }
@@ -2008,6 +2273,43 @@
     "debut": 3,
     "art": 257
   },
+  "boldore": {
+    "gens": {
+      "5": {
+        "types": [
+          "Rock"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 70,
+          "def": 115,
+          "spa": 75,
+          "spd": 40,
+          "spe": 40
+        },
+        "evoMethod": "Level 23",
+        "growthRate": "Slow",
+        "evolvesFrom": "roggenrola",
+        "eggGroups": [
+          "Mineral"
+        ],
+        "hatchesAs": "Roggenrola",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "solid-rock"
+          ],
+          [
+            "sturdy"
+          ]
+        ]
+      }
+    },
+    "dex": 572,
+    "debut": 5,
+    "art": 525,
+    "name": "Boldore"
+  },
   "bonsly": {
     "gens": {
       "4": {
@@ -2041,9 +2343,49 @@
       }
     },
     "name": "Bonsly",
-    "dex": 488,
+    "dex": 489,
     "debut": 4,
     "art": 438
+  },
+  "brawlard": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fighting",
+          "Water"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 110,
+          "def": 80,
+          "spa": 65,
+          "spd": 70,
+          "spe": 95
+        },
+        "evoMethod": "Level 30",
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "steam-engine"
+          ],
+          [
+            "iron-legs"
+          ],
+          [
+            "scrappy",
+            "reckless"
+          ]
+        ]
+      }
+    },
+    "dex": 788,
+    "debut": 5,
+    "art": 0,
+    "name": "Brawlard"
   },
   "breloom": {
     "gens": {
@@ -2060,7 +2402,7 @@
           "spd": 70,
           "spe": 100
         },
-        "evoMethod": "Level 30",
+        "evoMethod": "Level 25",
         "growthRate": "Medium Fast",
         "evolvesFrom": "shroomish",
         "eggGroups": [
@@ -2167,7 +2509,7 @@
           "Psychic"
         ],
         "stats": {
-          "hp": 80,
+          "hp": 70,
           "atk": 85,
           "def": 116,
           "spa": 70,
@@ -2211,7 +2553,7 @@
           "Psychic"
         ],
         "stats": {
-          "hp": 50,
+          "hp": 40,
           "atk": 55,
           "def": 86,
           "spa": 40,
@@ -2274,9 +2616,15 @@
       }
     },
     "name": "Budew",
-    "dex": 490,
+    "dex": 491,
     "debut": 4,
     "art": 406
+  },
+  "buffer": {
+    "gens": {},
+    "dex": 780,
+    "debut": 5,
+    "name": "Buffer"
   },
   "buizel": {
     "gens": {
@@ -2365,6 +2713,44 @@
     "dex": 1,
     "debut": 1,
     "art": 1
+  },
+  "bulbeti": {
+    "gens": {
+      "6": {
+        "types": [
+          "Ice"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 55,
+          "def": 50,
+          "spa": 55,
+          "spd": 65,
+          "spe": 45
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "fluffy"
+          ],
+          [
+            "natural-cure"
+          ]
+        ],
+        "crossbreed": [
+          "venusaur",
+          "abomasnow"
+        ]
+      }
+    },
+    "dex": 943,
+    "debut": 6,
+    "art": 0,
+    "name": "Bulbeti"
   },
   "buneary": {
     "gens": {
@@ -2622,6 +3008,41 @@
     "debut": 3,
     "art": 332
   },
+  "caimber": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 62,
+          "def": 55,
+          "spa": 45,
+          "spd": 45,
+          "spe": 53
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ]
+        ],
+        "crossbreed": [
+          "charizard",
+          "feraligator"
+        ]
+      }
+    },
+    "dex": 767,
+    "debut": 5,
+    "art": 0,
+    "name": "Caimber"
+  },
   "calfpint-f": {
     "gens": {
       "2": {
@@ -2753,6 +3174,42 @@
     "debut": 3,
     "art": 323
   },
+  "caraplast": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water"
+        ],
+        "stats": {
+          "hp": 65,
+          "atk": 60,
+          "def": 70,
+          "spa": 90,
+          "spd": 60,
+          "spe": 70
+        },
+        "evoMethod": "Level 24",
+        "growthRate": "Slow",
+        "evolvesFrom": "spoutle",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ],
+          [
+            "tinted-lens"
+          ]
+        ]
+      }
+    },
+    "dex": 763,
+    "debut": 5,
+    "art": 0,
+    "name": "Caraplaete"
+  },
   "carbink": {
     "gens": {
       "4": {
@@ -2787,7 +3244,7 @@
       }
     },
     "name": "Carbink",
-    "dex": 476,
+    "dex": 477,
     "debut": 4,
     "art": 703
   },
@@ -2835,6 +3292,44 @@
     "dex": 441,
     "debut": 4,
     "art": 838
+  },
+  "carnivine": {
+    "gens": {
+      "4": {
+        "types": [
+          "Grass"
+        ],
+        "stats": {
+          "hp": 87,
+          "atk": 110,
+          "def": 77,
+          "spa": 65,
+          "spd": 82,
+          "spe": 36
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Plant"
+        ],
+        "hatchesAs": "Carnivine",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "strong-jaw"
+          ],
+          [
+            "clap-trap"
+          ],
+          [
+            "devour"
+          ]
+        ]
+      }
+    },
+    "dex": 465,
+    "debut": 4,
+    "art": 455,
+    "name": "Carnivine"
   },
   "carvanha": {
     "gens": {
@@ -3386,6 +3881,43 @@
     "debut": 4,
     "art": 851
   },
+  "cerrigon": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon",
+          "Rock"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 85,
+          "def": 100,
+          "spa": 55,
+          "spd": 60,
+          "spe": 40
+        },
+        "evoMethod": "Level 24",
+        "growthRate": "Slow",
+        "evolvesFrom": "dreigon",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rock-head"
+          ],
+          [
+            "solid-rock"
+          ]
+        ]
+      }
+    },
+    "dex": 782,
+    "debut": 5,
+    "art": 0,
+    "name": "Cerrigon"
+  },
   "chansey": {
     "gens": {
       "1": {
@@ -3397,7 +3929,7 @@
           "atk": 5,
           "def": 5,
           "spc": 105,
-          "spe": 75
+          "spe": 100
         },
         "growthRate": "Medium Fast",
         "species": "Nurse Pokémon",
@@ -3411,7 +3943,7 @@
           "def": 5,
           "spa": 35,
           "spd": 105,
-          "spe": 75
+          "spe": 100
         },
         "eggGroups": [
           "Fairy"
@@ -3512,7 +4044,8 @@
           {
             "name": "Mega Charizard",
             "trigger": "Charizardite",
-            "kind": "Mega Evolution"
+            "kind": "Mega Evolution",
+            "form": "mega-charizard"
           }
         ]
       }
@@ -3671,6 +4204,43 @@
     "debut": 4,
     "art": 441
   },
+  "chelomire": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 80,
+          "def": 84,
+          "spa": 55,
+          "spd": 63,
+          "spe": 53
+        },
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "lurtle",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "strong-jaw"
+          ],
+          [
+            "shell-armor"
+          ]
+        ]
+      }
+    },
+    "dex": 771,
+    "debut": 5,
+    "art": 0,
+    "name": "Chelomire"
+  },
   "cherrim": {
     "gens": {
       "4": {
@@ -3783,6 +4353,31 @@
     "dex": 428,
     "debut": 4,
     "art": 420
+  },
+  "chikindle": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Bird"
+        ],
+        "hatchesAs": "Chikindle",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ]
+        ]
+      }
+    },
+    "dex": 548,
+    "debut": 5,
+    "art": 0,
+    "name": "Chikindle"
   },
   "chikorita": {
     "gens": {
@@ -3938,6 +4533,44 @@
     "dex": 204,
     "debut": 3,
     "art": 0
+  },
+  "choldone": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 80,
+          "def": 115,
+          "spa": 55,
+          "spd": 65,
+          "spe": 30
+        },
+        "evoMethod": "Level 24",
+        "growthRate": "Slow",
+        "evolvesFrom": "hurtle",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "shell-armor",
+            "impenetrable"
+          ],
+          [
+            "rock-head",
+            "filter"
+          ]
+        ]
+      }
+    },
+    "dex": 785,
+    "debut": 5,
+    "art": 0,
+    "name": "Choldone"
   },
   "clamperl": {
     "gens": {
@@ -4253,7 +4886,7 @@
         ]
       }
     },
-    "dex": 500,
+    "dex": 501,
     "debut": 4,
     "art": 0,
     "name": "Cloctowl"
@@ -4345,7 +4978,8 @@
         "growthRate": "Slow",
         "evolvesFrom": "carkol",
         "eggGroups": [
-          "Mineral"
+          "Mineral",
+          "Beast"
         ],
         "hatchesAs": "Rolycoly",
         "genderM": 50,
@@ -4452,6 +5086,33 @@
     "debut": 3,
     "art": 256
   },
+  "coralisk": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Rock"
+        ],
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Reptile"
+        ],
+        "hatchesAs": "Oshulan",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ]
+        ],
+        "evoMethod": "Level 36",
+        "evolvesFrom": "larimamba"
+      }
+    },
+    "dex": 553,
+    "debut": 5,
+    "art": 0,
+    "name": "Coralisk"
+  },
   "corphish": {
     "gens": {
       "4": {
@@ -4547,6 +5208,33 @@
     "debut": 3,
     "art": 222
   },
+  "crackleer": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "chikindle",
+        "eggGroups": [
+          "Bird"
+        ],
+        "hatchesAs": "Chikindle",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ]
+        ]
+      }
+    },
+    "dex": 549,
+    "debut": 5,
+    "art": 0,
+    "name": "Crackleer"
+  },
   "cradily": {
     "gens": {
       "3": {
@@ -4566,7 +5254,8 @@
         "growthRate": "Medium Slow",
         "evolvesFrom": "lileep",
         "eggGroups": [
-          "Invertebrate"
+          "Invertebrate",
+          "Mineral"
         ],
         "hatchesAs": "Lileep",
         "genderM": 50,
@@ -4594,6 +5283,12 @@
             "regenerator"
           ]
         ]
+      },
+      "5": {
+        "eggGroups": [
+          "Invertebrate",
+          "Mineral"
+        ]
       }
     },
     "name": "Cradily",
@@ -4617,7 +5312,8 @@
         },
         "growthRate": "Medium Slow",
         "eggGroups": [
-          "Reptile"
+          "Reptile",
+          "Mineral"
         ],
         "hatchesAs": "Cranidos",
         "genderM": 50,
@@ -4631,7 +5327,7 @@
         ]
       }
     },
-    "dex": 510,
+    "dex": 511,
     "debut": 4,
     "art": 408,
     "name": "Cranidos"
@@ -4715,7 +5411,7 @@
         "genderM": 0
       }
     },
-    "dex": 540,
+    "dex": 541,
     "debut": 4,
     "name": "Cresselia",
     "art": 488
@@ -4879,7 +5575,8 @@
         "growthRate": "Medium Slow",
         "evolvesFrom": "onix-crystal",
         "eggGroups": [
-          "Mineral"
+          "Mineral",
+          "Beast"
         ],
         "hatchesAs": "Onix (Crystal)",
         "genderM": 50,
@@ -4898,7 +5595,7 @@
       }
     },
     "name": "Crystalix",
-    "dex": 492,
+    "dex": 493,
     "debut": 4,
     "art": 0
   },
@@ -4982,7 +5679,7 @@
         ]
       }
     },
-    "dex": 520,
+    "dex": 521,
     "debut": 4,
     "art": 864,
     "name": "Cursola"
@@ -5058,7 +5755,7 @@
         ]
       }
     },
-    "dex": 541,
+    "dex": 542,
     "debut": 4,
     "art": 491,
     "name": "Dakrai"
@@ -5214,6 +5911,39 @@
     "dex": 216,
     "debut": 2,
     "art": 554
+  },
+  "deino": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 52,
+          "atk": 65,
+          "def": 50,
+          "spa": 45,
+          "spd": 43,
+          "spe": 45
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Reptile"
+        ],
+        "hatchesAs": "Deino",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "gluttony"
+          ]
+        ]
+      }
+    },
+    "dex": 734,
+    "debut": 5,
+    "art": 633,
+    "name": "Deino"
   },
   "delcatty": {
     "gens": {
@@ -5584,14 +6314,36 @@
           ],
           [
             "sheer-force"
-          ],
-          [
-            "hyper-cutter"
           ]
         ],
         "species": "Sea Creeper Pokémon",
         "height": 3.9,
         "weight": 1500
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "steelworker"
+          ],
+          [
+            "sheer-force",
+            "hyper-cutter"
+          ]
+        ]
+      },
+      "5": {
+        "abilitySlots": [
+          [
+            "steelworker"
+          ],
+          [
+            "sheer-force",
+            "hyper-cutter"
+          ],
+          [
+            "kelp-guard"
+          ]
+        ]
       }
     },
     "name": "Dhelmise",
@@ -5632,7 +6384,7 @@
         ]
       }
     },
-    "dex": 543,
+    "dex": 544,
     "debut": 4,
     "art": 719,
     "name": "Diancie"
@@ -5692,6 +6444,49 @@
     "dex": 72,
     "debut": 1,
     "art": 50
+  },
+  "dipplin": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 60,
+          "def": 100,
+          "spa": 60,
+          "spd": 80,
+          "spe": 15
+        },
+        "evoMethod": "Use Syrupy Apple",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "applin",
+        "eggGroups": [
+          "Reptile",
+          "Plant"
+        ],
+        "hatchesAs": "Applin",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "syrupy-body"
+          ],
+          [
+            "overcoat",
+            "bulletproof"
+          ],
+          [
+            "sticky-hold"
+          ]
+        ]
+      }
+    },
+    "dex": 614,
+    "debut": 5,
+    "art": 1011,
+    "name": "Dipplin"
   },
   "ditto": {
     "gens": {
@@ -6055,6 +6850,47 @@
     "debut": 2,
     "art": 232
   },
+  "draconade": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon",
+          "Steel"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 80,
+          "def": 90,
+          "spa": 120,
+          "spd": 85,
+          "spe": 75
+        },
+        "evoMethod": "Level 36",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "roarket",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "flash-fire",
+            "black-powder"
+          ],
+          [
+            "aftermath"
+          ],
+          [
+            "rocket-booster"
+          ]
+        ]
+      }
+    },
+    "dex": 754,
+    "debut": 5,
+    "art": 0,
+    "name": "Draconade"
+  },
   "dragonair": {
     "gens": {
       "1": {
@@ -6137,7 +6973,7 @@
         }
       }
     },
-    "dex": 522,
+    "dex": 523,
     "debut": 4,
     "art": 0,
     "name": "Dragoniro"
@@ -6194,12 +7030,53 @@
       },
       "4": {
         "evoMethod2": "Level 50 & Level up at Dragonite Island"
-      }
+      },
+      "5": {}
     },
     "name": "Dragonite",
     "dex": 146,
     "debut": 1,
     "art": 149
+  },
+  "draigoch": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon",
+          "Rock"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 120,
+          "def": 100,
+          "spa": 85,
+          "spd": 80,
+          "spe": 90
+        },
+        "evoMethod": "Level 48",
+        "growthRate": "Slow",
+        "evolvesFrom": "cerrigon",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rock-head"
+          ],
+          [
+            "solid-rock"
+          ],
+          [
+            "intimidate"
+          ]
+        ]
+      }
+    },
+    "dex": 783,
+    "debut": 5,
+    "art": 0,
+    "name": "Draigoch"
   },
   "drakeon": {
     "gens": {
@@ -6231,7 +7108,7 @@
         ]
       }
     },
-    "dex": 498,
+    "dex": 499,
     "debut": 4,
     "art": 0,
     "name": "Drakeon"
@@ -6269,7 +7146,7 @@
       }
     },
     "name": "Drampa",
-    "dex": 475,
+    "dex": 476,
     "debut": 4,
     "art": 780
   },
@@ -6362,6 +7239,44 @@
     "debut": 1,
     "art": 147
   },
+  "dreigon": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 65,
+          "def": 55,
+          "spa": 45,
+          "spd": 40,
+          "spe": 45
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rock-head"
+          ],
+          [
+            "hustle"
+          ]
+        ],
+        "crossbreed": [
+          "charizard",
+          "salamence"
+        ]
+      }
+    },
+    "dex": 781,
+    "debut": 5,
+    "art": 0,
+    "name": "Dreigon"
+  },
   "drifblim": {
     "gens": {
       "4": {
@@ -6451,6 +7366,41 @@
     "dex": 450,
     "debut": 4,
     "art": 425
+  },
+  "drilbur": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ground"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 75,
+          "def": 45,
+          "spa": 30,
+          "spd": 40,
+          "spe": 68
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Drilbur",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "quick-drill"
+          ],
+          [
+            "tough-claws"
+          ]
+        ]
+      }
+    },
+    "dex": 574,
+    "debut": 5,
+    "art": 529,
+    "name": "Drilbur"
   },
   "drowzee": {
     "gens": {
@@ -6655,9 +7605,44 @@
       }
     },
     "name": "Durant",
-    "dex": 470,
+    "dex": 471,
     "debut": 4,
     "art": 632
+  },
+  "durecko": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 55,
+          "def": 40,
+          "spa": 55,
+          "spd": 50,
+          "spe": 65
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overgrow"
+          ]
+        ],
+        "crossbreed": [
+          "sceptile",
+          "tropius"
+        ]
+      }
+    },
+    "dex": 806,
+    "debut": 5,
+    "art": 0,
+    "name": "Durecko"
   },
   "dusclops": {
     "gens": {
@@ -6917,6 +7902,48 @@
     "debut": 1,
     "art": 23
   },
+  "eldisorm": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Ice"
+        ],
+        "stats": {
+          "hp": 120,
+          "atk": 80,
+          "def": 100,
+          "spa": 110,
+          "spd": 110,
+          "spe": 25
+        },
+        "evoMethod": "Level 30 & Level up holding Nugget",
+        "growthRate": "Slow",
+        "evolvesFrom": "gullurom",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "flame-body",
+            "ice-body"
+          ],
+          [
+            "shell-armor"
+          ],
+          [
+            "swift-swim",
+            "slush-rush"
+          ]
+        ]
+      }
+    },
+    "dex": 756,
+    "debut": 5,
+    "art": 0,
+    "name": "Eldisorm"
+  },
   "electabuzz": {
     "gens": {
       "1": {
@@ -7030,7 +8057,7 @@
         ]
       }
     },
-    "dex": 495,
+    "dex": 496,
     "debut": 4,
     "art": 466,
     "name": "Electivire"
@@ -7314,7 +8341,7 @@
         ]
       }
     },
-    "dex": 536,
+    "dex": 537,
     "debut": 4,
     "art": 10249,
     "name": "Enamorus"
@@ -7422,6 +8449,46 @@
     "dex": 240,
     "debut": 2,
     "art": 196
+  },
+  "excadrill": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ground",
+          "Steel"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 120,
+          "def": 75,
+          "spa": 60,
+          "spd": 70,
+          "spe": 83
+        },
+        "evoMethod": "Level 33",
+        "evoMethod2": "Level 25 & Master Tough Claws",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "drilbur",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Drilbur",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "quick-drill",
+            "piercing-drill"
+          ],
+          [
+            "tough-claws"
+          ]
+        ]
+      }
+    },
+    "dex": 575,
+    "debut": 5,
+    "art": 530,
+    "name": "Excadrill"
   },
   "exeggcute": {
     "gens": {
@@ -7765,6 +8832,33 @@
     "debut": 3,
     "art": 349
   },
+  "fenghuo": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Flying"
+        ],
+        "evoMethod": "Level 36",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "crackleer",
+        "eggGroups": [
+          "Bird"
+        ],
+        "hatchesAs": "Chikindle",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ]
+        ]
+      }
+    },
+    "dex": 550,
+    "debut": 5,
+    "art": 0,
+    "name": "Fenghuo"
+  },
   "feraligator": {
     "gens": {
       "2": {
@@ -7803,6 +8897,16 @@
           [
             "intimidate"
           ]
+        ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Feraligator",
+            "trigger": "Feraligite",
+            "kind": "Mega Evolution",
+            "form": "mega-feraligator"
+          }
         ]
       }
     },
@@ -7845,6 +8949,44 @@
     "dex": 452,
     "debut": 4,
     "art": 456
+  },
+  "fizzlit": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 45,
+          "def": 50,
+          "spa": 65,
+          "spd": 50,
+          "spe": 55
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "flash-fire"
+          ],
+          [
+            "aftermath"
+          ]
+        ],
+        "crossbreed": [
+          "charizard",
+          "blastoise"
+        ]
+      }
+    },
+    "dex": 752,
+    "debut": 5,
+    "name": "Fizzlit",
+    "art": 0
   },
   "flaaffy": {
     "gens": {
@@ -8006,6 +9148,47 @@
     "dex": 134,
     "debut": 1,
     "art": 136
+  },
+  "flickeel": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 40,
+          "def": 45,
+          "spa": 60,
+          "spd": 55,
+          "spe": 50
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ]
+        ],
+        "dexEntries": [
+          {
+            "game": "",
+            "text": "The crossbreed of Charizard and Dragonite."
+          }
+        ],
+        "crossbreed": [
+          "charizard",
+          "dragonite"
+        ]
+      }
+    },
+    "dex": 757,
+    "debut": 5,
+    "art": 0,
+    "name": "Flickeel"
   },
   "floatzel": {
     "gens": {
@@ -8331,7 +9514,7 @@
         ]
       }
     },
-    "dex": 525,
+    "dex": 526,
     "debut": 4,
     "art": 444,
     "name": "Gabite"
@@ -8390,6 +9573,84 @@
     "debut": 3,
     "art": 475
   },
+  "galvantula": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Electric"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 82,
+          "def": 70,
+          "spa": 92,
+          "spd": 70,
+          "spe": 105
+        },
+        "evoMethod": "Level 30",
+        "growthRate": "Fast",
+        "evolvesFrom": "joltik",
+        "eggGroups": [
+          "Bug"
+        ],
+        "hatchesAs": "Joltik",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "compound-eyes"
+          ],
+          [
+            "lightning-rod"
+          ]
+        ]
+      }
+    },
+    "dex": 612,
+    "debut": 5,
+    "art": 596,
+    "name": "Galvantula"
+  },
+  "garbodor": {
+    "gens": {
+      "5": {
+        "types": [
+          "Poison"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 100,
+          "def": 82,
+          "spa": 90,
+          "spd": 82,
+          "spe": 55
+        },
+        "evoMethod": "Level 30",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "trubbish",
+        "eggGroups": [
+          "Amorphous"
+        ],
+        "hatchesAs": "Trubbish",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "stench"
+          ],
+          [
+            "poison-touch"
+          ],
+          [
+            "aftermath"
+          ]
+        ]
+      }
+    },
+    "dex": 604,
+    "debut": 5,
+    "art": 569,
+    "name": "Garbodor"
+  },
   "garchomp": {
     "gens": {
       "4": {
@@ -8427,7 +9688,7 @@
         ]
       }
     },
-    "dex": 526,
+    "dex": 527,
     "debut": 4,
     "art": 445,
     "name": "Garchomp"
@@ -8482,6 +9743,16 @@
           [
             "friend-guard"
           ]
+        ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Gardevoir",
+            "trigger": "Gardevoirite",
+            "kind": "Mega Evolution",
+            "form": "mega-gardevoir"
+          }
         ]
       }
     },
@@ -8642,7 +9913,52 @@
     "name": "Gastrodon (West)",
     "dex": 344,
     "debut": 3,
-    "art": 423
+    "art": 423,
+    "formOf": "gastrodon-east"
+  },
+  "gen-vi-buffer": {
+    "gens": {},
+    "dex": 939,
+    "debut": 6,
+    "name": "Gen VI Buffer"
+  },
+  "genesect": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Steel"
+        ],
+        "stats": {
+          "hp": 71,
+          "atk": 120,
+          "def": 95,
+          "spa": 120,
+          "spd": 95,
+          "spe": 99
+        },
+        "growthRate": "Fluctuating",
+        "eggGroups": [
+          "None"
+        ],
+        "abilitySlots": [
+          [
+            "download"
+          ],
+          [
+            "sharpshooter",
+            "sniper"
+          ],
+          [
+            "clear-body"
+          ]
+        ]
+      }
+    },
+    "dex": 744,
+    "debut": 5,
+    "art": 649,
+    "name": "Genesect"
   },
   "gengar": {
     "gens": {
@@ -8771,6 +10087,44 @@
     "debut": 1,
     "art": 74
   },
+  "gharara": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ground"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 50,
+          "def": 50,
+          "spa": 50,
+          "spd": 55,
+          "spe": 45
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 37.5,
+        "abilitySlots": [
+          [
+            "sunbathe"
+          ],
+          [
+            "swift-swim"
+          ]
+        ],
+        "crossbreed": [
+          "lapras",
+          "feraligator"
+        ]
+      }
+    },
+    "dex": 775,
+    "debut": 5,
+    "art": 0,
+    "name": "Gharara"
+  },
   "gible": {
     "gens": {
       "4": {
@@ -8803,10 +10157,51 @@
         ]
       }
     },
-    "dex": 524,
+    "dex": 525,
     "debut": 4,
     "name": "Gible",
     "art": 443
+  },
+  "gigalith": {
+    "gens": {
+      "5": {
+        "types": [
+          "Rock"
+        ],
+        "stats": {
+          "hp": 85,
+          "atk": 100,
+          "def": 130,
+          "spa": 90,
+          "spd": 70,
+          "spe": 25
+        },
+        "evoMethod": "Sun Stone",
+        "evoMethod2": "Level 40 & Level up in Harsh Sunlight",
+        "growthRate": "Slow",
+        "evolvesFrom": "boldore",
+        "eggGroups": [
+          "Mineral"
+        ],
+        "hatchesAs": "Roggenrola",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "solid-rock"
+          ],
+          [
+            "sturdy"
+          ],
+          [
+            "solar-power"
+          ]
+        ]
+      }
+    },
+    "dex": 573,
+    "debut": 5,
+    "art": 526,
+    "name": "Gigalith"
   },
   "girafarig": {
     "gens": {
@@ -8886,7 +10281,7 @@
         ]
       }
     },
-    "dex": 497,
+    "dex": 498,
     "debut": 4,
     "art": 471,
     "name": "Glaceon"
@@ -8928,7 +10323,7 @@
       }
     },
     "name": "Glalie",
-    "dex": 474,
+    "dex": 475,
     "debut": 4,
     "art": 0
   },
@@ -8966,6 +10361,48 @@
     "dex": 408,
     "debut": 4,
     "art": 431
+  },
+  "glidyle": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Poison"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 100,
+          "def": 70,
+          "spa": 90,
+          "spd": 75,
+          "spe": 100
+        },
+        "evoMethod": "Eat 20 Durin Berries",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "durecko",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overgrow"
+          ],
+          [
+            "harvest"
+          ],
+          [
+            "sniper",
+            "sharpshooter",
+            "unburden"
+          ]
+        ]
+      }
+    },
+    "dex": 807,
+    "debut": 5,
+    "art": 0,
+    "name": "Glidyle"
   },
   "gligar": {
     "gens": {
@@ -9100,6 +10537,42 @@
     "dex": 48,
     "debut": 1,
     "art": 44
+  },
+  "glovito": {
+    "gens": {
+      "5": {
+        "types": [
+          "Poison"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 45,
+          "def": 55,
+          "spa": 63,
+          "spd": 60,
+          "spe": 45
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "poison-point",
+            "aroma-veil"
+          ]
+        ],
+        "crossbreed": [
+          "venusaur",
+          "meganium"
+        ]
+      }
+    },
+    "dex": 749,
+    "debut": 5,
+    "art": 0,
+    "name": "Glovito"
   },
   "golbat": {
     "gens": {
@@ -9334,6 +10807,41 @@
     "dex": 38,
     "debut": 1,
     "art": 76
+  },
+  "gonagon": {
+    "gens": {
+      "5": {
+        "types": [
+          "Flying"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 45,
+          "def": 55,
+          "spa": 40,
+          "spd": 55,
+          "spe": 35
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "fluffy"
+          ]
+        ],
+        "crossbreed": [
+          "dragonite",
+          "salamence"
+        ]
+      }
+    },
+    "dex": 796,
+    "debut": 5,
+    "art": 0,
+    "name": "Gonagon"
   },
   "gorebyss": {
     "gens": {
@@ -9796,6 +11304,77 @@
     "art": 0,
     "variant": "Orre"
   },
+  "gullurom": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire"
+        ],
+        "stats": {
+          "hp": 65,
+          "atk": 45,
+          "def": 55,
+          "spa": 60,
+          "spd": 60,
+          "spe": 45
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "flame-body"
+          ]
+        ],
+        "crossbreed": [
+          "charizard",
+          "lapras"
+        ]
+      }
+    },
+    "dex": 755,
+    "debut": 5,
+    "art": 0,
+    "name": "Gullorm"
+  },
+  "gulpet": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Normal"
+        ],
+        "stats": {
+          "hp": 30,
+          "atk": 20,
+          "def": 40,
+          "spa": 20,
+          "spd": 30,
+          "spe": 40
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "sharpshooter"
+          ]
+        ],
+        "crossbreed": [
+          "gyarados",
+          "kingdra"
+        ]
+      }
+    },
+    "dex": 773,
+    "debut": 5,
+    "art": 0,
+    "name": "Gulpet"
+  },
   "gulpin": {
     "gens": {
       "3": {
@@ -9836,6 +11415,45 @@
     "dex": 320,
     "debut": 3,
     "art": 316
+  },
+  "gunbug": {
+    "gens": {
+      "6": {
+        "types": [
+          "Bug"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 55,
+          "def": 60,
+          "spa": 40,
+          "spd": 55,
+          "spe": 28
+        },
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "shed-skin"
+          ],
+          [
+            "dry-skin",
+            "damp"
+          ]
+        ],
+        "crossbreed": [
+          "parasect",
+          "wormadam"
+        ]
+      }
+    },
+    "dex": 945,
+    "debut": 6,
+    "art": 0,
+    "name": "Gunbug"
   },
   "gyarados": {
     "gens": {
@@ -9901,7 +11519,8 @@
             "rampage"
           ]
         ]
-      }
+      },
+      "5": {}
     },
     "name": "Gyarados",
     "dex": 67,
@@ -9934,7 +11553,7 @@
       }
     },
     "name": "Happiny",
-    "dex": 483,
+    "dex": 484,
     "debut": 4,
     "art": 440
   },
@@ -9956,7 +11575,8 @@
         "growthRate": "Slow",
         "evolvesFrom": "hard-shell-shelgon",
         "eggGroups": [
-          "Reptile"
+          "Reptile",
+          "Beast"
         ],
         "hatchesAs": "Bagon",
         "genderM": 50,
@@ -9976,6 +11596,12 @@
           ]
         ],
         "evoMethod": "Level 60"
+      },
+      "6": {
+        "eggGroups": [
+          "Reptile",
+          "Beast"
+        ]
       }
     },
     "formOf": "salamence",
@@ -10084,6 +11710,12 @@
         ],
         "hatchesAs": "Melolily",
         "genderM": 0
+      },
+      "5": {
+        "eggGroups": [
+          "Plant",
+          "Human-Like"
+        ]
       }
     },
     "name": "Harmolily",
@@ -10185,7 +11817,7 @@
       }
     },
     "name": "Heatmor",
-    "dex": 469,
+    "dex": 470,
     "debut": 4,
     "art": 631
   },
@@ -10222,7 +11854,7 @@
         ]
       }
     },
-    "dex": 530,
+    "dex": 531,
     "debut": 4,
     "art": 485,
     "name": "Heatran"
@@ -10959,7 +12591,7 @@
         ]
       }
     },
-    "dex": 503,
+    "dex": 504,
     "debut": 4,
     "art": 430,
     "name": "Honchkrow"
@@ -11064,6 +12696,31 @@
     "debut": 2,
     "art": 187
   },
+  "horned-serpent": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 120,
+          "atk": 100,
+          "def": 120,
+          "spa": 100,
+          "spd": 120,
+          "spe": 80
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50
+      }
+    },
+    "dex": 737,
+    "debut": 5,
+    "art": 0,
+    "name": "Horned Serpent"
+  },
   "horsea": {
     "gens": {
       "1": {
@@ -11075,7 +12732,7 @@
           "atk": 40,
           "def": 70,
           "spc": 70,
-          "spe": 60
+          "spe": 40
         },
         "growthRate": "Medium Slow",
         "species": "Seahorse Pokémon",
@@ -11089,7 +12746,7 @@
           "def": 70,
           "spa": 70,
           "spd": 35,
-          "spe": 60
+          "spe": 40
         },
         "eggGroups": [
           "Fish"
@@ -11112,6 +12769,44 @@
     "dex": 103,
     "debut": 1,
     "art": 116
+  },
+  "hosugi": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ice"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 45,
+          "def": 50,
+          "spa": 50,
+          "spd": 65,
+          "spe": 20
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 25,
+        "abilitySlots": [
+          [
+            "swift-swim"
+          ],
+          [
+            "ice-body"
+          ]
+        ],
+        "crossbreed": [
+          "lapras",
+          "salamence"
+        ]
+      }
+    },
+    "dex": 794,
+    "debut": 5,
+    "art": 0,
+    "name": "Hosugi"
   },
   "houndoom": {
     "gens": {
@@ -11283,6 +12978,127 @@
     "debut": 3,
     "art": 367
   },
+  "hurtle": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel"
+        ],
+        "stats": {
+          "hp": 55,
+          "atk": 60,
+          "def": 65,
+          "spa": 40,
+          "spd": 50,
+          "spe": 40
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "shell-armor"
+          ]
+        ],
+        "crossbreed": [
+          "blastoise",
+          "salamence"
+        ]
+      }
+    },
+    "dex": 784,
+    "debut": 5,
+    "art": 0,
+    "name": "Hurtle"
+  },
+  "hydrapple": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 105,
+          "atk": 90,
+          "def": 115,
+          "spa": 120,
+          "spd": 95,
+          "spe": 30
+        },
+        "evoMethod": "After Dragon Cheer is Learned",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "dipplin",
+        "eggGroups": [
+          "Reptile",
+          "Plant"
+        ],
+        "hatchesAs": "Applin",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "syrupy-body"
+          ],
+          [
+            "overcoat",
+            "bulletproof"
+          ],
+          [
+            "sticky-hold"
+          ]
+        ]
+      }
+    },
+    "dex": 615,
+    "debut": 5,
+    "art": 1019,
+    "name": "Hydrapple"
+  },
+  "hydreigon": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 92,
+          "atk": 105,
+          "def": 90,
+          "spa": 130,
+          "spd": 88,
+          "spe": 95
+        },
+        "evoMethod": "Level 60",
+        "growthRate": "Slow",
+        "evolvesFrom": "zweilous",
+        "eggGroups": [
+          "Reptile",
+          "Beast"
+        ],
+        "hatchesAs": "Deino",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "gluttony",
+            "rampage"
+          ],
+          [
+            "triple-threat"
+          ],
+          [
+            "levitate"
+          ]
+        ]
+      }
+    },
+    "dex": 736,
+    "debut": 5,
+    "art": 635,
+    "name": "Hydreigon"
+  },
   "hyouhi": {
     "gens": {
       "4": {
@@ -11312,7 +13128,7 @@
         ]
       }
     },
-    "dex": 538,
+    "dex": 539,
     "debut": 4,
     "art": 0,
     "name": "Hyouhi"
@@ -11381,6 +13197,41 @@
     "debut": 1,
     "art": 97
   },
+  "igglybuff": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 30,
+          "def": 15,
+          "spa": 30,
+          "spd": 20,
+          "spe": 15
+        },
+        "eggGroups": [
+          "None"
+        ],
+        "genderM": 25,
+        "abilitySlots": [
+          [
+            "cute-charm"
+          ],
+          [
+            "wind-rider",
+            "inflatable"
+          ]
+        ]
+      }
+    },
+    "dex": 746,
+    "debut": 5,
+    "art": 174,
+    "name": "Igglybuff"
+  },
   "illumise": {
     "gens": {
       "3": {
@@ -11426,6 +13277,42 @@
     "debut": 3,
     "art": 314
   },
+  "immodile": {
+    "gens": {
+      "5": {
+        "stats": {
+          "hp": 65,
+          "atk": 82,
+          "def": 75,
+          "spa": 55,
+          "spd": 60,
+          "spe": 63
+        },
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "caimber",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ],
+          [
+            "strong-jaw"
+          ]
+        ],
+        "types": [
+          "Fire"
+        ]
+      }
+    },
+    "dex": 768,
+    "debut": 5,
+    "art": 0,
+    "name": "Immodile"
+  },
   "infernape": {
     "gens": {
       "4": {
@@ -11465,6 +13352,16 @@
         "height": 1.7,
         "weight": 80,
         "species": "Fiery Pokémon"
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Infernape",
+            "trigger": "Infernapite",
+            "kind": "Mega Evolution",
+            "form": "mega-infernape"
+          }
+        ]
       }
     },
     "name": "Infernape",
@@ -11594,6 +13491,16 @@
             "wind-rider"
           ]
         ]
+      },
+      "5": {
+        "hatchAlts": [
+          {
+            "as": "Igglybuff",
+            "when": "A parent holds Rubber Incense"
+          }
+        ],
+        "evoMethod": "High Friendship",
+        "evolvesFrom": "igglybuff"
       }
     },
     "name": "Jigglypuff",
@@ -11703,6 +13610,87 @@
     "dex": 136,
     "debut": 1,
     "art": 135
+  },
+  "joltik": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Electric"
+        ],
+        "stats": {
+          "hp": 40,
+          "atk": 37,
+          "def": 40,
+          "spa": 47,
+          "spd": 40,
+          "spe": 75
+        },
+        "growthRate": "Fast",
+        "eggGroups": [
+          "Bug"
+        ],
+        "hatchesAs": "Joltik",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "compound-eyes"
+          ],
+          [
+            "lightning-rod"
+          ]
+        ]
+      }
+    },
+    "dex": 611,
+    "debut": 5,
+    "art": 595,
+    "name": "Joltik"
+  },
+  "jumbaleen": {
+    "gens": {
+      "5": {
+        "types": [
+          "Flying"
+        ],
+        "stats": {
+          "hp": 150,
+          "atk": 75,
+          "def": 80,
+          "spa": 105,
+          "spd": 125,
+          "spe": 35
+        },
+        "evoMethod": "Level 40",
+        "growthRate": "Slow",
+        "evolvesFrom": "puffea",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 37.5,
+        "abilitySlots": [
+          [
+            "cloud-nine"
+          ],
+          [
+            "wind-rider"
+          ],
+          [
+            "steady-wings"
+          ]
+        ],
+        "dexEntries": [
+          {
+            "game": "",
+            "text": "Lapras x Dragonite. A flying, whale-like creature that ferries people and Pokémon across the sky."
+          }
+        ]
+      }
+    },
+    "dex": 766,
+    "debut": 5,
+    "art": 0,
+    "name": "Jumbaleen"
   },
   "jumpluff": {
     "gens": {
@@ -11922,6 +13910,45 @@
     "debut": 1,
     "art": 140
   },
+  "kabutopple": {
+    "gens": {
+      "5": {
+        "types": [
+          "Rock",
+          "Water"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 100,
+          "def": 130,
+          "spa": 65,
+          "spd": 100,
+          "spe": 55
+        },
+        "evoMethod": "Level 35 & Kabuto from Ryuka",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "kabuto",
+        "eggGroups": [
+          "Crustacean"
+        ],
+        "hatchesAs": "Kabuto",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "shell-armor",
+            "weak-armor"
+          ],
+          [
+            "solid-rock"
+          ]
+        ]
+      }
+    },
+    "dex": 745,
+    "debut": 5,
+    "art": 0,
+    "name": "Kabutopple"
+  },
   "kabutops": {
     "gens": {
       "1": {
@@ -12115,6 +14142,81 @@
     "debut": 1,
     "art": 14
   },
+  "kamelet": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 40,
+          "def": 60,
+          "spa": 45,
+          "spd": 60,
+          "spe": 20
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "None"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "swift-swim"
+          ]
+        ],
+        "crossbreed": [
+          "blastoise",
+          "lapras"
+        ]
+      }
+    },
+    "dex": 760,
+    "debut": 5,
+    "art": 0,
+    "name": "Kamelet"
+  },
+  "kamenusaur": {
+    "gens": {
+      "6": {
+        "types": [
+          "Grass",
+          "Water"
+        ],
+        "stats": {
+          "hp": 110,
+          "atk": 85,
+          "def": 120,
+          "spa": 80,
+          "spd": 110,
+          "spe": 25
+        },
+        "evoMethod": "Level 36",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "mogrotle",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "shell-armor"
+          ],
+          [
+            "leaf-guard"
+          ],
+          [
+            "regenerator"
+          ]
+        ]
+      }
+    },
+    "dex": 942,
+    "debut": 6,
+    "art": 0,
+    "name": "Kamenusaur"
+  },
   "kangaskhan": {
     "gens": {
       "1": {
@@ -12279,6 +14381,82 @@
     "debut": 2,
     "art": 0
   },
+  "kappad": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 55,
+          "def": 50,
+          "spa": 35,
+          "spd": 50,
+          "spe": 40
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rain-dish"
+          ]
+        ],
+        "crossbreed": [
+          "poliwrath",
+          "ludicolo"
+        ]
+      }
+    },
+    "dex": 789,
+    "debut": 5,
+    "art": 0,
+    "name": "Kappad"
+  },
+  "kawazuna": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Fighting"
+        ],
+        "stats": {
+          "hp": 105,
+          "atk": 100,
+          "def": 85,
+          "spa": 65,
+          "spd": 80,
+          "spe": 50
+        },
+        "evoMethod": "Level 20 & Water Stone",
+        "evoMethod2": "Level 40 & Level up in Aquatic Environment",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "sumombre",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rain-dish"
+          ],
+          [
+            "guts"
+          ],
+          [
+            "damp"
+          ]
+        ]
+      }
+    },
+    "dex": 791,
+    "debut": 5,
+    "art": 0,
+    "name": "Kawazuna"
+  },
   "kecleon": {
     "gens": {
       "3": {
@@ -12337,7 +14515,7 @@
           "def": 95,
           "spa": 135,
           "spd": 95,
-          "spe": 85
+          "spe": 60
         },
         "evoMethod": "Trade with Dragon Scale",
         "growthRate": "Medium Slow",
@@ -12356,20 +14534,33 @@
         "evoMethod": "Level 50 & Dragon Scale",
         "abilitySlots": [
           [
-            "sniper"
+            "sharpshooter"
           ],
           [
-            "sharpshooter"
+            "sniper"
           ]
         ]
       },
       "4": {
         "abilitySlots": [
           [
+            "sharpshooter"
+          ],
+          [
             "sniper"
           ],
           [
+            "vortex"
+          ]
+        ]
+      },
+      "5": {
+        "abilitySlots": [
+          [
             "sharpshooter"
+          ],
+          [
+            "sniper"
           ],
           [
             "vortex"
@@ -12498,6 +14689,46 @@
     "debut": 3,
     "art": 281
   },
+  "klang": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 70,
+          "def": 100,
+          "spa": 60,
+          "spd": 90,
+          "spe": 50
+        },
+        "evoMethod": "Level 20",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "klink",
+        "eggGroups": [
+          "Mineral"
+        ],
+        "hatchesAs": "Klink",
+        "abilitySlots": [
+          [
+            "magnet-rise"
+          ],
+          [
+            "gear-body"
+          ],
+          [
+            "plus",
+            "minus"
+          ]
+        ]
+      }
+    },
+    "dex": 607,
+    "debut": 5,
+    "art": 600,
+    "name": "Klang"
+  },
   "kleavor": {
     "gens": {
       "4": {
@@ -12531,10 +14762,88 @@
         ]
       }
     },
-    "dex": 496,
+    "dex": 497,
     "debut": 4,
     "art": 900,
     "name": "Kleavor"
+  },
+  "klink": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel"
+        ],
+        "stats": {
+          "hp": 40,
+          "atk": 50,
+          "def": 70,
+          "spa": 40,
+          "spd": 60,
+          "spe": 30
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Mineral"
+        ],
+        "hatchesAs": "Klink",
+        "abilitySlots": [
+          [
+            "magnet-rise"
+          ],
+          [
+            "gear-body"
+          ],
+          [
+            "plus",
+            "minus"
+          ]
+        ]
+      }
+    },
+    "dex": 606,
+    "debut": 5,
+    "art": 599,
+    "name": "Klink"
+  },
+  "klinklang": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel"
+        ],
+        "stats": {
+          "hp": 75,
+          "atk": 85,
+          "def": 115,
+          "spa": 75,
+          "spd": 105,
+          "spe": 60
+        },
+        "evoMethod": "Level 40",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "klang",
+        "eggGroups": [
+          "Mineral"
+        ],
+        "hatchesAs": "Klink",
+        "abilitySlots": [
+          [
+            "magnet-rise"
+          ],
+          [
+            "gear-body"
+          ],
+          [
+            "plus",
+            "minus"
+          ]
+        ]
+      }
+    },
+    "dex": 608,
+    "debut": 5,
+    "art": 601,
+    "name": "Klinklang"
   },
   "koffing": {
     "gens": {
@@ -12743,6 +15052,48 @@
     "debut": 4,
     "art": 402
   },
+  "kyurem": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon",
+          "Ice"
+        ],
+        "stats": {
+          "hp": 120,
+          "atk": 120,
+          "def": 110,
+          "spa": 120,
+          "spd": 110,
+          "spe": 70
+        },
+        "growthRate": "Fluctuating",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "pressure"
+          ],
+          [
+            "icy-surge"
+          ]
+        ],
+        "forms": [
+          {
+            "name": "White Kyurem",
+            "trigger": "DNA Splicers",
+            "kind": "Reversible",
+            "form": "white-kyurem"
+          }
+        ]
+      }
+    },
+    "dex": 741,
+    "debut": 5,
+    "art": 646,
+    "name": "Kyurem"
+  },
   "lairon": {
     "gens": {
       "3": {
@@ -12829,7 +15180,7 @@
         ]
       }
     },
-    "dex": 537,
+    "dex": 538,
     "debut": 4,
     "art": 10021,
     "name": "Landorus"
@@ -12989,12 +15340,80 @@
             "when": "A parent holds Sea Incense"
           }
         ]
+      },
+      "5": {
+        "hatchAlts": [
+          {
+            "as": "Nessea",
+            "when": "A parent holds Sea Incense"
+          }
+        ]
       }
     },
     "name": "Lapras",
     "dex": 128,
     "debut": 1,
     "art": 131
+  },
+  "larimamba": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Rock"
+        ],
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "oshulan",
+        "eggGroups": [
+          "Reptile"
+        ],
+        "hatchesAs": "Oshulan",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ]
+        ]
+      }
+    },
+    "dex": 552,
+    "debut": 5,
+    "art": 0,
+    "name": "Larimamba"
+  },
+  "larvesta": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Fire"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 50,
+          "def": 40,
+          "spa": 60,
+          "spd": 52,
+          "spe": 48
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Bug"
+        ],
+        "hatchesAs": "Larvesta",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "flame-body"
+          ]
+        ]
+      }
+    },
+    "dex": 731,
+    "debut": 5,
+    "art": 636,
+    "name": "Larvesta"
   },
   "larvitar": {
     "gens": {
@@ -13182,6 +15601,49 @@
     "debut": 1,
     "art": 470
   },
+  "leavanny": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Grass"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 103,
+          "def": 71,
+          "spa": 63,
+          "spd": 61,
+          "spe": 97
+        },
+        "evoMethod": "Level 20 & Stage I Pokémon in Party",
+        "growthRate": "Medium Fast",
+        "evolvesFrom": "swadloon",
+        "eggGroups": [
+          "Bug",
+          "Human-Like"
+        ],
+        "hatchesAs": "Sewaddle",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overcoat"
+          ],
+          [
+            "leaf-guard",
+            "chlorophyll"
+          ],
+          [
+            "sharpness"
+          ]
+        ]
+      }
+    },
+    "dex": 564,
+    "debut": 5,
+    "art": 542,
+    "name": "Leavanny"
+  },
   "ledian": {
     "gens": {
       "2": {
@@ -13309,7 +15771,7 @@
       }
     },
     "name": "Lickilicky",
-    "dex": 468,
+    "dex": 469,
     "debut": 4,
     "art": 463
   },
@@ -13344,9 +15806,48 @@
       }
     },
     "name": "Lickitung",
-    "dex": 467,
+    "dex": 468,
     "debut": 4,
     "art": 108
+  },
+  "liepard": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark"
+        ],
+        "stats": {
+          "hp": 71,
+          "atk": 80,
+          "def": 67,
+          "spa": 70,
+          "spd": 67,
+          "spe": 111
+        },
+        "evoMethod": "Level 20 & Nighttime",
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Purrloin",
+        "genderM": 37.5,
+        "abilitySlots": [
+          [
+            "moxie"
+          ],
+          [
+            "limber"
+          ],
+          [
+            "prankster"
+          ]
+        ]
+      }
+    },
+    "dex": 558,
+    "debut": 5,
+    "art": 510,
+    "name": "Liepard"
   },
   "lileep": {
     "gens": {
@@ -13365,7 +15866,8 @@
         },
         "growthRate": "Medium Slow",
         "eggGroups": [
-          "Invertebrate"
+          "Invertebrate",
+          "Mineral"
         ],
         "hatchesAs": "Lileep",
         "genderM": 50,
@@ -13392,6 +15894,12 @@
           [
             "regenerator"
           ]
+        ]
+      },
+      "5": {
+        "eggGroups": [
+          "Invertebrate",
+          "Mineral"
         ]
       }
     },
@@ -13647,7 +16155,7 @@
       }
     },
     "name": "Lucario",
-    "dex": 478,
+    "dex": 479,
     "debut": 4,
     "art": 448
   },
@@ -13858,6 +16366,86 @@
     "dex": 341,
     "debut": 3,
     "art": 0
+  },
+  "lupianta": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass"
+        ],
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Lupianta",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overgrow"
+          ]
+        ]
+      }
+    },
+    "dex": 545,
+    "debut": 5,
+    "art": 0,
+    "name": "Lupianta"
+  },
+  "lupomade": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass"
+        ],
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "lupianta",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Lupianta",
+        "genderM": 50
+      }
+    },
+    "dex": 546,
+    "debut": 5,
+    "art": 0,
+    "name": "Lupomade"
+  },
+  "lurtle": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water"
+        ],
+        "stats": {
+          "hp": 55,
+          "atk": 60,
+          "def": 64,
+          "spa": 40,
+          "spd": 48,
+          "spe": 43
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "strong-jaw"
+          ]
+        ],
+        "crossbreed": [
+          "blastoise",
+          "feraligator"
+        ]
+      }
+    },
+    "dex": 770,
+    "debut": 5,
+    "art": 0,
+    "name": "Lurtle"
   },
   "luvdisc": {
     "gens": {
@@ -14531,7 +17119,7 @@
         ]
       }
     },
-    "dex": 494,
+    "dex": 495,
     "debut": 4,
     "art": 467,
     "name": "Magmortar"
@@ -14708,10 +17296,47 @@
         ]
       }
     },
-    "dex": 518,
+    "dex": 519,
     "debut": 4,
     "art": 462,
     "name": "Magnezone"
+  },
+  "makarial": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ground",
+          "Psychic"
+        ],
+        "stats": {
+          "hp": 115,
+          "atk": 90,
+          "def": 85,
+          "spa": 90,
+          "spd": 100,
+          "spe": 50
+        },
+        "evoMethod": "High Friendship",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "gharara",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 37.5,
+        "abilitySlots": [
+          [
+            "sunbathe"
+          ],
+          [
+            "ferry"
+          ]
+        ]
+      }
+    },
+    "dex": 776,
+    "debut": 5,
+    "art": 0,
+    "name": "Makarial"
   },
   "makuhita": {
     "gens": {
@@ -14832,7 +17457,7 @@
         ]
       }
     },
-    "dex": 504,
+    "dex": 505,
     "debut": 4,
     "art": 473,
     "name": "Mamoswine"
@@ -14863,7 +17488,7 @@
         ]
       }
     },
-    "dex": 539,
+    "dex": 540,
     "debut": 4,
     "art": 490,
     "name": "Manaphy"
@@ -15406,10 +18031,42 @@
         ]
       }
     },
-    "dex": 516,
+    "dex": 517,
     "debut": 4,
     "art": 984,
     "name": "Mastiophan"
+  },
+  "maushold": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal"
+        ],
+        "evoMethod": "Level 25",
+        "growthRate": "Fast",
+        "evolvesFrom": "tandemaus",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Tandemaus",
+        "abilitySlots": [
+          [
+            "pickup"
+          ],
+          [
+            "run-away",
+            "friend-guard"
+          ],
+          [
+            "family-feud"
+          ]
+        ]
+      }
+    },
+    "dex": 602,
+    "debut": 5,
+    "art": 925,
+    "name": "Maushold"
   },
   "mawile": {
     "gens": {
@@ -15552,6 +18209,45 @@
     "debut": 3,
     "art": 307
   },
+  "mega-absol": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 140,
+          "def": 80,
+          "spa": 155,
+          "spd": 100,
+          "spe": 125
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "growthRate": "Medium Slow",
+        "abilitySlots": [
+          [
+            "forewarn"
+          ],
+          [
+            "anticipation"
+          ],
+          [
+            "intimidate"
+          ]
+        ]
+      }
+    },
+    "formOf": "absol",
+    "dex": 359,
+    "debut": 5,
+    "art": 10057,
+    "name": "Mega Absol"
+  },
   "mega-ampharos": {
     "gens": {
       "5": {
@@ -15599,9 +18295,9 @@
         ],
         "stats": {
           "hp": 79,
-          "atk": 112,
+          "atk": 117,
           "def": 135,
-          "spa": 154,
+          "spa": 149,
           "spd": 120,
           "spe": 32
         },
@@ -15740,10 +18436,89 @@
       }
     },
     "formOf": "electivire",
-    "dex": 495,
+    "dex": 496,
     "debut": 5,
     "art": 0,
     "name": "Mega Electivire"
+  },
+  "mega-feraligator": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 85,
+          "atk": 160,
+          "def": 130,
+          "spa": 79,
+          "spd": 100,
+          "spe": 76
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ],
+          [
+            "crushing-jaws"
+          ],
+          [
+            "intimidate"
+          ]
+        ]
+      }
+    },
+    "formOf": "feraligator",
+    "dex": 160,
+    "debut": 5,
+    "art": 10283,
+    "name": "Mega Feraligator"
+  },
+  "mega-gardevoir": {
+    "gens": {
+      "5": {
+        "types": [
+          "Psychic",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 73,
+          "atk": 75,
+          "def": 80,
+          "spa": 160,
+          "spd": 135,
+          "spe": 100
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "telepathy"
+          ],
+          [
+            "trace",
+            "synchronize"
+          ],
+          [
+            "friend-guard"
+          ]
+        ]
+      }
+    },
+    "formOf": "gardevoir",
+    "dex": 284,
+    "debut": 5,
+    "art": 10051,
+    "name": "Mega Gardevoir"
   },
   "mega-houndoom": {
     "gens": {
@@ -15784,6 +18559,45 @@
     "art": 10048,
     "name": "Mega Houndoom"
   },
+  "mega-infernape": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Fighting"
+        ],
+        "stats": {
+          "hp": 74,
+          "atk": 148,
+          "def": 82,
+          "spa": 103,
+          "spd": 87,
+          "spe": 136
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ],
+          [
+            "adaptability"
+          ],
+          [
+            "levitate"
+          ]
+        ]
+      }
+    },
+    "formOf": "infernape",
+    "dex": 397,
+    "debut": 5,
+    "art": 0,
+    "name": "Mega Infernape"
+  },
   "mega-magmortar": {
     "gens": {
       "5": {
@@ -15817,10 +18631,49 @@
       }
     },
     "formOf": "magmortar",
-    "dex": 494,
+    "dex": 495,
     "debut": 5,
     "art": 0,
     "name": "Mega Magmortar"
+  },
+  "mega-meganium": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 104,
+          "atk": 89,
+          "def": 112,
+          "spa": 140,
+          "spd": 120,
+          "spe": 65
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overgrow"
+          ],
+          [
+            "mega-sol"
+          ],
+          [
+            "flower-guard"
+          ]
+        ]
+      }
+    },
+    "formOf": "meganium",
+    "dex": 154,
+    "debut": 5,
+    "art": 10282,
+    "name": "Mega Meganium"
   },
   "mega-pidgeot": {
     "gens": {
@@ -15860,6 +18713,78 @@
     "debut": 5,
     "art": 10073,
     "name": "Mega Pidgeot"
+  },
+  "mega-raichu": {
+    "gens": {
+      "5": {
+        "types": [
+          "Electric"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 130,
+          "def": 95,
+          "spa": 130,
+          "spd": 95,
+          "spe": 110
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "reckless"
+          ],
+          [
+            "magnet-rise"
+          ],
+          [
+            "electric-surge"
+          ]
+        ]
+      }
+    },
+    "formOf": "raichu",
+    "dex": 24,
+    "debut": 5,
+    "art": 0,
+    "name": "Mega Raichu"
+  },
+  "mega-raticate": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal"
+        ],
+        "stats": {
+          "hp": 85,
+          "atk": 121,
+          "def": 80,
+          "spa": 30,
+          "spd": 80,
+          "spe": 132
+        },
+        "abilitySlots": [
+          [
+            "run-away",
+            "guts"
+          ],
+          [
+            "immunity",
+            "adaptability"
+          ],
+          [
+            "strong-jaw"
+          ]
+        ]
+      }
+    },
+    "formOf": "raticate",
+    "dex": 14,
+    "debut": 5,
+    "art": 0,
+    "name": "Mega Raticate"
   },
   "mega-sceptile": {
     "gens": {
@@ -15922,7 +18847,7 @@
       }
     },
     "formOf": "sorcerice",
-    "dex": 493,
+    "dex": 494,
     "debut": 5,
     "art": 0,
     "name": "Mega Sorcerice"
@@ -16085,12 +19010,60 @@
             "flower-guard"
           ]
         ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Meganium",
+            "trigger": "Meganiumite",
+            "kind": "Mega Evolution",
+            "form": "mega-meganium"
+          }
+        ]
       }
     },
     "name": "Meganium",
     "dex": 154,
     "debut": 2,
     "art": 154
+  },
+  "meloetta": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal",
+          "Psychic"
+        ],
+        "stats": {
+          "hp": 100,
+          "atk": 80,
+          "def": 80,
+          "spa": 120,
+          "spd": 120,
+          "spe": 100
+        },
+        "growthRate": "Fluctuating",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 0,
+        "abilitySlots": [
+          [
+            "serene-grace"
+          ],
+          [
+            "cacophony"
+          ],
+          [
+            "competitive"
+          ]
+        ]
+      }
+    },
+    "dex": 743,
+    "debut": 5,
+    "art": 648,
+    "name": "Meloetta"
   },
   "melolily": {
     "gens": {
@@ -16193,7 +19166,7 @@
         ]
       }
     },
-    "dex": 528,
+    "dex": 529,
     "debut": 4,
     "art": 481,
     "name": "Mesprit"
@@ -16217,7 +19190,8 @@
         "growthRate": "Slow",
         "evolvesFrom": "metang",
         "eggGroups": [
-          "Mineral"
+          "Mineral",
+          "Beast"
         ],
         "hatchesAs": "Beldum",
         "abilitySlots": [
@@ -16249,6 +19223,43 @@
     "dex": 382,
     "debut": 3,
     "art": 376
+  },
+  "metand": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel",
+          "Electric"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 80,
+          "def": 95,
+          "spa": 45,
+          "spd": 55,
+          "spe": 80
+        },
+        "evoMethod": "Level 25",
+        "evoMethod2": "2 Level 15 Raildum",
+        "growthRate": "Slow",
+        "evolvesFrom": "raildum",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "magnet-rise"
+          ],
+          [
+            "motor-drive"
+          ]
+        ]
+      }
+    },
+    "dex": 802,
+    "debut": 5,
+    "art": 0,
+    "name": "Metand"
   },
   "metang": {
     "gens": {
@@ -16779,9 +19790,44 @@
       }
     },
     "name": "Minimime",
-    "dex": 484,
+    "dex": 485,
     "debut": 4,
     "art": 439
+  },
+  "minotwig": {
+    "gens": {
+      "6": {
+        "types": [
+          "Grass"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 55,
+          "def": 65,
+          "spa": 45,
+          "spd": 55,
+          "spe": 35
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "shell-armor"
+          ]
+        ],
+        "crossbreed": [
+          "venusaur",
+          "torterra"
+        ]
+      }
+    },
+    "dex": 940,
+    "debut": 6,
+    "art": 0,
+    "name": "Minotwig"
   },
   "minun": {
     "gens": {
@@ -16913,10 +19959,80 @@
         ]
       }
     },
-    "dex": 502,
+    "dex": 503,
     "debut": 4,
     "art": 429,
     "name": "Mismagius"
+  },
+  "mogrotle": {
+    "gens": {
+      "6": {
+        "types": [
+          "Grass",
+          "Water"
+        ],
+        "stats": {
+          "hp": 75,
+          "atk": 65,
+          "def": 90,
+          "spa": 60,
+          "spd": 80,
+          "spe": 35
+        },
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "minotwig",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "shell-armor"
+          ],
+          [
+            "leaf-guard"
+          ]
+        ]
+      }
+    },
+    "dex": 941,
+    "debut": 6,
+    "art": 0,
+    "name": "Mogrotle"
+  },
+  "mollemock": {
+    "gens": {
+      "5": {
+        "types": [
+          "Flying"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 70,
+          "def": 60,
+          "spa": 65,
+          "spd": 60,
+          "spe": 85
+        },
+        "evoMethod": "Level 30",
+        "growthRate": "Slow",
+        "evolvesFrom": "gonagon",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "wind-rider"
+          ]
+        ]
+      }
+    },
+    "dex": 797,
+    "debut": 5,
+    "art": 0,
+    "name": "Mollemock"
   },
   "moltres": {
     "gens": {
@@ -17283,9 +20399,44 @@
       }
     },
     "name": "Munchlax",
-    "dex": 486,
+    "dex": 487,
     "debut": 4,
     "art": 446
+  },
+  "munna": {
+    "gens": {
+      "5": {
+        "types": [
+          "Psychic"
+        ],
+        "stats": {
+          "hp": 76,
+          "atk": 25,
+          "def": 45,
+          "spa": 57,
+          "spd": 67,
+          "spe": 34
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Munna",
+        "genderM": 37.5,
+        "abilitySlots": [
+          [
+            "levitate"
+          ],
+          [
+            "dream-catcher"
+          ]
+        ]
+      }
+    },
+    "dex": 577,
+    "debut": 5,
+    "art": 517,
+    "name": "Munna"
   },
   "murkrow": {
     "gens": {
@@ -17342,6 +20493,47 @@
     "dex": 202,
     "debut": 2,
     "art": 198
+  },
+  "musharna": {
+    "gens": {
+      "5": {
+        "types": [
+          "Psychic"
+        ],
+        "stats": {
+          "hp": 116,
+          "atk": 45,
+          "def": 85,
+          "spa": 97,
+          "spd": 107,
+          "spe": 34
+        },
+        "evoMethod": "Level 20 & Moon Stone",
+        "evoMethod2": "Level 35",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "munna",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Munna",
+        "genderM": 37.5,
+        "abilitySlots": [
+          [
+            "levitate"
+          ],
+          [
+            "dream-catcher"
+          ],
+          [
+            "comatose"
+          ]
+        ]
+      }
+    },
+    "dex": 578,
+    "debut": 5,
+    "art": 518,
+    "name": "Musharna"
   },
   "natu": {
     "gens": {
@@ -17417,7 +20609,7 @@
       }
     },
     "name": "Nessea",
-    "dex": 485,
+    "dex": 486,
     "debut": 4,
     "art": 0
   },
@@ -17472,7 +20664,8 @@
           [
             "sheer-force"
           ]
-        ]
+        ],
+        "evoMethod": "Level 20 & Moon Stone"
       },
       "4": {
         "abilitySlots": [
@@ -17672,6 +20865,12 @@
           [
             "poison-point"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "The male Nidoran has developed muscles that freely move its ears in any direction. Even the slightest sound does not escape this Pokémon’s notice."
+          }
         ]
       },
       "4": {
@@ -18109,6 +21308,46 @@
     "debut": 3,
     "art": 299
   },
+  "nozomix": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel",
+          "Electric"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 110,
+          "def": 120,
+          "spa": 65,
+          "spd": 75,
+          "spe": 125
+        },
+        "evoMethod": "Level 50",
+        "growthRate": "Slow",
+        "evolvesFrom": "metand",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "magnet-rise"
+          ],
+          [
+            "motor-drive"
+          ],
+          [
+            "speed-boost"
+          ]
+        ],
+        "evoMethod2": "2 Level 30 Metand"
+      }
+    },
+    "dex": 803,
+    "debut": 5,
+    "art": 0,
+    "name": "Nozomix"
+  },
   "numel": {
     "gens": {
       "3": {
@@ -18468,6 +21707,16 @@
             "earth-eater"
           ]
         ]
+      },
+      "5": {
+        "evoMethod": "After Dig is Learned",
+        "evolvesFrom": "pebblix",
+        "hatchAlts": [
+          {
+            "as": "Pebblix",
+            "when": "A parent holds Quarry Incense"
+          }
+        ]
       }
     },
     "name": "Onix",
@@ -18492,7 +21741,8 @@
         },
         "growthRate": "Medium Slow",
         "eggGroups": [
-          "Mineral"
+          "Mineral",
+          "Beast"
         ],
         "hatchesAs": "Onix (Crystal)",
         "genderM": 50,
@@ -18508,6 +21758,16 @@
             "ice-body"
           ]
         ]
+      },
+      "5": {
+        "evoMethod": "After Avalanche is Learned",
+        "evolvesFrom": "pebblix-crystal",
+        "hatchAlts": [
+          {
+            "as": "Pebblix (Crystal)",
+            "when": "A parent holds Quarry Incense"
+          }
+        ]
       }
     },
     "formOf": "onix",
@@ -18516,6 +21776,66 @@
     "dex": 85,
     "debut": 4,
     "art": 0
+  },
+  "original-dragon": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 130,
+          "atk": 180,
+          "def": 125,
+          "spa": 180,
+          "spd": 125,
+          "spe": 110
+        },
+        "growthRate": "Fluctuating",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "pressure"
+          ],
+          [
+            "terablaze"
+          ],
+          [
+            "plasma"
+          ]
+        ]
+      }
+    },
+    "dex": 742,
+    "debut": 5,
+    "art": 0,
+    "name": "Original Dragon"
+  },
+  "oshulan": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water"
+        ],
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Reptile"
+        ],
+        "hatchesAs": "Oshulan",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ]
+        ]
+      }
+    },
+    "dex": 551,
+    "debut": 5,
+    "art": 0,
+    "name": "Oshulan"
   },
   "overqwil": {
     "gens": {
@@ -18603,6 +21923,145 @@
     "debut": 4,
     "art": 417
   },
+  "paddock": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fighting"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 70,
+          "def": 55,
+          "spa": 45,
+          "spd": 45,
+          "spe": 65
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "steam-engine"
+          ]
+        ],
+        "crossbreed": [
+          "psyduck",
+          "blaziken"
+        ]
+      }
+    },
+    "dex": 787,
+    "debut": 5,
+    "art": 0,
+    "name": "Paddock"
+  },
+  "padmasaur": {
+    "gens": {
+      "6": {
+        "types": [
+          "Ice",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 100,
+          "atk": 95,
+          "def": 85,
+          "spa": 95,
+          "spd": 105,
+          "spe": 50
+        },
+        "evoMethod": "Level 35 & Level up in Snowstorm or Icy Terrain",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "bulbeti",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "fluffy",
+            "ice-body"
+          ],
+          [
+            "natural-cure",
+            "healer"
+          ],
+          [
+            "flower-guard"
+          ]
+        ]
+      }
+    },
+    "dex": 944,
+    "debut": 6,
+    "art": 0,
+    "name": "Padmasaur"
+  },
+  "padrilupo": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Fighting"
+        ],
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Lupianta",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overgrow"
+          ]
+        ],
+        "evoMethod": "Level 36",
+        "evolvesFrom": "lupomade"
+      }
+    },
+    "dex": 547,
+    "debut": 5,
+    "art": 0,
+    "name": "Padrilupo"
+  },
+  "pansage": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 53,
+          "def": 48,
+          "spa": 53,
+          "spd": 48,
+          "spe": 64
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Pansage",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overgrow"
+          ],
+          [
+            "gluttony"
+          ]
+        ]
+      }
+    },
+    "dex": 619,
+    "debut": 5,
+    "art": 511,
+    "name": "Pansage"
+  },
   "paradox-dewgong": {
     "gens": {
       "4": {
@@ -18617,7 +22076,7 @@
         "genderM": 50
       }
     },
-    "dex": 515,
+    "dex": 516,
     "debut": 4,
     "art": 0,
     "name": "Paradox Dewgong"
@@ -18656,7 +22115,7 @@
         }
       }
     },
-    "dex": 517,
+    "dex": 518,
     "debut": 4,
     "art": 0,
     "name": "Paradox Flygon"
@@ -18691,7 +22150,7 @@
         ]
       }
     },
-    "dex": 514,
+    "dex": 515,
     "debut": 4,
     "art": 0,
     "name": "Paradox Kadabra"
@@ -18730,7 +22189,7 @@
         ]
       }
     },
-    "dex": 519,
+    "dex": 520,
     "debut": 4,
     "art": 0,
     "name": "Paradox Octillery"
@@ -18768,7 +22227,7 @@
         ]
       }
     },
-    "dex": 521,
+    "dex": 522,
     "debut": 4,
     "art": 0,
     "name": "Paradox Zangviper"
@@ -18903,6 +22362,119 @@
     "dex": 40,
     "debut": 1,
     "art": 47
+  },
+  "pebblix": {
+    "gens": {
+      "5": {
+        "types": [
+          "Rock",
+          "Ground"
+        ],
+        "stats": {
+          "hp": 35,
+          "atk": 45,
+          "def": 100,
+          "spa": 15,
+          "spd": 30,
+          "spe": 40
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "None"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rock-head"
+          ],
+          [
+            "hustle"
+          ],
+          [
+            "earth-eater"
+          ]
+        ]
+      }
+    },
+    "dex": 747,
+    "debut": 5,
+    "art": 0,
+    "name": "Pebblix"
+  },
+  "pebblix-crystal": {
+    "gens": {
+      "5": {
+        "types": [
+          "Rock",
+          "Ice"
+        ],
+        "stats": {
+          "hp": 35,
+          "atk": 55,
+          "def": 100,
+          "spa": 15,
+          "spd": 20,
+          "spe": 40
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "None"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rock-head"
+          ],
+          [
+            "hustle"
+          ],
+          [
+            "ice-body"
+          ]
+        ]
+      }
+    },
+    "formOf": "pebblix",
+    "variant": "Crystal",
+    "dex": 747,
+    "debut": 5,
+    "art": 0,
+    "name": "Pebblix (Crystal)"
+  },
+  "peekleaf": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ghost"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 60,
+          "def": 40,
+          "spa": 40,
+          "spd": 40,
+          "spe": 75
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "infiltrator"
+          ]
+        ],
+        "crossbreed": [
+          "shiftry",
+          "cacturne"
+        ]
+      }
+    },
+    "dex": 808,
+    "debut": 5,
+    "art": 0,
+    "name": "Peekleaf"
   },
   "pelipper": {
     "gens": {
@@ -19042,6 +22614,46 @@
     "debut": 3,
     "art": 0
   },
+  "periphry": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ghost"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 115,
+          "def": 60,
+          "spa": 70,
+          "spd": 60,
+          "spe": 120
+        },
+        "evoMethod": "Level 25 & Nighttime",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "peekleaf",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "infiltrator",
+            "limber"
+          ],
+          [
+            "behind-you"
+          ],
+          [
+            "anticipation"
+          ]
+        ]
+      }
+    },
+    "dex": 809,
+    "debut": 5,
+    "art": 0,
+    "name": "Periphry"
+  },
   "persian": {
     "gens": {
       "1": {
@@ -19145,6 +22757,133 @@
     "dex": 214,
     "debut": 2,
     "art": 231
+  },
+  "pharagon": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 85,
+          "def": 75,
+          "spa": 120,
+          "spd": 85,
+          "spe": 110
+        },
+        "evoMethod": "Level 48",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "wispent",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ],
+          [
+            "illuminate"
+          ],
+          [
+            "levitate"
+          ]
+        ],
+        "dexEntries": [
+          {
+            "game": "",
+            "text": "Crossbreed of Charizard and Dragonite."
+          }
+        ]
+      }
+    },
+    "dex": 759,
+    "debut": 5,
+    "art": 0,
+    "name": "Pharagon"
+  },
+  "phobicroak": {
+    "gens": {
+      "6": {
+        "types": [
+          "Fighting",
+          "Dark"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 115,
+          "def": 80,
+          "spa": 70,
+          "spd": 75,
+          "spe": 80
+        },
+        "evoMethod": "Level 33",
+        "growthRate": "Medium Fast",
+        "evolvesFrom": "snagwag",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "tough-claws"
+          ],
+          [
+            "swift-swim"
+          ],
+          [
+            "unnerve"
+          ]
+        ]
+      }
+    },
+    "dex": 948,
+    "debut": 6,
+    "art": 0,
+    "name": "Phobicroak"
+  },
+  "phyllotic": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 75,
+          "def": 85,
+          "spa": 120,
+          "spd": 120,
+          "spe": 50
+        },
+        "evoMethod": "Level 40 & Dragon Scale",
+        "growthRate": "Slow",
+        "evolvesFrom": "weedra",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "sharpshooter",
+            "sniper"
+          ],
+          [
+            "kelp-guard"
+          ],
+          [
+            "serene-sway"
+          ]
+        ]
+      }
+    },
+    "dex": 805,
+    "debut": 5,
+    "art": 0,
+    "name": "Phyllotic"
   },
   "pichu": {
     "name": "Pichu",
@@ -19428,6 +23167,42 @@
     "debut": 1,
     "art": 16
   },
+  "pidove": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 55,
+          "def": 50,
+          "spa": 36,
+          "spd": 30,
+          "spe": 43
+        },
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "Bird"
+        ],
+        "hatchesAs": "Pidove",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "hustle"
+          ],
+          [
+            "flock"
+          ]
+        ]
+      }
+    },
+    "dex": 559,
+    "debut": 5,
+    "art": 519,
+    "name": "Pidove"
+  },
   "pikachu": {
     "gens": {
       "1": {
@@ -19675,6 +23450,41 @@
     "dex": 398,
     "debut": 4,
     "art": 393
+  },
+  "plakarp": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 50,
+          "def": 40,
+          "spa": 50,
+          "spd": 40,
+          "spe": 60
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "moxie"
+          ]
+        ],
+        "crossbreed": [
+          "gyarados",
+          "milotic"
+        ]
+      }
+    },
+    "dex": 792,
+    "debut": 5,
+    "art": 0,
+    "name": "Plakarp"
   },
   "platiny": {
     "gens": {
@@ -20209,7 +24019,7 @@
         ]
       }
     },
-    "dex": 507,
+    "dex": 508,
     "debut": 4,
     "art": 474,
     "name": "Porygon-Z"
@@ -20484,6 +24294,44 @@
     "debut": 1,
     "art": 55
   },
+  "puffea": {
+    "gens": {
+      "5": {
+        "types": [
+          "Flying"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 35,
+          "def": 45,
+          "spa": 55,
+          "spd": 80,
+          "spe": 25
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "None"
+        ],
+        "genderM": 37.5,
+        "abilitySlots": [
+          [
+            "cloud-nine"
+          ],
+          [
+            "wind-rider"
+          ]
+        ],
+        "crossbreed": [
+          "lapras",
+          "dragonite"
+        ]
+      }
+    },
+    "dex": 765,
+    "debut": 5,
+    "art": 0,
+    "name": "Puffea"
+  },
   "pupitar": {
     "gens": {
       "2": {
@@ -20526,6 +24374,82 @@
     "dex": 244,
     "debut": 2,
     "art": 247
+  },
+  "pupyra": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Fire"
+        ],
+        "stats": {
+          "hp": 70,
+          "atk": 60,
+          "def": 75,
+          "spa": 85,
+          "spd": 87,
+          "spe": 33
+        },
+        "evoMethod": "Level 30",
+        "growthRate": "Slow",
+        "evolvesFrom": "larvesta",
+        "eggGroups": [
+          "Bug"
+        ],
+        "hatchesAs": "Larvesta",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "flame-body"
+          ],
+          [
+            "levitate"
+          ]
+        ]
+      }
+    },
+    "dex": 732,
+    "debut": 5,
+    "art": 0,
+    "name": "Pupyra"
+  },
+  "purrloin": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark"
+        ],
+        "stats": {
+          "hp": 41,
+          "atk": 50,
+          "def": 37,
+          "spa": 40,
+          "spd": 37,
+          "spe": 81
+        },
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Purrloin",
+        "genderM": 37.5,
+        "abilitySlots": [
+          [
+            "pickup"
+          ],
+          [
+            "limber"
+          ],
+          [
+            "prankster"
+          ]
+        ]
+      }
+    },
+    "dex": 557,
+    "debut": 5,
+    "art": 509,
+    "name": "Purrloin"
   },
   "purugly": {
     "gens": {
@@ -20790,6 +24714,16 @@
           ]
         ],
         "evoMethod2": "Level 40 & Level up in Magnetically Charged Area"
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Raichu",
+            "trigger": "Raichunite",
+            "kind": "Mega Evolution",
+            "form": "mega-raichu"
+          }
+        ]
       }
     },
     "name": "Raichu",
@@ -20835,6 +24769,47 @@
     "dex": 246,
     "debut": 2,
     "art": 243
+  },
+  "raildum": {
+    "gens": {
+      "5": {
+        "types": [
+          "Steel",
+          "Electric"
+        ],
+        "stats": {
+          "hp": 40,
+          "atk": 55,
+          "def": 70,
+          "spa": 30,
+          "spd": 40,
+          "spe": 65
+        },
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "magnet-rise"
+          ],
+          [
+            "motor-drive"
+          ],
+          [
+            "hustle"
+          ]
+        ],
+        "crossbreed": [
+          "steelix",
+          "metagross"
+        ],
+        "growthRate": "Slow"
+      }
+    },
+    "dex": 801,
+    "debut": 5,
+    "art": 0,
+    "name": "Raildum"
   },
   "ralts": {
     "gens": {
@@ -20902,7 +24877,8 @@
         "growthRate": "Medium Slow",
         "evolvesFrom": "cranidos",
         "eggGroups": [
-          "Reptile"
+          "Reptile",
+          "Mineral"
         ],
         "hatchesAs": "Cranidos",
         "genderM": 50,
@@ -20919,7 +24895,7 @@
         ]
       }
     },
-    "dex": 511,
+    "dex": 512,
     "debut": 4,
     "art": 409,
     "name": "Rampardos"
@@ -21045,6 +25021,16 @@
           [
             "strong-jaw"
           ]
+        ]
+      },
+      "5": {
+        "forms": [
+          {
+            "name": "Mega Raticate",
+            "trigger": "Raticatite",
+            "kind": "Mega Evolution",
+            "form": "mega-raticate"
+          }
         ]
       }
     },
@@ -21181,7 +25167,7 @@
         ]
       }
     },
-    "dex": 531,
+    "dex": 532,
     "debut": 4,
     "art": 895,
     "name": "Regidrago"
@@ -21211,7 +25197,7 @@
         ]
       }
     },
-    "dex": 532,
+    "dex": 533,
     "debut": 4,
     "art": 894,
     "name": "Regieleki"
@@ -21244,7 +25230,7 @@
         ]
       }
     },
-    "dex": 533,
+    "dex": 534,
     "debut": 4,
     "art": 486,
     "name": "Regigigas"
@@ -21433,6 +25419,44 @@
     "debut": 2,
     "art": 223
   },
+  "reshiram": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon",
+          "Fire"
+        ],
+        "stats": {
+          "hp": 120,
+          "atk": 120,
+          "def": 110,
+          "spa": 160,
+          "spd": 120,
+          "spe": 90
+        },
+        "species": "Vast White Pokémon",
+        "growthRate": "Fluctuating",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "pressure"
+          ],
+          [
+            "turboblaze"
+          ],
+          [
+            "jet-engine"
+          ]
+        ]
+      }
+    },
+    "dex": 739,
+    "debut": 5,
+    "art": 643,
+    "name": "Reshiram"
+  },
   "rhydon": {
     "gens": {
       "1": {
@@ -21587,9 +25611,46 @@
       }
     },
     "name": "Riolu",
-    "dex": 477,
+    "dex": 478,
     "debut": 4,
     "art": 447
+  },
+  "roarket": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon",
+          "Steel"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 60,
+          "def": 70,
+          "spa": 90,
+          "spd": 65,
+          "spe": 60
+        },
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "fizzlit",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "flash-fire"
+          ],
+          [
+            "aftermath"
+          ]
+        ]
+      }
+    },
+    "dex": 753,
+    "debut": 5,
+    "art": 0,
+    "name": "Roarket"
   },
   "rockruff": {
     "gens": {
@@ -21629,6 +25690,41 @@
     "dex": 443,
     "debut": 4,
     "art": 744
+  },
+  "roggenrola": {
+    "gens": {
+      "5": {
+        "types": [
+          "Rock"
+        ],
+        "stats": {
+          "hp": 55,
+          "atk": 55,
+          "def": 85,
+          "spa": 45,
+          "spd": 25,
+          "spe": 15
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Mineral"
+        ],
+        "hatchesAs": "Roggenrola",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "solid-rock"
+          ],
+          [
+            "sturdy"
+          ]
+        ]
+      }
+    },
+    "dex": 571,
+    "debut": 5,
+    "art": 524,
+    "name": "Roggenrola"
   },
   "rolycoly": {
     "gens": {
@@ -21848,7 +25944,7 @@
       }
     },
     "name": "Rotom",
-    "dex": 481,
+    "dex": 482,
     "debut": 4,
     "art": 479
   },
@@ -21884,7 +25980,7 @@
     },
     "formOf": "rotom",
     "name": "Rotom-Fan",
-    "dex": 481,
+    "dex": 482,
     "debut": 4,
     "art": 10011
   },
@@ -21923,7 +26019,7 @@
     },
     "formOf": "rotom",
     "name": "Rotom-Frost",
-    "dex": 481,
+    "dex": 482,
     "debut": 4,
     "art": 10010
   },
@@ -21962,7 +26058,7 @@
     },
     "formOf": "rotom",
     "name": "Rotom-Heat",
-    "dex": 481,
+    "dex": 482,
     "debut": 4,
     "art": 10008
   },
@@ -22001,7 +26097,7 @@
     },
     "formOf": "rotom",
     "name": "Rotom-Mow",
-    "dex": 481,
+    "dex": 482,
     "debut": 4,
     "art": 10012
   },
@@ -22040,9 +26136,219 @@
     },
     "formOf": "rotom",
     "name": "Rotom-Wash",
-    "dex": 481,
+    "dex": 482,
     "debut": 4,
     "art": 10009
+  },
+  "ryukan-anorith": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Bug"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 95,
+          "def": 60,
+          "spa": 40,
+          "spd": 50,
+          "spe": 65
+        },
+        "growthRate": "Medium Slow",
+        "hatchesAs": "Ryukan Anorith",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "battle-armor"
+          ],
+          [
+            "swift-swim"
+          ]
+        ],
+        "eggGroups": [
+          "Crustacean"
+        ]
+      }
+    },
+    "formOf": "anorith",
+    "variant": "Ryukan",
+    "dex": 375,
+    "debut": 5,
+    "art": 0,
+    "name": "Ryukan Anorith"
+  },
+  "ryukan-armaldo": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Bug"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 125,
+          "def": 100,
+          "spa": 70,
+          "spd": 80,
+          "spe": 45
+        },
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "ryukan-anorith",
+        "eggGroups": [
+          "Crustacean"
+        ],
+        "hatchesAs": "Ryukan Anorith",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "battle-armor"
+          ],
+          [
+            "swift-swim"
+          ],
+          [
+            "tough-claws"
+          ]
+        ],
+        "evoMethod": "Level 35"
+      }
+    },
+    "formOf": "armaldo",
+    "variant": "Ryukan",
+    "dex": 376,
+    "debut": 5,
+    "art": 0,
+    "name": "Ryukan Armaldo"
+  },
+  "ryukan-cradily": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Grass"
+        ],
+        "stats": {
+          "hp": 91,
+          "atk": 71,
+          "def": 107,
+          "spa": 81,
+          "spd": 117,
+          "spe": 33
+        },
+        "evolvesFrom": "ryukan-lileep",
+        "eggGroups": [
+          "Invertebrate"
+        ],
+        "hatchesAs": "Ryukan Lileep",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "suction-cups"
+          ],
+          [
+            "water-absorb"
+          ],
+          [
+            "regenerator"
+          ]
+        ],
+        "growthRate": "Medium Slow",
+        "evoMethod": "Level 35"
+      }
+    },
+    "formOf": "cradily",
+    "variant": "Ryukan",
+    "dex": 374,
+    "debut": 5,
+    "art": 0,
+    "name": "Ryukan Cradily"
+  },
+  "ryukan-exeggutor": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 100,
+          "atk": 125,
+          "def": 75,
+          "spa": 90,
+          "spd": 70,
+          "spe": 45
+        },
+        "evoMethod": "Level 20 & Sun Stone",
+        "evolvesFrom": "exeggcute",
+        "eggGroups": [
+          "Plant"
+        ],
+        "hatchesAs": "Exeggcute",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "solar-power",
+            "sunbathe"
+          ],
+          [
+            "super-slammer"
+          ],
+          [
+            "harvest",
+            "seed-sower"
+          ]
+        ],
+        "evoMethod2": "Level 40 & Level up in Tropical Environment"
+      }
+    },
+    "formOf": "exeggutor",
+    "variant": "Ryukan",
+    "dex": 120,
+    "debut": 5,
+    "art": 10114,
+    "name": "Ryukan Exeggutor"
+  },
+  "ryukan-lileep": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Grass"
+        ],
+        "stats": {
+          "hp": 66,
+          "atk": 41,
+          "def": 77,
+          "spa": 61,
+          "spd": 87,
+          "spe": 20
+        },
+        "eggGroups": [
+          "Invertebrate"
+        ],
+        "hatchesAs": "Ryukan Lileep",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "suction-cups"
+          ],
+          [
+            "water-absorb"
+          ],
+          [
+            "regenerator"
+          ]
+        ],
+        "growthRate": "Medium Slow"
+      }
+    },
+    "formOf": "lileep",
+    "variant": "Ryukan",
+    "dex": 373,
+    "debut": 5,
+    "art": 0,
+    "name": "Ryukan Lileep"
   },
   "sableye": {
     "gens": {
@@ -22115,7 +26421,8 @@
         "growthRate": "Slow",
         "evolvesFrom": "shelgon",
         "eggGroups": [
-          "Reptile"
+          "Reptile",
+          "Beast"
         ],
         "hatchesAs": "Bagon",
         "genderM": 50,
@@ -22155,7 +26462,8 @@
             "steady-wings"
           ]
         ]
-      }
+      },
+      "5": {}
     },
     "name": "Salamence",
     "dex": 379,
@@ -22545,7 +26853,7 @@
           "atk": 65,
           "def": 95,
           "spc": 95,
-          "spe": 85
+          "spe": 60
         },
         "evoMethod": "Level 24",
         "growthRate": "Medium Slow",
@@ -22561,7 +26869,7 @@
           "def": 95,
           "spa": 95,
           "spd": 60,
-          "spe": 85
+          "spe": 60
         },
         "eggGroups": [
           "Fish"
@@ -22852,6 +27160,45 @@
     "debut": 2,
     "art": 161
   },
+  "seungyong": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ice",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 110,
+          "atk": 75,
+          "def": 85,
+          "spa": 110,
+          "spd": 120,
+          "spe": 80
+        },
+        "evoMethod": "Level 40 & Big Pearl",
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 25,
+        "abilitySlots": [
+          [
+            "levitate"
+          ],
+          [
+            "ice-body"
+          ],
+          [
+            "snow-warning"
+          ]
+        ]
+      }
+    },
+    "dex": 795,
+    "debut": 5,
+    "art": 0,
+    "name": "Seungyong"
+  },
   "seviper": {
     "gens": {
       "3": {
@@ -22896,6 +27243,38 @@
     "dex": 340,
     "debut": 3,
     "art": 336
+  },
+  "sewaddle": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Grass"
+        ],
+        "stats": {
+          "hp": 45,
+          "atk": 33,
+          "def": 51,
+          "spa": 23,
+          "spd": 41,
+          "spe": 42
+        },
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "None"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overcoat"
+          ]
+        ]
+      }
+    },
+    "dex": 562,
+    "debut": 5,
+    "art": 540,
+    "name": "Sewaddle"
   },
   "sharpedo": {
     "gens": {
@@ -22991,7 +27370,7 @@
         ]
       }
     },
-    "dex": 542,
+    "dex": 543,
     "debut": 4,
     "art": 492,
     "name": "Shaymin"
@@ -23027,7 +27406,7 @@
       }
     },
     "formOf": "shaymin",
-    "dex": 542,
+    "dex": 543,
     "debut": 4,
     "art": 10006,
     "name": "Shaymin-Sky"
@@ -23324,7 +27703,8 @@
     "name": "Shellos (West)",
     "dex": 343,
     "debut": 3,
-    "art": 422
+    "art": 422,
+    "formOf": "shellos-east"
   },
   "shieldon": {
     "gens": {
@@ -23343,7 +27723,8 @@
         },
         "growthRate": "Medium Slow",
         "eggGroups": [
-          "Reptile"
+          "Reptile",
+          "Mineral"
         ],
         "hatchesAs": "Shieldon",
         "genderM": 50,
@@ -23357,7 +27738,7 @@
         ]
       }
     },
-    "dex": 512,
+    "dex": 513,
     "debut": 4,
     "art": 410,
     "name": "Shieldon"
@@ -23713,7 +28094,7 @@
         ]
       }
     },
-    "dex": 509,
+    "dex": 510,
     "debut": 4,
     "art": 773,
     "name": "Silvally"
@@ -24242,6 +28623,21 @@
         "height": 1.2,
         "weight": 90
       },
+      "2": {
+        "stats": {
+          "hp": 90,
+          "atk": 65,
+          "def": 65,
+          "spa": 40,
+          "spd": 40,
+          "spe": 15
+        },
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Slowpoke",
+        "genderM": 75
+      },
       "3": {
         "stats": {
           "hp": 90,
@@ -24453,6 +28849,44 @@
     "name": "Smoochum",
     "variant": "Worldwide"
   },
+  "snagwag": {
+    "gens": {
+      "6": {
+        "types": [
+          "Fighting"
+        ],
+        "stats": {
+          "hp": 55,
+          "atk": 65,
+          "def": 45,
+          "spa": 35,
+          "spd": 40,
+          "spe": 45
+        },
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "tough-claws"
+          ],
+          [
+            "swift-swim"
+          ]
+        ],
+        "crossbreed": [
+          "poliwrath",
+          "toxicroak"
+        ]
+      }
+    },
+    "dex": 947,
+    "debut": 6,
+    "art": 0,
+    "name": "Snagwag"
+  },
   "sneasel": {
     "gens": {
       "2": {
@@ -24567,7 +29001,8 @@
         "growthRate": "Medium Fast",
         "evolvesFrom": "sneasel-climber",
         "eggGroups": [
-          "Creature"
+          "Creature",
+          "Human-Like"
         ],
         "hatchesAs": "Sneasel (Climber)",
         "genderM": 50,
@@ -24584,7 +29019,7 @@
         ]
       }
     },
-    "dex": 505,
+    "dex": 506,
     "debut": 4,
     "art": 903,
     "name": "Sneasler"
@@ -24691,7 +29126,7 @@
       }
     },
     "name": "Snorunt",
-    "dex": 473,
+    "dex": 474,
     "debut": 4,
     "art": 361
   },
@@ -24730,7 +29165,7 @@
       }
     },
     "name": "Snover",
-    "dex": 471,
+    "dex": 472,
     "debut": 4,
     "art": 459
   },
@@ -24912,7 +29347,7 @@
         ]
       }
     },
-    "dex": 493,
+    "dex": 494,
     "debut": 4,
     "art": 0,
     "name": "Sorcerice"
@@ -25119,6 +29554,46 @@
     "debut": 3,
     "art": 327
   },
+  "splendoros": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 95,
+          "atk": 110,
+          "def": 80,
+          "spa": 110,
+          "spd": 90,
+          "spe": 75
+        },
+        "evoMethod": "Level 40 & Marvel Scale",
+        "growthRate": "Slow",
+        "evolvesFrom": "plakarp",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "moxie"
+          ],
+          [
+            "marvel-scale"
+          ],
+          [
+            "anger-point"
+          ]
+        ]
+      }
+    },
+    "dex": 793,
+    "debut": 5,
+    "art": 0,
+    "name": "Splendoros"
+  },
   "spoink": {
     "gens": {
       "3": {
@@ -25191,6 +29666,81 @@
     "art": 0,
     "variant": "Orre"
   },
+  "spoutle": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 45,
+          "def": 55,
+          "spa": 65,
+          "spd": 45,
+          "spe": 50
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ]
+        ],
+        "crossbreed": [
+          "blastoise",
+          "dragonite"
+        ]
+      }
+    },
+    "dex": 762,
+    "debut": 5,
+    "art": 0,
+    "name": "Spoutle"
+  },
+  "spoutoise": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Flying"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 80,
+          "def": 100,
+          "spa": 120,
+          "spd": 80,
+          "spe": 95
+        },
+        "evoMethod": "Level 48",
+        "growthRate": "Slow",
+        "evolvesFrom": "caraplast",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "torrent"
+          ],
+          [
+            "tinted-lens"
+          ],
+          [
+            "jet-thrusters"
+          ]
+        ]
+      }
+    },
+    "dex": 764,
+    "debut": 5,
+    "art": 0,
+    "name": "Tatsumach"
+  },
   "spritomb": {
     "gens": {
       "4": {
@@ -25212,7 +29762,8 @@
         ],
         "abilitySlots": [
           [
-            "pressure"
+            "intimidate",
+            "unnerve"
           ],
           [
             "infiltrator"
@@ -25224,8 +29775,8 @@
         ]
       }
     },
-    "name": "Spritomb",
-    "dex": 482,
+    "name": "Spiritomb",
+    "dex": 483,
     "debut": 4,
     "art": 442
   },
@@ -25651,6 +30202,52 @@
     "debut": 2,
     "art": 208
   },
+  "sterroise": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Ground"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 110,
+          "def": 114,
+          "spa": 75,
+          "spd": 88,
+          "spe": 53
+        },
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "lurtle",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "strong-jaw"
+          ],
+          [
+            "shell-armor"
+          ],
+          [
+            "rough-skin"
+          ]
+        ],
+        "dexEntries": [
+          {
+            "game": "",
+            "text": "Crossbreed of Blastoise and Feraligator. Signature move that grounds grounded pokemon and bites them by firing a spike arrow."
+          }
+        ]
+      }
+    },
+    "dex": 772,
+    "debut": 5,
+    "art": 0,
+    "name": "Sterroise"
+  },
   "stunky": {
     "gens": {
       "4": {
@@ -25777,6 +30374,46 @@
     "dex": 248,
     "debut": 2,
     "art": 245
+  },
+  "sumombre": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass",
+          "Fighting"
+        ],
+        "stats": {
+          "hp": 75,
+          "atk": 70,
+          "def": 65,
+          "spa": 45,
+          "spd": 60,
+          "spe": 50
+        },
+        "evoMethod": "Level 15",
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "rain-dish"
+          ],
+          [
+            "guts"
+          ],
+          [
+            "damp"
+          ]
+        ],
+        "evolvesFrom": "kappad"
+      }
+    },
+    "dex": 790,
+    "debut": 5,
+    "art": 0,
+    "name": "Sumombre"
   },
   "sunflora": {
     "gens": {
@@ -25956,6 +30593,44 @@
     "dex": 337,
     "debut": 3,
     "art": 333
+  },
+  "swadloon": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Grass"
+        ],
+        "stats": {
+          "hp": 55,
+          "atk": 53,
+          "def": 91,
+          "spa": 43,
+          "spd": 81,
+          "spe": 32
+        },
+        "evoMethod": "Level 10",
+        "growthRate": "Medium Fast",
+        "evolvesFrom": "sewaddle",
+        "eggGroups": [
+          "Bug"
+        ],
+        "hatchesAs": "Sewaddle",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "overcoat"
+          ],
+          [
+            "leaf-guard"
+          ]
+        ]
+      }
+    },
+    "dex": 563,
+    "debut": 5,
+    "art": 541,
+    "name": "Swadloon"
   },
   "swalot": {
     "gens": {
@@ -26190,7 +30865,7 @@
         ]
       }
     },
-    "dex": 499,
+    "dex": 500,
     "debut": 4,
     "art": 700,
     "name": "Sylveon"
@@ -26244,6 +30919,43 @@
     "dex": 280,
     "debut": 3,
     "art": 276
+  },
+  "tandemaus": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 50,
+          "def": 45,
+          "spa": 40,
+          "spd": 45,
+          "spe": 75
+        },
+        "growthRate": "Fast",
+        "eggGroups": [
+          "Creature"
+        ],
+        "hatchesAs": "Tandemaus",
+        "abilitySlots": [
+          [
+            "pickup"
+          ],
+          [
+            "run-away"
+          ],
+          [
+            "twin-beat"
+          ]
+        ]
+      }
+    },
+    "dex": 601,
+    "debut": 5,
+    "art": 924,
+    "name": "Tandemaus"
   },
   "tangela": {
     "gens": {
@@ -26368,6 +31080,41 @@
     "name": "Tangrowth",
     "dex": 123,
     "debut": 1
+  },
+  "tanidile": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 65,
+          "def": 70,
+          "spa": 40,
+          "spd": 50,
+          "spe": 40
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "battle-armor"
+          ]
+        ],
+        "crossbreed": [
+          "feraligator",
+          "salamence"
+        ]
+      }
+    },
+    "dex": 799,
+    "debut": 5,
+    "art": 0,
+    "name": "Tanidile"
   },
   "tauros": {
     "gens": {
@@ -26691,7 +31438,7 @@
         ]
       }
     },
-    "dex": 534,
+    "dex": 535,
     "debut": 4,
     "art": 10020,
     "name": "Thundurus"
@@ -26730,7 +31477,7 @@
         "genderM": 50
       }
     },
-    "dex": 506,
+    "dex": 507,
     "debut": 4,
     "art": 468,
     "name": "Togekiss"
@@ -26845,6 +31592,76 @@
     "debut": 2,
     "art": 176
   },
+  "toolong": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ground"
+        ],
+        "stats": {
+          "hp": 75,
+          "atk": 90,
+          "def": 80,
+          "spa": 55,
+          "spd": 60,
+          "spe": 55
+        },
+        "evoMethod": "Level 24",
+        "growthRate": "Slow",
+        "evolvesFrom": "tootot",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "sand-rush",
+            "sand-veil"
+          ]
+        ]
+      }
+    },
+    "dex": 778,
+    "debut": 5,
+    "art": 0,
+    "name": "Toolong"
+  },
+  "tootot": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ground"
+        ],
+        "stats": {
+          "hp": 55,
+          "atk": 65,
+          "def": 55,
+          "spa": 40,
+          "spd": 45,
+          "spe": 40
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "sand-rush",
+            "sand-veil"
+          ]
+        ],
+        "crossbreed": [
+          "dragonite",
+          "feraligator"
+        ]
+      }
+    },
+    "dex": 777,
+    "debut": 5,
+    "art": 0,
+    "name": "Tootot"
+  },
   "torchic": {
     "gens": {
       "3": {
@@ -26956,7 +31773,7 @@
         ]
       }
     },
-    "dex": 535,
+    "dex": 536,
     "debut": 4,
     "name": "Tornadus",
     "art": 10019
@@ -27085,6 +31902,48 @@
     "dex": 462,
     "debut": 4,
     "art": 454
+  },
+  "tranquill": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "stats": {
+          "hp": 65,
+          "atk": 70,
+          "def": 65,
+          "spa": 51,
+          "spd": 55,
+          "spe": 68
+        },
+        "evoMethod": "Level 18",
+        "growthRate": "Medium Fast",
+        "evolvesFrom": "pidove",
+        "eggGroups": [
+          "Bird"
+        ],
+        "hatchesAs": "Pidove",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "hustle"
+          ],
+          [
+            "flock"
+          ],
+          [
+            "super-luck",
+            "serene-grace"
+          ]
+        ]
+      }
+    },
+    "dex": 560,
+    "debut": 5,
+    "art": 520,
+    "name": "Tranquill"
   },
   "trapinch": {
     "gens": {
@@ -27232,6 +32091,41 @@
     "debut": 3,
     "art": 357
   },
+  "trubbish": {
+    "gens": {
+      "5": {
+        "types": [
+          "Poison"
+        ],
+        "stats": {
+          "hp": 50,
+          "atk": 50,
+          "def": 62,
+          "spa": 40,
+          "spd": 62,
+          "spe": 65
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Amorphous"
+        ],
+        "hatchesAs": "Trubbish",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "stench"
+          ],
+          [
+            "aftermath"
+          ]
+        ]
+      }
+    },
+    "dex": 603,
+    "debut": 5,
+    "art": 568,
+    "name": "Trubbish"
+  },
   "turtwig": {
     "gens": {
       "4": {
@@ -27296,7 +32190,7 @@
         ]
       }
     },
-    "dex": 508,
+    "dex": 509,
     "debut": 4,
     "art": 772,
     "name": "Type: Null"
@@ -27453,9 +32347,17 @@
             "battle-armor"
           ]
         ]
+      },
+      "5": {
+        "dexEntries": [
+          {
+            "game": "",
+            "text": "In 2018-2020 an update to the Pokémon Breeding game gave the paradox Pokémon pre-evolutions."
+          }
+        ]
       }
     },
-    "dex": 523,
+    "dex": 524,
     "debut": 4,
     "art": 995,
     "name": "Tyranitron"
@@ -27560,6 +32462,131 @@
     "debut": 2,
     "art": 197
   },
+  "unfezant-f": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "stats": {
+          "hp": 90,
+          "atk": 85,
+          "def": 80,
+          "spa": 66,
+          "spd": 80,
+          "spe": 83
+        },
+        "evoMethod": "Level 33 & Female",
+        "growthRate": "Medium Fast",
+        "evolvesFrom": "tranquill",
+        "eggGroups": [
+          "Bird"
+        ],
+        "hatchesAs": "Pidove",
+        "genderM": 0,
+        "abilitySlots": [
+          [
+            "hustle"
+          ],
+          [
+            "flock"
+          ],
+          [
+            "steady-wings"
+          ]
+        ]
+      }
+    },
+    "dex": 561,
+    "debut": 5,
+    "art": 0,
+    "name": "Unfezant (F)"
+  },
+  "unfezant-m": {
+    "gens": {
+      "5": {
+        "types": [
+          "Normal",
+          "Flying"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 95,
+          "def": 80,
+          "spa": 66,
+          "spd": 70,
+          "spe": 93
+        },
+        "evoMethod": "Level 33 & Male",
+        "growthRate": "Medium Fast",
+        "evolvesFrom": "tranquill",
+        "eggGroups": [
+          "Bird"
+        ],
+        "hatchesAs": "Pidove",
+        "genderM": 100,
+        "abilitySlots": [
+          [
+            "hustle"
+          ],
+          [
+            "flock"
+          ],
+          [
+            "intimidate"
+          ]
+        ]
+      }
+    },
+    "dex": 561,
+    "debut": 5,
+    "art": 521,
+    "name": "Unfezant (M)"
+  },
+  "unovan-meowth": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water"
+        ],
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "Creature"
+        ],
+        "genderM": 50,
+        "stats": {
+          "hp": 40,
+          "atk": 60,
+          "def": 40,
+          "spa": 35,
+          "spd": 40,
+          "spe": 70
+        },
+        "hatchesAs": "Unovan Meowth",
+        "abilitySlots": [
+          [
+            "marvel-scale"
+          ],
+          [
+            "water-veil"
+          ]
+        ],
+        "dexEntries": [
+          {
+            "game": "",
+            "text": "https://www.instagram.com/p/DF80-eFyL5K/"
+          }
+        ]
+      }
+    },
+    "formOf": "meowth",
+    "variant": "Unovan",
+    "dex": 64,
+    "debut": 5,
+    "art": 0,
+    "name": "Unovan Meowth"
+  },
   "unown": {
     "gens": {
       "2": {
@@ -27606,6 +32633,46 @@
     "debut": 2,
     "art": 201
   },
+  "urashell": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Psychic"
+        ],
+        "stats": {
+          "hp": 105,
+          "atk": 80,
+          "def": 110,
+          "spa": 105,
+          "spd": 120,
+          "spe": 25
+        },
+        "evoMethod": "High Friendship",
+        "growthRate": "Slow",
+        "evolvesFrom": "kamelet",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "ferry"
+          ],
+          [
+            "shell-armor"
+          ],
+          [
+            "time-slip"
+          ]
+        ]
+      }
+    },
+    "dex": 761,
+    "debut": 5,
+    "art": 0,
+    "name": "Urashell"
+  },
   "ursaluna": {
     "gens": {
       "4": {
@@ -27644,7 +32711,7 @@
       }
     },
     "name": "Ursaluna",
-    "dex": 491,
+    "dex": 492,
     "debut": 4,
     "art": 901
   },
@@ -27804,10 +32871,50 @@
         ]
       }
     },
-    "dex": 527,
+    "dex": 528,
     "debut": 4,
     "art": 480,
     "name": "Uxie"
+  },
+  "uzukuma": {
+    "gens": {
+      "5": {
+        "types": [
+          "Water",
+          "Dark"
+        ],
+        "stats": {
+          "hp": 95,
+          "atk": 105,
+          "def": 100,
+          "spa": 130,
+          "spd": 90,
+          "spe": 61
+        },
+        "evoMethod": "After Whirlpool is Learned",
+        "growthRate": "Slow",
+        "evolvesFrom": "gulpet",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "vortex"
+          ],
+          [
+            "sheer-force"
+          ],
+          [
+            "strong-jaw"
+          ]
+        ]
+      }
+    },
+    "dex": 774,
+    "debut": 5,
+    "art": 0,
+    "name": "Uzukhuma"
   },
   "vaporeon": {
     "gens": {
@@ -27875,6 +32982,49 @@
     "dex": 135,
     "debut": 1,
     "art": 134
+  },
+  "venenium": {
+    "gens": {
+      "5": {
+        "types": [
+          "Poison",
+          "Fairy"
+        ],
+        "stats": {
+          "hp": 95,
+          "atk": 80,
+          "def": 90,
+          "spa": 95,
+          "spd": 100,
+          "spe": 70
+        },
+        "growthRate": "Medium Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "poison-point",
+            "aroma-veil"
+          ],
+          [
+            "corrosion",
+            "healer"
+          ],
+          [
+            "heavy-dose",
+            "remedy"
+          ]
+        ],
+        "evoMethod": "Level 36",
+        "evolvesFrom": "belleef"
+      }
+    },
+    "dex": 751,
+    "debut": 5,
+    "art": 0,
+    "name": "Venenium"
   },
   "venomoth": {
     "gens": {
@@ -28052,7 +33202,8 @@
           {
             "name": "Mega Venusaur",
             "trigger": "Venusaurite",
-            "kind": "Mega Evolution"
+            "kind": "Mega Evolution",
+            "form": "mega-venusaur"
           }
         ]
       }
@@ -28400,6 +33551,47 @@
     "dex": 316,
     "debut": 3,
     "art": 313
+  },
+  "volcarona": {
+    "gens": {
+      "5": {
+        "types": [
+          "Bug",
+          "Fire"
+        ],
+        "stats": {
+          "hp": 85,
+          "atk": 80,
+          "def": 90,
+          "spa": 125,
+          "spd": 117,
+          "spe": 103
+        },
+        "evoMethod": "Level 60",
+        "growthRate": "Slow",
+        "evolvesFrom": "pupyra",
+        "eggGroups": [
+          "Bug"
+        ],
+        "hatchesAs": "Larvesta",
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "flame-body"
+          ],
+          [
+            "levitate"
+          ],
+          [
+            "drought"
+          ]
+        ]
+      }
+    },
+    "dex": 733,
+    "debut": 5,
+    "art": 637,
+    "name": "Volcarona"
   },
   "voltorb": {
     "gens": {
@@ -28759,6 +33951,45 @@
     "debut": 1,
     "art": 13
   },
+  "weedra": {
+    "gens": {
+      "5": {
+        "types": [
+          "Grass"
+        ],
+        "stats": {
+          "hp": 55,
+          "atk": 45,
+          "def": 65,
+          "spa": 85,
+          "spd": 80,
+          "spe": 50
+        },
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "sharpshooter",
+            "sniper"
+          ],
+          [
+            "kelp-guard"
+          ]
+        ],
+        "crossbreed": [
+          "kingdra",
+          "milotic"
+        ]
+      }
+    },
+    "dex": 804,
+    "debut": 5,
+    "art": 0,
+    "name": "Weedra"
+  },
   "weepinbell": {
     "gens": {
       "2": {
@@ -28880,6 +34111,37 @@
     "debut": 1,
     "art": 110
   },
+  "wendigo": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ice",
+          "Ghost"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 130,
+          "def": 70,
+          "spa": 130,
+          "spd": 130,
+          "spe": 60
+        },
+        "growthRate": "Fluctuating",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "ice-body"
+          ]
+        ]
+      }
+    },
+    "dex": 738,
+    "debut": 5,
+    "art": 0,
+    "name": "Wendigo"
+  },
   "whiscash": {
     "gens": {
       "4": {
@@ -28917,7 +34179,7 @@
       }
     },
     "name": "Whiscash",
-    "dex": 466,
+    "dex": 467,
     "debut": 4,
     "art": 340
   },
@@ -28955,6 +34217,44 @@
     "dex": 296,
     "debut": 3,
     "art": 293
+  },
+  "white-kyurem": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon",
+          "Fire"
+        ],
+        "stats": {
+          "hp": 120,
+          "atk": 140,
+          "def": 110,
+          "spa": 170,
+          "spd": 120,
+          "spe": 70
+        },
+        "growthRate": "Fluctuating",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "pressure"
+          ],
+          [
+            "freeze-flame"
+          ],
+          [
+            "jet-engine"
+          ]
+        ]
+      }
+    },
+    "dex": 741,
+    "debut": 5,
+    "art": 10023,
+    "name": "White Kyurem",
+    "formOf": "kyurem"
   },
   "wigglytuff": {
     "gens": {
@@ -29027,6 +34327,14 @@
             "huge-power"
           ]
         ]
+      },
+      "5": {
+        "hatchAlts": [
+          {
+            "as": "Igglybuff",
+            "when": "A parent holds Rubber Incense"
+          }
+        ]
       }
     },
     "name": "Wigglytuff",
@@ -29069,6 +34377,42 @@
     "dex": 278,
     "debut": 3,
     "art": 278
+  },
+  "wispent": {
+    "gens": {
+      "5": {
+        "types": [
+          "Fire"
+        ],
+        "stats": {
+          "hp": 60,
+          "atk": 55,
+          "def": 60,
+          "spa": 90,
+          "spd": 70,
+          "spe": 80
+        },
+        "evoMethod": "Level 24",
+        "growthRate": "Medium Slow",
+        "evolvesFrom": "flickeel",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "blaze"
+          ],
+          [
+            "illuminate"
+          ]
+        ]
+      }
+    },
+    "dex": 758,
+    "debut": 5,
+    "art": 0,
+    "name": "Wispent"
   },
   "wobbuffet": {
     "gens": {
@@ -29119,6 +34463,47 @@
     "dex": 219,
     "debut": 2,
     "art": 202
+  },
+  "woolong": {
+    "gens": {
+      "5": {
+        "types": [
+          "Ground",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 100,
+          "atk": 125,
+          "def": 115,
+          "spa": 75,
+          "spd": 80,
+          "spe": 70
+        },
+        "evoMethod": "Level 48",
+        "growthRate": "Slow",
+        "evolvesFrom": "toolong",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "sand-rush",
+            "sand-veil"
+          ],
+          [
+            "rototiller"
+          ],
+          [
+            "sheer-force"
+          ]
+        ]
+      }
+    },
+    "dex": 779,
+    "debut": 5,
+    "art": 0,
+    "name": "Woolong"
   },
   "wooper": {
     "gens": {
@@ -29376,7 +34761,7 @@
       }
     },
     "name": "Wynaut",
-    "dex": 489,
+    "dex": 490,
     "debut": 4,
     "art": 360
   },
@@ -29416,7 +34801,7 @@
         ]
       }
     },
-    "dex": 501,
+    "dex": 502,
     "debut": 4,
     "art": 899,
     "name": "Wyrdeer"
@@ -29557,6 +34942,48 @@
     "debut": 4,
     "art": 469
   },
+  "yartsect": {
+    "gens": {
+      "6": {
+        "types": [
+          "Bug",
+          "Ghost"
+        ],
+        "stats": {
+          "hp": 80,
+          "atk": 100,
+          "def": 95,
+          "spa": 80,
+          "spd": 90,
+          "spe": 18
+        },
+        "evoMethod": "Level 15 & Level up in Summer",
+        "evoMethod2": "Level 30 & Sun Stone",
+        "growthRate": "Medium Fast",
+        "evolvesFrom": "gunbug",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "genderM": 50,
+        "abilitySlots": [
+          [
+            "effect-spore"
+          ],
+          [
+            "dry-skin",
+            "damp"
+          ],
+          [
+            "cursed-body"
+          ]
+        ]
+      }
+    },
+    "dex": 946,
+    "debut": 6,
+    "art": 0,
+    "name": "Yartasite"
+  },
   "zangoose": {
     "gens": {
       "3": {
@@ -29654,6 +35081,44 @@
     "dex": 148,
     "debut": 1,
     "art": 145
+  },
+  "zekrom": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dragon",
+          "Electric"
+        ],
+        "stats": {
+          "hp": 120,
+          "atk": 160,
+          "def": 120,
+          "spa": 120,
+          "spd": 110,
+          "spe": 90
+        },
+        "species": "Deep Black Pokémon",
+        "growthRate": "Fluctuating",
+        "eggGroups": [
+          "Undiscovered"
+        ],
+        "abilitySlots": [
+          [
+            "pressure"
+          ],
+          [
+            "teravolt"
+          ],
+          [
+            "generator"
+          ]
+        ]
+      }
+    },
+    "dex": 740,
+    "debut": 5,
+    "art": 644,
+    "name": "Zekrom"
   },
   "zigzagoon": {
     "gens": {
@@ -29753,5 +35218,43 @@
     "dex": 34,
     "debut": 1,
     "art": 41
+  },
+  "zweilous": {
+    "gens": {
+      "5": {
+        "types": [
+          "Dark",
+          "Dragon"
+        ],
+        "stats": {
+          "hp": 72,
+          "atk": 85,
+          "def": 70,
+          "spa": 55,
+          "spd": 68,
+          "spe": 60
+        },
+        "evoMethod": "Level 30",
+        "growthRate": "Slow",
+        "evolvesFrom": "deino",
+        "abilitySlots": [
+          [
+            "gluttony"
+          ],
+          [
+            "twin-beat"
+          ]
+        ],
+        "eggGroups": [
+          "Reptile"
+        ],
+        "hatchesAs": "Deino",
+        "genderM": 50
+      }
+    },
+    "dex": 735,
+    "debut": 5,
+    "name": "Zweilous",
+    "art": 634
   }
 }

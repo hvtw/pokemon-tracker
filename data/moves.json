@@ -118,7 +118,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Absorb",
@@ -196,7 +197,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 5
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Acid",
@@ -293,7 +298,8 @@
             "p": "fearow",
             "how": "Egg Level 29"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Aerial Ace",
@@ -322,7 +328,11 @@
         ],
         "effect": "Summons Heavy Rain for 5 turns. Hits all opponents.",
         "flavor": "A vortex of air is shot at the target. This also summons a rainstorm lasting five turns.",
-        "contact": false
+        "contact": false,
+        "pp": 100
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Aeroblast",
@@ -622,11 +632,39 @@
             "p": "raichu",
             "how": "Level 26"
           }
-        ]
+        ],
+        "pp": 40
       }
     },
     "name": "Agility",
     "debut": 1
+  },
+  "air-slash": {
+    "gens": {
+      "4": {
+        "type": "Flying",
+        "category": "Special",
+        "power": 75,
+        "accuracy": 95,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "flinch",
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Slicing",
+          "Wind"
+        ],
+        "effect": "Deals damage and has a 30% chance of causing the target to flinch.",
+        "flavor": "The user attacks with a blade of air that slices even the sky. It may also make the target flinch.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Air Slash"
   },
   "amnesia": {
     "gens": {
@@ -779,7 +817,8 @@
             "e": "trapped",
             "who": "target"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "name": "Anchor Shot",
@@ -830,7 +869,11 @@
       },
       "3": {
         "contact": false,
-        "flavor": "An ancient power is used to attack. It may also raise all the user’s stats."
+        "flavor": "An ancient power is used to attack. It may also raise all the user’s stats.",
+        "pp": 30
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Ancient Power",
@@ -852,7 +895,8 @@
             3,
             5
           ]
-        }
+        },
+        "pp": 25
       }
     },
     "name": "Arm Thrust",
@@ -904,6 +948,28 @@
     "name": "Assist",
     "debut": 3
   },
+  "assurance": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Physical",
+        "power": 60,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "powerUp": {
+            "mult": 2,
+            "when": "the target has alreadt taken damage that turn"
+          }
+        },
+        "effect": "Deals damage. If the target has already taken damage in this turn its power doubles.",
+        "flavor": "If the foe has already taken some damage in the same turn, this attack’s power is doubled.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Assurance"
+  },
   "astonish": {
     "gens": {
       "3": {
@@ -950,11 +1016,31 @@
             "p": "wigglytuff",
             "how": "Egg Level 45"
           }
-        ]
+        ],
+        "pp": 25
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Astonish",
     "debut": 3
+  },
+  "attack-order": {
+    "gens": {
+      "4": {
+        "type": "Bug",
+        "category": "Physical",
+        "power": 40,
+        "accuracy": 100,
+        "target": "single",
+        "effect": "Deals damage. Power increases by 30 each non-fainted Combee or Vespigard in the user's party.",
+        "flavor": "The user calls out its underlings to pummel the target.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Attack Order"
   },
   "attract": {
     "gens": {
@@ -1001,11 +1087,34 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 40
       }
     },
     "name": "Attract",
     "debut": 2
+  },
+  "aura-sphere": {
+    "gens": {
+      "4": {
+        "type": "Fighting",
+        "category": "Special",
+        "power": 90,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "neverMiss": true
+        },
+        "tags": [
+          "Ballistic"
+        ],
+        "flavor": "The user looses a blast of aura power from deep within its body. This move is certain to hit.",
+        "contact": false,
+        "effect": "Deals damage and never misses."
+      }
+    },
+    "debut": 4,
+    "name": "Aura Sphere"
   },
   "aurora-beam": {
     "gens": {
@@ -1072,7 +1181,8 @@
         ],
         "effect": "Deals damage and has a 10% chance of lowering the target's Special Attack by one stage.",
         "flavor": "A rainbow-colored attack beam. It may lower the target's Special Attack stat.",
-        "contact": false
+        "contact": false,
+        "pp": 30
       }
     },
     "name": "Aurora Beam",
@@ -1095,7 +1205,8 @@
         ],
         "effect": "Deals damage, hits all opposing Pokémon, and has a 30% chance to cause flinching.",
         "flavor": "Large ice is hurled at the target. It may make the target flinch.",
-        "contact": false
+        "contact": false,
+        "pp": 50
       },
       "4": {
         "inflicts": [
@@ -1105,7 +1216,8 @@
             "who": "target"
           }
         ],
-        "effect": "Deals damage, hits all opposing Pokémon, and has a 20% chance to cause flinching."
+        "effect": "Deals damage, hits all opposing Pokémon, and has a 20% chance to cause flinching.",
+        "category": "Physical"
       }
     },
     "name": "Avalanche",
@@ -1124,7 +1236,8 @@
         ],
         "effect": "Deals damage and removes the effect of barriers before attacking.",
         "flavor": "A kick that also breaks any barrier like Light Screen and Barrier.",
-        "contact": true
+        "contact": true,
+        "pp": 50
       }
     },
     "name": "Axe Kick",
@@ -1164,7 +1277,8 @@
         ],
         "contact": false,
         "effect": "Deals damage and has a 50% chance to poison the target.",
-        "flavor": "The user launches toxic barbs at the target. It may also poison the target."
+        "flavor": "The user launches toxic barbs at the target. It may also poison the target.",
+        "pp": 40
       }
     },
     "name": "Barb Barrage",
@@ -1194,7 +1308,8 @@
         "contact": false,
         "tags": [
           "Ballistic"
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Barrage",
@@ -1395,7 +1510,8 @@
             "p": "fearow",
             "how": "Egg Level 19"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Beat Up",
@@ -1429,7 +1545,8 @@
             "p": "charizard",
             "how": "Egg Level 49"
           }
-        ]
+        ],
+        "pp": 75
       }
     },
     "name": "Belly Drum",
@@ -1460,7 +1577,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 1
       }
     },
     "name": "Bestow",
@@ -1614,7 +1732,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 15
       }
     },
     "name": "Bind",
@@ -1921,8 +2040,13 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "nidoran-m",
+            "how": "Level 10"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Bite",
@@ -1947,7 +2071,11 @@
             "p": "charizard",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 200
+      },
+      "4": {
+        "category": "Variable"
       }
     },
     "name": "Blast Burn",
@@ -1973,7 +2101,8 @@
           "Kicking"
         ],
         "effect": "Deals damage and has a 20% chance to burn the target.",
-        "flavor": "A fiery kick that may also burn the target."
+        "flavor": "A fiery kick that may also burn the target.",
+        "pp": 55
       },
       "4": {
         "category": "Physical"
@@ -2025,7 +2154,9 @@
         ],
         "effect": "Deals damage and has a 10% chance of inflicting frostbite on the target. Never misses in a Snowstorm.",
         "flavor": "The target is blasted with a blizzard. It may give the target frostbite.",
-        "contact": false
+        "contact": false,
+        "pp": 100,
+        "target": "foes"
       }
     },
     "name": "Blizzard",
@@ -2160,7 +2291,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 45
       }
     },
     "name": "Body Slam",
@@ -2196,7 +2328,8 @@
       },
       "3": {
         "flavor": "The target is clubbed with a bone held in hand. It may lower the target's Defense stat.",
-        "contact": false
+        "contact": false,
+        "pp": 45
       }
     },
     "name": "Bone Club",
@@ -2221,7 +2354,8 @@
       "3": {
         "effect": "Deals damage and hits the target 3-5 times.",
         "flavor": "The user strikes the target with a bone in hand three to five times.",
-        "contact": false
+        "contact": false,
+        "pp": 25
       }
     },
     "name": "Bone Rush",
@@ -2255,7 +2389,8 @@
       },
       "3": {
         "flavor": "The user throws a bone that hits the target once, then once again on return.",
-        "contact": false
+        "contact": false,
+        "pp": 30
       }
     },
     "name": "Bonemerang",
@@ -2274,7 +2409,8 @@
         ],
         "effect": "Deals damage with no additional effect.",
         "flavor": "The user attacks everything around it with a terribly explosive sound.",
-        "contact": true
+        "contact": true,
+        "pp": 100
       },
       "4": {
         "category": "Special"
@@ -2282,6 +2418,92 @@
     },
     "name": "Boomburst",
     "debut": 3
+  },
+  "bounce": {
+    "gens": {
+      "4": {
+        "type": "Flying",
+        "category": "Physical",
+        "power": 120,
+        "accuracy": 90,
+        "target": "single",
+        "mech": {
+          "crash": "1/3"
+        },
+        "flavor": "The user bounces up high and lands on the target. If it misses, the user is hurt.",
+        "contact": true,
+        "effect": "Deals damage, however, if it misses the user \"keeps going and crashes\", losing 1/3 of its maximum HP."
+      }
+    },
+    "debut": 4,
+    "name": "Bounce"
+  },
+  "brave-bird": {
+    "gens": {
+      "4": {
+        "type": "Flying",
+        "category": "Physical",
+        "power": 120,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "recoil": {
+            "amt": "1/3",
+            "of": "dealt"
+          }
+        },
+        "tags": [
+          "Recoil"
+        ],
+        "flavor": "The user tucks in its wings and charges from a low altitude. It may also hurt the user quite a lot.",
+        "contact": true,
+        "effect": "Deals damage, but the user receives 1/3 of the damage it inflicted in recoil."
+      }
+    },
+    "debut": 4,
+    "name": "Brave Bird"
+  },
+  "brick-break": {
+    "gens": {
+      "3": {
+        "type": "Fighting",
+        "category": "Physical",
+        "power": 75,
+        "accuracy": 100,
+        "target": "single",
+        "effect": "Deals damage and removes the effect of barriers before attacking.",
+        "flavor": "An attack that also breaks any barrier like Light Screen and Barrier.",
+        "contact": true,
+        "pp": 35
+      }
+    },
+    "debut": 3,
+    "name": "Brick Break"
+  },
+  "brutal-charge": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Physical",
+        "power": 120,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "recoil": {
+            "amt": "1/3",
+            "of": "dealt"
+          }
+        },
+        "tags": [
+          "Recoil"
+        ],
+        "flavor": "A reckless, life-risking tackle that also hurts the user quite a lot.",
+        "contact": true,
+        "effect": "Deals damage, but the user receives 1/3 of the damage it inflicted in recoil."
+      }
+    },
+    "debut": 4,
+    "name": "Brutal Charge"
   },
   "bubble": {
     "gens": {
@@ -2337,7 +2559,8 @@
       },
       "3": {
         "flavor": "A spray of bubbles hits the target. It may lower the target's Speed stat.",
-        "contact": false
+        "contact": false,
+        "pp": 10
       }
     },
     "name": "Bubble",
@@ -2408,7 +2631,8 @@
         "tags": [
           "Beam"
         ],
-        "contact": false
+        "contact": false,
+        "pp": 30
       }
     },
     "name": "Bubble Beam",
@@ -2505,7 +2729,8 @@
             "p": "blastoise",
             "how": "Level 35"
           }
-        ]
+        ],
+        "pp": 55
       }
     },
     "name": "Bubble Blast",
@@ -2516,7 +2741,7 @@
       "3": {
         "type": "Bug",
         "category": "Physical",
-        "power": 60,
+        "power": 65,
         "accuracy": 100,
         "target": "single",
         "tags": [
@@ -2553,11 +2778,39 @@
             "p": "beedrill",
             "how": "Level 3"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Bug Bite",
     "debut": 3
+  },
+  "bug-buzz": {
+    "gens": {
+      "4": {
+        "type": "Bug",
+        "category": "Special",
+        "power": 90,
+        "accuracy": 100,
+        "target": "single",
+        "statChanges": [
+          {
+            "stat": "spa",
+            "stages": -1,
+            "chance": 10,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Sound"
+        ],
+        "effect": "Deals damage and has a 10% chance to lower the target's Special Attack by one stage.",
+        "flavor": "The user vibrates its wings to generate a damaging sound wave. It may also lower the foe’s Special Attack stat.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Bug Buzz"
   },
   "bulk-up": {
     "gens": {
@@ -2630,7 +2883,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 30
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Bullet Seed",
@@ -2647,6 +2904,9 @@
         "effect": "Every time the user is hit, this move's power increases by 30 stopping at 210.",
         "flavor": "The more times the user has been hit by attacks, the greater the move's power.",
         "contact": false
+      },
+      "3": {
+        "pp": 50
       }
     },
     "name": "Burning Rage",
@@ -2806,6 +3066,9 @@
             "how": "Egg Level 16"
           }
         ]
+      },
+      "4": {
+        "type": "Fairy"
       }
     },
     "name": "Captivate",
@@ -2836,7 +3099,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 1
       }
     },
     "name": "Celebrate",
@@ -2872,6 +3136,33 @@
     },
     "name": "Charge",
     "debut": 3
+  },
+  "charge-beam": {
+    "gens": {
+      "4": {
+        "type": "Electric",
+        "category": "Special",
+        "power": 50,
+        "accuracy": 90,
+        "target": "single",
+        "statChanges": [
+          {
+            "stat": "spa",
+            "stages": 1,
+            "chance": 75,
+            "who": "user"
+          }
+        ],
+        "tags": [
+          "Beam"
+        ],
+        "effect": "Deals damage and has a 75% chance to raise the user's Special Attack by one stage.",
+        "flavor": "The user fires a concentrated bundle of electricity. It may also raise the user’s Special Attack stat.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Charge Beam"
   },
   "charm": {
     "gens": {
@@ -2968,6 +3259,9 @@
             "how": "Tutor"
           }
         ]
+      },
+      "4": {
+        "type": "Fairy"
       }
     },
     "name": "Charm",
@@ -3009,11 +3303,31 @@
         ],
         "effect": "Inflicts damage on the first turn then traps the opponent, causing them to lose 1/6 of their maximum HP after each turn, for 3-5 turns. While the attack is active neither Pokémon's move can miss the other and the user cannot use this move against another Pokémon.",
         "flavor": "The target is clamped and squeezed by the user’s shell for three to five turns.",
-        "contact": true
+        "contact": true,
+        "pp": 25
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Clamp",
     "debut": 1
+  },
+  "close-combat": {
+    "gens": {
+      "4": {
+        "type": "Fighting",
+        "category": "Physical",
+        "power": 120,
+        "accuracy": 100,
+        "target": "single",
+        "effect": "The user attacks for 2-3 turns, during which it cannot switch, and all moves used against it are guaranteed to hit.",
+        "flavor": "The user fights the foe in close for two to three turns.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Close Combat"
   },
   "coaching": {
     "gens": {
@@ -3281,7 +3595,8 @@
             "p": "wigglytuff",
             "how": "Egg Level 17"
           }
-        ]
+        ],
+        "pp": 10
       }
     },
     "name": "Confusion",
@@ -3386,7 +3701,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Constrict",
@@ -3403,8 +3719,8 @@
       },
       "3": {
         "flavor": "The user changes its type to match the type of one of its moves.",
-        "target": "user",
-        "contact": false
+        "contact": false,
+        "pp": 5
       }
     },
     "name": "Conversion",
@@ -3420,7 +3736,8 @@
       },
       "3": {
         "flavor": "The user changes type to make itself resistant to the last attack it took.",
-        "contact": false
+        "contact": false,
+        "pp": 20
       }
     },
     "name": "Conversion 2",
@@ -3473,7 +3790,8 @@
         ],
         "effect": "Lowers the user's Special Attack by two stages.",
         "flavor": "The user gathers energy from its core and launches a devastating beam of cosmic power. The user’s Special Attack stat is sharply reduced.",
-        "contact": false
+        "contact": false,
+        "pp": 120
       }
     },
     "name": "Cosmic Ray",
@@ -3560,7 +3878,8 @@
         "contact": true,
         "mech": {
           "preempt": true
-        }
+        },
+        "pp": 50
       }
     },
     "name": "Counter",
@@ -3613,7 +3932,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 25
+      },
+      "4": {
+        "type": "Fairy"
       }
     },
     "name": "Covet",
@@ -3658,7 +3981,16 @@
         ],
         "effect": "Deals damage and has a 20% chance of lowering the target's Speed by one stage.",
         "flavor": "A large pincer is used to hammer the target. It may lower the target's Speed stat.",
-        "contact": true
+        "contact": true,
+        "pp": 60
+      },
+      "4": {
+        "category": "Physical"
+      },
+      "5": {
+        "tags": [
+          "Hammer"
+        ]
       }
     },
     "name": "Crabhammer",
@@ -3680,7 +4012,8 @@
       "3": {
         "effect": "Deals damage and has an increased critical hit ratio.",
         "flavor": "The target is hit with double chops. It has a high critical-hit ratio.",
-        "contact": true
+        "contact": true,
+        "pp": 40
       }
     },
     "name": "Cross Chop",
@@ -3709,7 +4042,6 @@
         "tags": [
           "Biting"
         ],
-        "effect": "Deals damage and has a 30% chance to lower the target's Defense by one stage.",
         "flavor": "The target is crunched with sharp fangs. It may lower the target's Defense stat.",
         "contact": true,
         "learners": [
@@ -3738,14 +4070,15 @@
             "how": "Egg Level 39"
           },
           {
-            "p": "nidoqueen",
-            "how": "Level 35"
-          },
-          {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "nidoqueen",
+            "how": "Level 30"
           }
-        ]
+        ],
+        "pp": 45
       }
     },
     "name": "Crunch",
@@ -3790,7 +4123,8 @@
             "p": "nidoqueen",
             "how": "Egg Level 25"
           }
-        ]
+        ],
+        "pp": 35
       },
       "4": {
         "tags": [
@@ -3852,11 +4186,104 @@
           "Slicing"
         ],
         "flavor": "Cuts the target with sharp scythes or claws.",
-        "contact": true
+        "contact": true,
+        "pp": 25
       }
     },
     "name": "Cut",
     "debut": 1
+  },
+  "dark-pulse": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Special",
+        "power": 90,
+        "accuracy": 100,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "flinch",
+            "chance": 20,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Mental"
+        ],
+        "effect": "Deals damage and has a 20% chance to cause flinching.",
+        "flavor": "The user fires a horrible aura imbued with dark thoughts. It may also make the target flinch.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Dark Pulse"
+  },
+  "dark-void": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Status",
+        "accuracy": 80,
+        "target": "foes",
+        "inflicts": [
+          {
+            "e": "sleep",
+            "who": "target"
+          }
+        ],
+        "effect": "Puts both targets to sleep.",
+        "flavor": "The foe is dragged into a world of total darkness that puts it to sleep.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Dark Void"
+  },
+  "dazzling-gleam": {
+    "gens": {
+      "4": {
+        "type": "Fairy",
+        "category": "Special",
+        "power": 80,
+        "accuracy": 100,
+        "target": "others",
+        "tags": [
+          "Light"
+        ],
+        "effect": "Deals damage with no additional effect.",
+        "flavor": "The user damages opposing all Pokémon in battle by emitting a powerful flash.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Dazzling Gleam"
+  },
+  "defend-order": {
+    "gens": {
+      "4": {
+        "type": "Bug",
+        "category": "Status",
+        "target": "user",
+        "statChanges": [
+          {
+            "stat": "def",
+            "stages": 1,
+            "who": "user"
+          },
+          {
+            "stat": "spd",
+            "stages": 1,
+            "who": "user"
+          }
+        ],
+        "effect": "Raises the user's Defense and Special Defense by one stage for each non-fainted Combee or Vespigard in the user's party. Maxes out at +3",
+        "flavor": "The user calls out its underlings to shield its body, raising its defensive stats.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Defend Order"
   },
   "defense-curl": {
     "gens": {
@@ -3931,7 +4358,8 @@
             "p": "wigglytuff",
             "how": "Level 1"
           }
-        ]
+        ],
+        "pp": 5
       }
     },
     "name": "Defense Curl",
@@ -4058,8 +4486,6 @@
         "flavor": "An attack that hits on the second turn unless in Sandy Terrain. Can also be used to exit dungeons.",
         "contact": true,
         "mech": {
-          "charge": true,
-          "invuln": true,
           "powerUp": {
             "mult": 1.5,
             "when": "in Sandy Terrain",
@@ -4069,7 +4495,9 @@
                 "sandy-terrain"
               ]
             }
-          }
+          },
+          "charge": true,
+          "invuln": true
         },
         "learners": [
           {
@@ -4156,7 +4584,8 @@
             "p": "nidorina",
             "how": "Egg Level 24"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "name": "Dig",
@@ -4316,6 +4745,29 @@
     "name": "Disable",
     "debut": 1
   },
+  "discharge": {
+    "gens": {
+      "4": {
+        "type": "Electric",
+        "category": "Special",
+        "power": 80,
+        "accuracy": 100,
+        "target": "others",
+        "inflicts": [
+          {
+            "e": "paralysis",
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "effect": "Deals damage and has a 30% chance to paralyze the target.",
+        "flavor": "A flare of electricity is loosed to strike all Pokémon in battle. It may also cause paralysis.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Discharge"
+  },
   "dive": {
     "gens": {
       "3": {
@@ -4325,8 +4777,6 @@
         "accuracy": 100,
         "target": "single",
         "mech": {
-          "charge": true,
-          "invuln": true,
           "powerUp": {
             "mult": 1.5,
             "when": "in Watery Terrain",
@@ -4336,12 +4786,32 @@
                 "watery-terrain"
               ]
             }
-          }
+          },
+          "charge": true,
+          "invuln": true
         },
         "effect": "The user dives down on the first turn, disappearing from view and becoming invulnerable to most attacks. On the second turn, Dive deals damage. In Watery Terrain, Dive completes in one turn and has a 50% boost in power. In Underwater Terrain, Dive completes in one turn with no power boost.",
         "flavor": "The user dives underwater on the first turn and strikes next turn.",
         "contact": true,
-        "outside": "Dives into deep water to explore underwater."
+        "outside": "Dives into deep water to explore underwater.",
+        "pp": 35
+      },
+      "4": {
+        "category": "Physical",
+        "mech": {
+          "powerUp": {
+            "mult": 1.5,
+            "when": "in Watery Terrain",
+            "if": {
+              "k": "field",
+              "ids": [
+                "watery-terrain"
+              ]
+            }
+          },
+          "charge": true,
+          "invuln": true
+        }
       }
     },
     "name": "Dive",
@@ -4393,7 +4863,8 @@
           "Punching"
         ],
         "flavor": "The user punches the target rhythmically three to five times in a row. The target may be left confused.",
-        "contact": true
+        "contact": true,
+        "pp": 25
       }
     },
     "name": "Dizzy Punch",
@@ -4415,7 +4886,11 @@
         "effect": "Steel-type damage occurs two turns later. Uses the Defense stat of the Pokémon that takes the attack.",
         "mech": {
           "delayed": true
-        }
+        },
+        "pp": 110
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Doom Desire",
@@ -4673,7 +5148,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 80
       }
     },
     "name": "Double-Edge",
@@ -4706,7 +5182,8 @@
           "Kicking"
         ],
         "contact": true,
-        "flavor": "Two legs are used to quickly kick the target twice in one turn."
+        "flavor": "Two legs are used to quickly kick the target twice in one turn.",
+        "pp": 30
       }
     },
     "name": "Double Kick",
@@ -4791,7 +5268,8 @@
             "p": "raichu",
             "how": "Level 9"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Double Team",
@@ -4814,7 +5292,8 @@
         ],
         "effect": "Deals damage and lowers the user's Attack by two stages.",
         "flavor": "An intense attack that also sharply reduces the user’s Attack stat.",
-        "contact": false
+        "contact": false,
+        "pp": 110
       },
       "4": {
         "category": "Special",
@@ -4856,7 +5335,11 @@
             "p": "arbok",
             "how": "Egg Level 29"
           }
-        ]
+        ],
+        "pp": 30
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Dragon Breath",
@@ -4898,7 +5381,8 @@
             "p": "nidorina",
             "how": "Egg Level 24"
           }
-        ]
+        ],
+        "pp": 45
       },
       "4": {
         "tags": [
@@ -4960,6 +5444,33 @@
     "name": "Dragon Dance",
     "debut": 3
   },
+  "dragon-jaws": {
+    "gens": {
+      "4": {
+        "type": "Dragon",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 100,
+        "target": "single",
+        "statChanges": [
+          {
+            "stat": "def",
+            "stages": -1,
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Biting"
+        ],
+        "effect": "Deals damage and has a 30% chance to lower the target's Defense by one stage.",
+        "flavor": "The target is crushed by razor-sharp fangs. It may lower the target's Defense stat.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Dragon Jaws"
+  },
   "dragon-pulse": {
     "gens": {
       "2": {
@@ -4988,7 +5499,11 @@
             "p": "charizard",
             "how": "Egg Level 39"
           }
-        ]
+        ],
+        "pp": 50
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Dragon Pulse",
@@ -5017,11 +5532,40 @@
             "p": "charizard",
             "how": "Egg Level 19"
           }
-        ]
+        ],
+        "pp": 50
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Dragon Rage",
     "debut": 2
+  },
+  "dragon-rush": {
+    "gens": {
+      "4": {
+        "type": "Dragon",
+        "category": "Physical",
+        "power": 130,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "recoil": {
+            "amt": "1/3",
+            "of": "dealt"
+          }
+        },
+        "tags": [
+          "Recoil"
+        ],
+        "effect": "Deals damage, but the user receives 1/3 of the damage it inflicted in recoil.",
+        "flavor": "The user tackles the foe while exhibiting overwhelming menace. It can also hurt the user quite a lot.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Dragon Rush"
   },
   "dragon-tail": {
     "gens": {
@@ -5102,7 +5646,8 @@
             "p": "nidorina",
             "how": "Egg Level 36"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Dragon Tail",
@@ -5147,7 +5692,8 @@
       "3": {
         "effect": "Only works on a sleeping target. Deals damage and the user will recover 50% of the HP drained. Never misses on a sleeping target.",
         "flavor": "Absorbs half the damage it inflicted on a sleeping target to restore HP.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Dream Eater",
@@ -5216,6 +5762,12 @@
             "p": "fearow",
             "how": "Evolution"
           }
+        ],
+        "pp": 40
+      },
+      "4": {
+        "tags": [
+          "Drill"
         ]
       }
     },
@@ -5245,22 +5797,60 @@
             "how": "Level 29"
           },
           {
-            "p": "nidoqueen",
-            "how": "Level 30"
-          },
-          {
             "p": "nidoran-f",
-            "how": "Level 22"
+            "how": "Level 25"
           },
           {
             "p": "nidorina",
-            "how": "Level 28"
+            "how": "Level 32"
+          },
+          {
+            "p": "nidoqueen",
+            "how": "Level 35"
+          },
+          {
+            "p": "nidoran-m",
+            "how": "Level 22"
           }
+        ],
+        "pp": 40
+      },
+      "4": {
+        "tags": [
+          "Drill"
         ]
       }
     },
     "name": "Drill Run",
     "debut": 2
+  },
+  "durin-drop": {
+    "gens": {
+      "5": {
+        "type": "Grass",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 100,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "poison",
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "flavor": "Signature move of Glidyle, targets only one pokemon but can poison all of the target's side.",
+        "contact": false,
+        "learners": [
+          {
+            "p": "glidyle",
+            "how": "Evolution"
+          }
+        ]
+      }
+    },
+    "debut": 5,
+    "name": "Durin Drop"
   },
   "dynamic-punch": {
     "gens": {
@@ -5284,7 +5874,8 @@
         ],
         "effect": "Deals damage and confuses the target.",
         "flavor": "The target is punched with the user’s full power. It confuses the target if it hits.",
-        "contact": true
+        "contact": true,
+        "pp": 110
       }
     },
     "name": "Dynamic Punch",
@@ -5380,7 +5971,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Earthquake",
@@ -5435,7 +6027,8 @@
             "p": "fearow",
             "how": "Egg Level 37"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Egg Bomb",
@@ -5455,11 +6048,45 @@
         ],
         "effect": "Causes an Electric Terrain that lasts for five turns.",
         "flavor": "The terrain becomes electrified for five turns, powering up Electric-type moves.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Electric Terrain",
     "debut": 3
+  },
+  "electro-ball": {
+    "gens": {
+      "4": {
+        "type": "Electric",
+        "category": "Special",
+        "accuracy": 100,
+        "target": "single",
+        "tags": [
+          "Ballistic"
+        ],
+        "effect": "Deals more damage the faster the user is than the target. Base power calculated as 25 x (User Speed/Target Speed)",
+        "flavor": "The user hurls an electric orb at the target. The faster the user, the greater the damage.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Electro Ball"
+  },
+  "embargo": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Status",
+        "accuracy": 100,
+        "target": "single",
+        "effect": "Disables active held items of the target, prevents the target's item from activating, and prevents the Trainer from using items on the target.",
+        "flavor": "Prevents the foe from using its held item. Its Trainer is also prevented from using items on it.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Embargo"
   },
   "ember": {
     "gens": {
@@ -5522,7 +6149,8 @@
       },
       "3": {
         "flavor": "The target is attacked with small flames. The target may suffer a burn.",
-        "contact": false
+        "contact": false,
+        "pp": 10
       }
     },
     "name": "Ember",
@@ -5564,7 +6192,8 @@
             "p": "wigglytuff",
             "how": "Egg Level 61"
           }
-        ]
+        ],
+        "pp": 75
       }
     },
     "name": "Encore",
@@ -5596,7 +6225,8 @@
             "p": "beedrill",
             "how": "Level 42"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Endeavor",
@@ -5638,15 +6268,16 @@
       "3": {
         "type": "Fire",
         "category": "Special",
-        "power": 150,
+        "power": 140,
         "accuracy": 100,
-        "target": "single",
+        "target": "foes",
         "effect": "Deals damage and does more damage when the user's HP is higher",
         "flavor": "The higher the user’s HP, the more powerful this attack becomes.",
         "contact": false,
         "mech": {
           "powerBy": "hpHigh"
-        }
+        },
+        "pp": 120
       }
     },
     "name": "Eruption",
@@ -5744,7 +6375,9 @@
             "p": "wigglytuff",
             "how": "Level 69"
           }
-        ]
+        ],
+        "pp": 200,
+        "target": "others"
       }
     },
     "name": "Explosion",
@@ -5773,7 +6406,8 @@
             "p": "butterfree",
             "how": "Level 38"
           }
-        ]
+        ],
+        "pp": 45
       }
     },
     "name": "Extrasensory",
@@ -5802,7 +6436,8 @@
             "p": "raichu",
             "how": "Level 46"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Extreme Speed",
@@ -5845,7 +6480,8 @@
             "p": "wigglytuff",
             "how": "Level 45"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Facade",
@@ -5893,7 +6529,8 @@
             "p": "raichu",
             "how": "Egg Level 13"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Fake Out",
@@ -5961,7 +6598,8 @@
           "Slicing"
         ],
         "flavor": "A restrained attack that always leaves the target with at least 1 HP.",
-        "contact": true
+        "contact": true,
+        "pp": 15
       }
     },
     "name": "False Swipe",
@@ -6051,7 +6689,8 @@
             "p": "fearow",
             "how": "Egg Level 25"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Feint Attack",
@@ -6071,7 +6710,8 @@
         ],
         "effect": "Causes an Fiery Terrain that lasts for five turns",
         "flavor": "The terrain becomes electrified for five turns, powering up Fire-type moves.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Fiery Terrain",
@@ -6128,11 +6768,38 @@
             "p": "charmander",
             "how": "Egg Level 37"
           }
-        ]
+        ],
+        "pp": 90
       }
     },
     "name": "Fire Blast",
     "debut": 1
+  },
+  "fire-claw": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Physical",
+        "power": 80,
+        "accuracy": 100,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "burn",
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Slicing"
+        ],
+        "effect": "Deals damage and has a 30% chance of burning the target.",
+        "contact": true,
+        "flavor": "The target is attacked with burning claws. It may also burn the target."
+      }
+    },
+    "debut": 4,
+    "name": "Fire Claw"
   },
   "fire-fang": {
     "gens": {
@@ -6213,11 +6880,38 @@
             "p": "nidorina",
             "how": "Egg Level 13"
           }
-        ]
+        ],
+        "pp": 30
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Fire Fang",
     "debut": 3
+  },
+  "fire-lash": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Physical",
+        "power": 110,
+        "accuracy": 85,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "burn",
+            "chance": 10,
+            "who": "target"
+          }
+        ],
+        "effect": "Deals damage and has a 10% chance of burning the target.",
+        "flavor": "The user strikes the target with a burning lash. It may also burn the target.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Fire Lash"
   },
   "fire-punch": {
     "gens": {
@@ -6302,7 +6996,8 @@
             "p": "nidoqueen",
             "how": "Egg Level 25"
           }
-        ]
+        ],
+        "pp": 40
       },
       "4": {
         "category": "Physical"
@@ -6413,11 +7108,60 @@
             "p": "charizard",
             "how": "Level 39"
           }
-        ]
+        ],
+        "pp": 35
       }
     },
     "name": "Fire Spin",
     "debut": 1
+  },
+  "fire-tail": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 90,
+        "target": "single",
+        "flavor": "An attack with a burning tail. It may burn the target.",
+        "contact": true,
+        "effect": "Deals damage and has a 20% chance of burning the target.",
+        "inflicts": [
+          {
+            "e": "burn",
+            "chance": 20,
+            "who": "target"
+          }
+        ]
+      }
+    },
+    "debut": 4,
+    "name": "Fire Tail"
+  },
+  "fireball": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Special",
+        "power": 20,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "hits": [
+            3,
+            5
+          ]
+        },
+        "tags": [
+          "Ballistic"
+        ],
+        "flavor": "The user shoots a flurry of fireballs at the target.",
+        "contact": false,
+        "effect": "Hits 3-5 times per turn used."
+      }
+    },
+    "debut": 4,
+    "name": "Fireball"
   },
   "fissure": {
     "gens": {
@@ -6448,7 +7192,8 @@
       "3": {
         "effect": "Always makes the target faint. Accuracy increases if the user is a higher level than the target.",
         "flavor": "The target is dropped into a fissure. The target faints if it hits.",
-        "contact": false
+        "contact": false,
+        "pp": 250
       }
     },
     "name": "Fissure",
@@ -6490,7 +7235,8 @@
             "p": "raticate",
             "how": "Egg Level 19"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Flail",
@@ -6515,7 +7261,11 @@
       },
       "3": {
         "flavor": "The user makes a fiery charge at the target. It may cause a burn.",
-        "contact": true
+        "contact": true,
+        "pp": 25
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Flame Wheel",
@@ -6669,11 +7419,37 @@
             "p": "nidoran-f",
             "how": "TM35"
           }
-        ]
+        ],
+        "pp": 55
       }
     },
     "name": "Flamethrower",
     "debut": 1
+  },
+  "flare-blitz": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Physical",
+        "power": 120,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "recoil": {
+            "amt": "1/3",
+            "of": "dealt"
+          }
+        },
+        "tags": [
+          "Recoil"
+        ],
+        "effect": "Deals damage, but the user receives 1/3 of the damage it inflicted in recoil.",
+        "flavor": "The user cloaks itself in fire and charges at the foe. The user may also sustain serious damage.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Flare Blitz"
   },
   "flash": {
     "gens": {
@@ -6725,11 +7501,29 @@
             "p": "raichu",
             "how": "Egg Level 13"
           }
-        ]
+        ],
+        "pp": 5
       }
     },
     "name": "Flash",
     "debut": 1
+  },
+  "flash-cannon": {
+    "gens": {
+      "4": {
+        "type": "Steel",
+        "category": "Special",
+        "power": 90,
+        "accuracy": 100,
+        "target": "single",
+        "tags": [
+          "Ballistic",
+          "Light"
+        ]
+      }
+    },
+    "debut": 4,
+    "name": "Flash Cannon"
   },
   "flatter": {
     "gens": {
@@ -6772,6 +7566,21 @@
     "name": "Flatter",
     "debut": 3
   },
+  "fling": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Physical",
+        "accuracy": 100,
+        "target": "single",
+        "effect": "Deals damage but the power depends on the item.",
+        "flavor": "The user flings its held item at the foe to attack. Its power and effects depend on the item.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Fling"
+  },
   "fly": {
     "gens": {
       "1": {
@@ -6793,17 +7602,45 @@
         "flavor": "An attack that hits on the second turn unless there is a Tailwind. Use it to fly to any known town.",
         "contact": true,
         "mech": {
-          "charge": true,
-          "invuln": true,
           "powerUp": {
             "mult": 1.5,
             "when": "in Tailwind"
-          }
-        }
+          },
+          "charge": true,
+          "invuln": true
+        },
+        "pp": 30
       }
     },
     "name": "Fly",
     "debut": 1
+  },
+  "focus-blast": {
+    "gens": {
+      "4": {
+        "type": "Fighting",
+        "category": "Special",
+        "power": 110,
+        "accuracy": 85,
+        "target": "single",
+        "statChanges": [
+          {
+            "stat": "spd",
+            "stages": -1,
+            "chance": 10,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Ballistic"
+        ],
+        "effect": "Deals damage and has a 10% chance to lower the target's Special Defense by one stage.",
+        "flavor": "The user heightens its mental focus and unleashes its power. It may also lower the target’s Special Defense stat.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Focus Blast"
   },
   "focus-energy": {
     "gens": {
@@ -6918,6 +7755,10 @@
           {
             "p": "fearow",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "nidoran-m",
+            "how": "Level 19"
           }
         ]
       }
@@ -6930,7 +7771,7 @@
       "3": {
         "type": "Fighting",
         "category": "Physical",
-        "power": 150,
+        "power": 140,
         "accuracy": 100,
         "target": "single",
         "tags": [
@@ -6941,7 +7782,8 @@
         "contact": true,
         "mech": {
           "powerBy": "hpHigh"
-        }
+        },
+        "pp": 140
       }
     },
     "name": "Focus Punch",
@@ -6958,11 +7800,28 @@
         ],
         "effect": "The user takes all attacks in Double Battles.",
         "flavor": "The user draws attention to itself, making foes attack only the user.",
-        "contact": false
+        "contact": false,
+        "pp": 75
       }
     },
     "name": "Follow Me",
     "debut": 3
+  },
+  "force-palm": {
+    "gens": {
+      "4": {
+        "type": "Fighting",
+        "category": "Physical",
+        "power": 100,
+        "accuracy": 100,
+        "target": "single",
+        "effect": "Deals damage and ignores all target stat changes.",
+        "flavor": "The target is smacked at maximum power ignoring stat changes.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Force Palm"
   },
   "foresight": {
     "gens": {
@@ -7030,7 +7889,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 200
+      },
+      "4": {
+        "category": "Variable"
       }
     },
     "name": "Frenzy Plant",
@@ -7064,7 +7927,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Frustration",
@@ -7145,10 +8009,6 @@
             "how": "Level 40"
           },
           {
-            "p": "nidoran-m",
-            "how": "Level 10"
-          },
-          {
             "p": "spearow",
             "how": "Level 7"
           },
@@ -7211,8 +8071,13 @@
           {
             "p": "nidoqueen",
             "how": "Level 16"
+          },
+          {
+            "p": "nidoran-m",
+            "how": "Level 13"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Fury Attack",
@@ -7232,11 +8097,9 @@
         }
       },
       "3": {
-        "target": "single",
         "tags": [
           "Slicing"
         ],
-        "effect": "Deals damage and doubles in power for each consecutive hit.",
         "flavor": "An attack that grows stronger on each successive hit.",
         "contact": true,
         "learners": [
@@ -7244,7 +8107,9 @@
             "p": "beedrill",
             "how": "Level 34"
           }
-        ]
+        ],
+        "power": 30,
+        "pp": 20
       }
     },
     "name": "Fury Cutter",
@@ -7423,7 +8288,8 @@
             "p": "nidoqueen",
             "how": "Level 16"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Fury Swipes",
@@ -7465,11 +8331,38 @@
       },
       "3": {
         "effect": "Psychic-type damage occurs two turns later. Uses the Special Defense stat of the Pokémon that takes the attack.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Future Sight",
     "debut": 2
+  },
+  "gale-force": {
+    "gens": {
+      "4": {
+        "type": "Flying",
+        "category": "Physical",
+        "power": 55,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "hits": [
+            2,
+            2
+          ]
+        },
+        "tags": [
+          "Slicing",
+          "Wind"
+        ],
+        "effect": "The first hit of the attack hits the target normally. It is considered a contact and slicing move, not a wind move. The second hit of the attack hits two turns later and is just considered a wind move, not a contact or slicing move.",
+        "flavor": "The user attacks quickly generating a gust of wind that hits the target two turns later.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Gale Force"
   },
   "giga-drain": {
     "gens": {
@@ -7516,7 +8409,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 55
       }
     },
     "name": "Giga Drain",
@@ -7647,7 +8541,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Grassy Terrain",
@@ -7842,7 +8737,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 1
       }
     },
     "name": "Growl",
@@ -8010,7 +8906,8 @@
       "3": {
         "flavor": "A vicious, tearing attack with big pincers. The target faints instantly if this attack hits.",
         "contact": true,
-        "effect": "Always makes the target faint. Accuracy increases if the user is a higher level than the target."
+        "effect": "Always makes the target faint. Accuracy increases if the user is a higher level than the target.",
+        "pp": 250
       }
     },
     "name": "Guillotine",
@@ -8063,7 +8960,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 80
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Gunk Shot",
@@ -8153,7 +9054,8 @@
             "p": "fearow",
             "how": "Egg Level 4"
           }
-        ]
+        ],
+        "pp": 5
       },
       "4": {
         "category": "Special"
@@ -8161,6 +9063,35 @@
     },
     "name": "Gust",
     "debut": 1
+  },
+  "hammer-arm": {
+    "gens": {
+      "4": {
+        "type": "Fighting",
+        "category": "Physical",
+        "power": 100,
+        "accuracy": 90,
+        "target": "single",
+        "statChanges": [
+          {
+            "stat": "spe",
+            "stages": -1,
+            "chance": 20,
+            "who": "target"
+          }
+        ],
+        "effect": "Deals damage and has a 20% chance to lower the target's Speed by one stage.",
+        "flavor": "The user swings and hits with its strong and heavy fist. It may also lower the target's Speed stat.",
+        "contact": true
+      },
+      "5": {
+        "tags": [
+          "Hammer"
+        ]
+      }
+    },
+    "debut": 4,
+    "name": "Hammer Arm"
   },
   "harden": {
     "gens": {
@@ -8296,7 +9227,8 @@
             "p": "nidoqueen",
             "how": "Egg Level 10"
           }
-        ]
+        ],
+        "pp": 1
       }
     },
     "name": "Harden",
@@ -8573,7 +9505,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Headbutt",
@@ -8598,7 +9531,8 @@
         ],
         "effect": "Inflicts damage on the first turn then traps the opponent, causing them to lose 1/8 of their maximum HP after each turn, for 3-5 turns. While the attack is active neither Pokémon's move against the other can miss.",
         "flavor": "The user wraps its arms around the target's head and squeezes, trapping it for three to five turns.",
-        "contact": true
+        "contact": true,
+        "pp": 20
       }
     },
     "name": "Headlock",
@@ -8622,6 +9556,23 @@
     },
     "name": "Heal Bell",
     "debut": 2
+  },
+  "heal-order": {
+    "gens": {
+      "4": {
+        "type": "Bug",
+        "category": "Status",
+        "target": "user",
+        "mech": {
+          "heal": 25
+        },
+        "effect": "Heals the user by 25%, 50%, or 75% of its max HP depending on how many non-fainted Combee or Vespigard are in the user's party. 25% for one, 50% for two, and 75% for three.",
+        "flavor": "The user calls out its underlings to heal it. The user regains up to three-quarters of its max HP.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Heal Order"
   },
   "heat-wave": {
     "gens": {
@@ -8661,7 +9612,8 @@
             "p": "charizard",
             "how": "Egg Level 44"
           }
-        ]
+        ],
+        "pp": 60
       }
     },
     "name": "Heat Wave",
@@ -8710,7 +9662,8 @@
               "k": "targetStatus"
             }
           }
-        }
+        },
+        "pp": 50
       }
     },
     "name": "Hex",
@@ -8730,7 +9683,6 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
-        "category": "Variable",
         "learners": [
           {
             "p": "bulbasaur",
@@ -8744,7 +9696,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 30
+      },
+      "4": {
+        "category": "Variable"
       }
     },
     "name": "Hidden Power",
@@ -8764,6 +9720,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Bug-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8784,6 +9743,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Dark-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8804,6 +9766,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Dragon-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8824,6 +9789,10 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Electric-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "category": "Special",
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8860,6 +9829,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Fighting-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8880,6 +9852,10 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Fire-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "category": "Special",
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8900,6 +9876,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Flying-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8920,6 +9899,10 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Ghost-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "category": "Special",
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8940,6 +9923,10 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Grass-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "category": "Special",
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8960,6 +9947,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Ground-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -8980,6 +9970,10 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Ice-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "category": "Special",
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -9000,6 +9994,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Poison-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -9020,6 +10017,10 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Psychic-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "category": "Special",
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -9040,6 +10041,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Rock-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -9060,6 +10064,9 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Steel-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -9080,6 +10087,10 @@
         "effect": "Deals damage with no additional effect. Type varies for every Pokémon. The type can be chosen through a minigame. Water-type variant of Hidden Power.",
         "flavor": "An attack that varies in type depending on the user.",
         "contact": false,
+        "category": "Special",
+        "pp": 30
+      },
+      "4": {
         "category": "Variable"
       }
     },
@@ -9110,11 +10121,26 @@
           "Kicking"
         ],
         "flavor": "A strong jumping knee kick. If it misses, the user is hurt.",
-        "contact": true
+        "contact": true,
+        "pp": 90
       }
     },
     "name": "High Jump Kick",
     "debut": 1
+  },
+  "hone-claws": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Status",
+        "target": "user",
+        "effect": "Raises the power of contact moves by 50% after each use. Maxes out at 6 uses.",
+        "flavor": "The user sharpens its claws to raise the damage of moves that make contact.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Hone Claws"
   },
   "horn-attack": {
     "gens": {
@@ -9219,7 +10245,8 @@
             "p": "nidoqueen",
             "how": "Level 10"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Horn Attack",
@@ -9293,6 +10320,12 @@
             "p": "nidoqueen",
             "how": "Level 60"
           }
+        ],
+        "pp": 250
+      },
+      "4": {
+        "tags": [
+          "Drill"
         ]
       }
     },
@@ -9347,7 +10380,14 @@
             "p": "blastoise",
             "how": "Tutor"
           }
-        ]
+        ],
+        "tags": [
+          "Ballistic"
+        ],
+        "pp": 200
+      },
+      "4": {
+        "category": "Variable"
       }
     },
     "name": "Hydro Cannon",
@@ -9530,7 +10570,8 @@
             "p": "blastoise",
             "how": "Level 39"
           }
-        ]
+        ],
+        "pp": 90
       }
     },
     "name": "Hydro Pump",
@@ -9655,7 +10696,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 150
       },
       "4": {
         "category": "Variable"
@@ -9779,18 +10821,23 @@
             "how": "Level 19"
           },
           {
+            "p": "nidoran-f",
+            "how": "Level 22"
+          },
+          {
             "p": "nidorina",
-            "how": "Level 32"
+            "how": "Level 28"
           },
           {
             "p": "nidoqueen",
-            "how": "Level 35"
+            "how": "Level 30"
           },
           {
-            "p": "nidoran-f",
+            "p": "nidoran-m",
             "how": "Level 25"
           }
-        ]
+        ],
+        "pp": 40
       },
       "4": {
         "inflicts": [
@@ -9858,7 +10905,11 @@
             "p": "wigglytuff",
             "how": "Level 33"
           }
-        ]
+        ],
+        "pp": 45
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Hyper Voice",
@@ -10080,7 +11131,8 @@
             "p": "nidoran-f",
             "how": "TM13"
           }
-        ]
+        ],
+        "pp": 55
       }
     },
     "name": "Ice Beam",
@@ -10165,7 +11217,11 @@
             "p": "nidorina",
             "how": "Egg Level 13"
           }
-        ]
+        ],
+        "pp": 30
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Ice Fang",
@@ -10242,7 +11298,11 @@
             "p": "nidoqueen",
             "how": "Egg Level 25"
           }
-        ]
+        ],
+        "pp": 40
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Ice Punch",
@@ -10276,7 +11336,11 @@
         ],
         "effect": "Deals damage and has a 20% chance to lower the target's Defense by one stage along with a 10% chance to inflict frostbite on the target.",
         "flavor": "The target is bitten with frozen tusks, It may also inflict frostbite or lower the target's Defense stat.",
-        "contact": true
+        "contact": true,
+        "pp": 50
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Ice Tusks",
@@ -10298,7 +11362,11 @@
         },
         "effect": "Hits the target 3-5 times.",
         "flavor": "Sharp icicles are fired at the target. It strikes three to five times.",
-        "contact": false
+        "contact": false,
+        "pp": 30
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Icicle Spear",
@@ -10326,7 +11394,6 @@
         "tags": [
           "Wind"
         ],
-        "effect": "Deals damage and lowers the target's Speed by one stage.",
         "flavor": "A chilling wind is used to attack. It also lowers the Speed stat.",
         "contact": false,
         "learners": [
@@ -10354,7 +11421,8 @@
             "p": "fearow",
             "how": "Egg Level 22"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Icy Wind",
@@ -10377,6 +11445,28 @@
     "name": "Imprison",
     "debut": 3
   },
+  "incinerate": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Special",
+        "power": 40,
+        "accuracy": 80,
+        "target": "single",
+        "mech": {
+          "powerUp": {
+            "mult": 2,
+            "when": "the target has an item"
+          }
+        },
+        "effect": "Deals damage and removes the target's held item for the rest of the battle. Damage doubles if the target is holding an item.",
+        "flavor": "Burns up the target's held item to prevent its use during the battle.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Incinerate"
+  },
   "inferno": {
     "gens": {
       "3": {
@@ -10384,7 +11474,7 @@
         "category": "Special",
         "power": 140,
         "accuracy": 50,
-        "target": "foes",
+        "target": "single",
         "inflicts": [
           {
             "e": "burn",
@@ -10393,11 +11483,37 @@
         ],
         "effect": "Deals damage and burns the target.",
         "flavor": "An intense razing fire engulfs the target to inflict damage and burn.",
-        "contact": false
+        "contact": false,
+        "pp": 120
       }
     },
     "name": "Inferno",
     "debut": 3
+  },
+  "infestation": {
+    "gens": {
+      "4": {
+        "type": "Bug",
+        "category": "Physical",
+        "power": 30,
+        "accuracy": 100,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "trapped",
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Trapping"
+        ],
+        "effect": "Inflicts damage on the first turn then traps the opponent, causing them to lose 1/8 of their maximum HP after each turn, for 3-5 turns.",
+        "flavor": "The target is infested and attacked for four to five turns. The target can’t flee during this time.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Infestation"
   },
   "ingrain": {
     "gens": {
@@ -10525,9 +11641,10 @@
           },
           {
             "p": "nidoqueen",
-            "how": "Egg Level 35"
+            "how": "Egg Level 30"
           }
-        ]
+        ],
+        "pp": 45
       }
     },
     "name": "Iron Jaws",
@@ -10607,7 +11724,8 @@
             "p": "nidorina",
             "how": "Egg Level 36"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Iron Tail",
@@ -10633,6 +11751,9 @@
           }
         ],
         "contact": true
+      },
+      "3": {
+        "pp": 5
       }
     },
     "name": "Jab",
@@ -10662,7 +11783,8 @@
           "Kicking"
         ],
         "flavor": "The user jumps up high, then kicks. If it misses, the user hurts itself.",
-        "contact": true
+        "contact": true,
+        "pp": 60
       }
     },
     "name": "Jump Kick",
@@ -10710,11 +11832,26 @@
       "3": {
         "effect": "Deals damage and has an increased critical hit ratio (1/4).",
         "flavor": "The target is attacked with a sharp chop. It has a high critical-hit ratio.",
-        "contact": true
+        "contact": true,
+        "pp": 20
       }
     },
     "name": "Karate Chop",
     "debut": 1
+  },
+  "kindle": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Status",
+        "target": "allies",
+        "effect": "Doubles the damage of next turn's Fire-type moves for the user's party.",
+        "contact": false,
+        "flavor": "The user kindles flame to boost any Fire-type moves the user party uses next."
+      }
+    },
+    "debut": 4,
+    "name": "Kindle"
   },
   "kinesis": {
     "gens": {
@@ -10745,7 +11882,7 @@
       "3": {
         "flavor": "The user attacks the target by bending them like a spoon. This attack does physical damage.",
         "contact": false,
-        "effect": "Inflicts damage based on the target's Defense, not Special Defense."
+        "pp": 35
       }
     },
     "name": "Kinesis",
@@ -10763,16 +11900,40 @@
         "flavor": "Knocks off the target's held item to prevent its use during the battle.",
         "contact": true,
         "mech": {
-          "item": true,
           "powerUp": {
             "mult": 2,
             "when": "the target is holding an item"
-          }
-        }
+          },
+          "item": true
+        },
+        "pp": 30
       }
     },
     "name": "Knock Off",
     "debut": 3
+  },
+  "lava-plume": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Special",
+        "power": 80,
+        "accuracy": 100,
+        "target": "others",
+        "inflicts": [
+          {
+            "e": "burn",
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "effect": "Deals damage and has a 30% chance of burning the target.",
+        "flavor": "An inferno of scarlet flames washes over all Pokémon in battle. It may also inflict burns.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Lava Plume"
   },
   "leaf-blade": {
     "gens": {
@@ -10790,7 +11951,8 @@
         ],
         "effect": "Deals damage and has an increased critical hit ratio.",
         "flavor": "The target is slashed with a sharp leaf. It has a high critical-hit ratio.",
-        "contact": true
+        "contact": true,
+        "pp": 55
       },
       "4": {
         "category": "Physical"
@@ -10878,7 +12040,8 @@
             "p": "beedrill",
             "how": "Egg Level 26"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Leech Life",
@@ -11299,8 +12462,14 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "nidoran-m",
+            "how": "Level 1"
           }
-        ]
+        ],
+        "pp": 1,
+        "target": "foes"
       }
     },
     "name": "Leer",
@@ -11462,7 +12631,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 25
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Lick",
@@ -11706,7 +12879,8 @@
         "contact": true,
         "mech": {
           "powerBy": "weight"
-        }
+        },
+        "pp": 30
       }
     },
     "name": "Low Kick",
@@ -11733,7 +12907,8 @@
         ],
         "effect": "Deals damage and has a 50% chance of lowering the target's Special Defense by one stage.",
         "flavor": "A burst of light injures the target. It may also lower the target's Special Defense stat.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Luster Purge",
@@ -11755,7 +12930,8 @@
           "Punching"
         ],
         "flavor": "A punch thrown at blinding speed. It is certain to strike first.",
-        "contact": true
+        "contact": true,
+        "pp": 25
       }
     },
     "name": "Mach Punch",
@@ -11781,7 +12957,6 @@
         "type": "Grass",
         "category": "Special",
         "power": 60,
-        "accuracy": 100,
         "target": "single",
         "mech": {
           "neverMiss": true
@@ -11814,11 +12989,50 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "name": "Magical Leaf",
     "debut": 3
+  },
+  "magma-storm": {
+    "gens": {
+      "4": {
+        "type": "Fire",
+        "category": "Special",
+        "power": 65,
+        "accuracy": 75,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "trapped",
+            "chance": 100,
+            "who": "target"
+          }
+        ],
+        "effect": "Inflicts damage on the first turn the traps the opponent, causing them to lose 1/8 of their maximum HP after each turn, for 3-5 turns. Initial damage doubles and trapping damage becomes 1/4 if used in Fiery Terrain. It also cannot miss and hits both targets.",
+        "flavor": "The foe becomes trapped within a maelstrom of fire that rages for three to five turns. Gets stronger if used in Fiery Terrain.",
+        "contact": false,
+        "mech": {
+          "powerUp": {
+            "mult": 2,
+            "when": "in Fiery Terrain",
+            "if": {
+              "k": "field",
+              "ids": [
+                "fiery-terrain"
+              ]
+            }
+          }
+        },
+        "tags": [
+          "Trapping"
+        ]
+      }
+    },
+    "debut": 4,
+    "name": "Magma Storm"
   },
   "magnet-bomb": {
     "gens": {
@@ -11826,7 +13040,6 @@
         "type": "Steel",
         "category": "Physical",
         "power": 60,
-        "accuracy": 100,
         "target": "single",
         "mech": {
           "neverMiss": true
@@ -11836,7 +13049,8 @@
         ],
         "effect": "Deals damage and never misses.",
         "flavor": "The user launches a steel bomb that will not miss.",
-        "contact": false
+        "contact": false,
+        "pp": 25
       }
     },
     "name": "Magnet Bomb",
@@ -11857,7 +13071,8 @@
       "3": {
         "target": "others",
         "flavor": "A ground-shaking attack against all standing Pokémon. The power is equal to the user's level.",
-        "contact": false
+        "contact": false,
+        "pp": 50
       }
     },
     "name": "Magnitude",
@@ -12028,7 +13243,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 40
       }
     },
     "name": "Mega Drain",
@@ -12055,7 +13271,8 @@
           "Kicking"
         ],
         "flavor": "The target is attacked by a kick fired with muscle-packed power.",
-        "contact": true
+        "contact": true,
+        "pp": 45
       }
     },
     "name": "Mega Kick",
@@ -12192,7 +13409,8 @@
             "p": "nidoqueen",
             "how": "Egg Level 25"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "name": "Mega Punch",
@@ -12236,7 +13454,8 @@
             "p": "nidorina",
             "how": "Level 40"
           }
-        ]
+        ],
+        "pp": 90
       }
     },
     "name": "Megahorn",
@@ -12324,7 +13543,8 @@
             "p": "nidorina",
             "how": "Egg Level 24"
           }
-        ]
+        ],
+        "pp": 40
       },
       "4": {
         "tags": [
@@ -12384,7 +13604,8 @@
         ],
         "effect": "Deals damage and has a 20% chance to raise the user's Attack by one stage.",
         "flavor": "The target is hit with a hard, fast punch. It may also raise the user’s Attack stat.",
-        "contact": true
+        "contact": true,
+        "pp": 50
       }
     },
     "name": "Meteor Mash",
@@ -12677,7 +13898,7 @@
       "3": {
         "flavor": "Counters the target's special attack at double the power.",
         "contact": false,
-        "priority": -5
+        "pp": 50
       }
     },
     "name": "Mirror Coat",
@@ -12777,11 +13998,42 @@
         ],
         "effect": "Deals damage and has a 50% chance to lower the target's Special Attack by one stage.",
         "flavor": "A flurry of down hits the target. It may also lower the target's Special Attack stat.",
-        "contact": false
+        "contact": false,
+        "tags": [
+          "Ballistic"
+        ],
+        "pp": 100
       }
     },
     "name": "Mist Ball",
     "debut": 3
+  },
+  "moonblast": {
+    "gens": {
+      "4": {
+        "type": "Fairy",
+        "category": "Special",
+        "power": 90,
+        "accuracy": 100,
+        "target": "single",
+        "statChanges": [
+          {
+            "stat": "spa",
+            "stages": -1,
+            "chance": 20,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Ballistic"
+        ],
+        "effect": "Deals damage and has a 20% chance to lower the target's Special Attack by one stage. Power increases an additional 50% in Full Moon and decreases by 50% in Harsh Sunlight.",
+        "flavor": "The user channels of the power of the moon to attack the target. This may also lower the target's Special Attack stat.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Moonblast"
   },
   "moonlight": {
     "gens": {
@@ -12793,6 +14045,9 @@
       },
       "3": {
         "flavor": "Restores the user’s HP. The amount of HP regained varies with the weather."
+      },
+      "4": {
+        "type": "Fairy"
       }
     },
     "name": "Moonlight",
@@ -12834,11 +14089,6 @@
     },
     "name": "Morning Sun",
     "debut": 2
-  },
-  "mud": {
-    "name": "Mud",
-    "debut": 3,
-    "gens": {}
   },
   "mud-shot": {
     "gens": {
@@ -12895,7 +14145,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 25
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Mud Shot",
@@ -12958,7 +14212,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 5
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Mud-Slap",
@@ -13034,7 +14292,8 @@
         ],
         "effect": "Deals damage and has a 20% chance to lower the target's Speed by one stage. Also reduces the power of Electric-type moves used by the target by 50% for five turns.",
         "flavor": "The user attacks with muddy water. Any Electric-type move the target uses after is weakened. It may also lower the target's Speed stat.",
-        "contact": false
+        "contact": false,
+        "pp": 55
       }
     },
     "name": "Muddy Water",
@@ -13079,7 +14338,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Nature Power",
@@ -13103,7 +14363,11 @@
         ],
         "effect": "Deals damage and has a 50% chance to lower the target's Defense by one stage.",
         "flavor": "An attack using thorny arms. It may lowers the target's Defense stat.",
-        "contact": true
+        "contact": true,
+        "pp": 35
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Needle Arm",
@@ -13130,11 +14394,35 @@
       "3": {
         "category": "Special",
         "flavor": "An attack with a mirage that inflicts damage matching the user’s level.",
-        "contact": false
+        "contact": false,
+        "pp": 50
       }
     },
     "name": "Night Shade",
     "debut": 1
+  },
+  "night-slash": {
+    "gens": {
+      "3": {
+        "type": "Dark",
+        "category": "Physical",
+        "power": 80,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "crit": 1
+        },
+        "tags": [
+          "Slicing"
+        ],
+        "effect": "Deals damage and has an increased critical hit ratio.",
+        "contact": true,
+        "pp": 40,
+        "flavor": "The target is viciously slashed with claws, etc. It has a high critical-hit ratio."
+      }
+    },
+    "debut": 3,
+    "name": "Night Slash"
   },
   "nightmare": {
     "gens": {
@@ -13153,7 +14441,8 @@
         "category": "Special",
         "effect": "Only works on a sleeping target. Deals damage and causes the target to lose 1/8 of its max HP after each turn. The \"status condition\" is cured when the Pokémon wakes up or is removed from battle. This move never misses on a sleeping target.",
         "flavor": "A sleeping target is shown a nightmare that inflicts damage.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Nightmare",
@@ -13180,7 +14469,8 @@
       "3": {
         "accuracy": 100,
         "flavor": "Ink is blasted in the target's face or eyes to damage and lower accuracy.",
-        "contact": false
+        "contact": false,
+        "pp": 45
       }
     },
     "name": "Octazooka",
@@ -13190,8 +14480,8 @@
     "gens": {
       "1": {
         "type": "Dragon",
-        "category": "Special",
-        "power": 120,
+        "category": "Physical",
+        "power": 130,
         "accuracy": 100,
         "target": "single",
         "effect": "The user attacks for 2-3 turns, during which it cannot switch out, and then becomes confused.",
@@ -13224,7 +14514,6 @@
         }
       },
       "3": {
-        "category": "Physical",
         "contact": true,
         "flavor": "The user rampages about for two to three turns, then becomes confused.",
         "learners": [
@@ -13264,7 +14553,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 100
       },
       "4": {
         "category": "Physical",
@@ -13305,11 +14595,45 @@
             "p": "charizard",
             "how": "Egg Level 49"
           }
-        ]
+        ],
+        "pp": 110
       }
     },
     "name": "Overheat",
     "debut": 3
+  },
+  "paddlewheel": {
+    "gens": {
+      "5": {
+        "type": "Water",
+        "category": "Physical",
+        "power": 40,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "hits": [
+            2,
+            2
+          ]
+        },
+        "inflicts": [
+          {
+            "e": "burn",
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "learners": [
+          {
+            "p": "brawlard",
+            "how": "Evolution"
+          }
+        ],
+        "contact": true
+      }
+    },
+    "debut": 5,
+    "name": "Paddlewheel"
   },
   "pain-split": {
     "gens": {
@@ -13473,6 +14797,21 @@
     "name": "Pay Day",
     "debut": 1
   },
+  "payback": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Physical",
+        "accuracy": 100,
+        "target": "single",
+        "effect": "Deals 1.5x the damage dealt by the foe's last attack.",
+        "flavor": "The user retaliates with much greater force against the opponent that last inflicted damage on it.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Payback"
+  },
   "peck": {
     "gens": {
       "1": {
@@ -13520,8 +14859,13 @@
           {
             "p": "fearow",
             "how": "Level 1"
+          },
+          {
+            "p": "nidoran-m",
+            "how": "Level 1"
           }
-        ]
+        ],
+        "pp": 1
       },
       "4": {
         "type": "Flying"
@@ -13627,7 +14971,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Petal Dance",
@@ -13710,11 +15055,77 @@
             "p": "beedrill",
             "how": "Level 14"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Pin Missile",
     "debut": 1
+  },
+  "plasma-cannon": {
+    "gens": {
+      "5": {
+        "type": "Electric",
+        "category": "Variable",
+        "power": 130,
+        "accuracy": 100,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "burn",
+            "chance": 15,
+            "who": "target"
+          },
+          {
+            "e": "paralysis",
+            "chance": 15,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Ballistic"
+        ],
+        "contact": false,
+        "mech": {
+          "powerUp": {
+            "mult": 1.5,
+            "when": "in Plasma Terrain",
+            "if": {
+              "k": "field",
+              "ids": [
+                "plasma-terrain"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "debut": 5,
+    "name": "Plasma Cannon"
+  },
+  "play-rough": {
+    "gens": {
+      "4": {
+        "type": "Fairy",
+        "category": "Physical",
+        "power": 80,
+        "accuracy": 100,
+        "target": "single",
+        "statChanges": [
+          {
+            "stat": "atk",
+            "stages": -1,
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "effect": "Deals damage and has a 30% chance to lower the target's Attack by one stage.",
+        "flavor": "The user plays rough with the target and attacks it. This may also lower the target’s Attack stat.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Play Rough"
   },
   "poison-fang": {
     "gens": {
@@ -13782,8 +15193,13 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "nidoran-m",
+            "how": "Level 16"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Poison Fang",
@@ -14105,7 +15521,8 @@
             "p": "beedrill",
             "how": "Level 1"
           }
-        ]
+        ],
+        "pp": 5
       }
     },
     "name": "Poison Sting",
@@ -14149,7 +15566,8 @@
             "p": "nidorina",
             "how": "Egg Level 36"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Poison Tail",
@@ -14171,6 +15589,10 @@
           }
         ],
         "contact": false
+      },
+      "3": {
+        "category": "Special",
+        "pp": 90
       }
     },
     "name": "Poltergeist",
@@ -14280,7 +15702,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 1
       }
     },
     "name": "Pound",
@@ -14316,7 +15739,8 @@
           "Wind"
         ],
         "flavor": "Blasts the target with a snowy gust. It may cause frostbite.",
-        "contact": false
+        "contact": false,
+        "pp": 10
       }
     },
     "name": "Powder Snow",
@@ -14349,7 +15773,8 @@
             "p": "raichu",
             "how": "Level 56"
           }
-        ]
+        ],
+        "pp": 110
       }
     },
     "name": "Power Surge",
@@ -14371,7 +15796,8 @@
         "target": "others",
         "effect": "Targets a completely random opponent. Either deals damage or heals. The damage and healing can either be 50 HP, 100 HP, or 150 HP, 25%, 50%, or 75%.",
         "flavor": "A random foe is given a booby-trapped gift. It restores HP sometimes, however.",
-        "contact": false
+        "contact": false,
+        "pp": 5
       }
     },
     "name": "Present",
@@ -14429,7 +15855,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Protect",
@@ -14509,7 +15936,8 @@
             "p": "butterfree",
             "how": "Level 26"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "name": "Psybeam",
@@ -14542,11 +15970,6 @@
     },
     "name": "Psych Up",
     "debut": 2
-  },
-  "psychc-up": {
-    "name": "Psychc Up",
-    "debut": 3,
-    "gens": {}
   },
   "psychic": {
     "gens": {
@@ -14666,7 +16089,8 @@
             "p": "butterfree",
             "how": "TM29"
           }
-        ]
+        ],
+        "pp": 55
       }
     },
     "name": "Psychic",
@@ -14689,7 +16113,8 @@
         ],
         "effect": "Deals damage but lowers the user's Special Attack by two stages.",
         "flavor": "An intense attack that also sharply reduces the user’s Special Attack stat.",
-        "contact": false
+        "contact": false,
+        "pp": 110
       }
     },
     "name": "Psycho Boost",
@@ -14708,7 +16133,8 @@
         "contact": false,
         "mech": {
           "otherDef": true
-        }
+        },
+        "pp": 110
       }
     },
     "name": "Psystrike",
@@ -14746,7 +16172,8 @@
       },
       "3": {
         "flavor": "The target is attacked with an odd, hot energy wave that does damage matching the user’s level.",
-        "contact": false
+        "contact": false,
+        "pp": 50
       }
     },
     "name": "Psywave",
@@ -14801,7 +16228,8 @@
             "p": "fearow",
             "how": "Egg Level 10"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "name": "Pursuit",
@@ -15024,7 +16452,8 @@
             "p": "raichu",
             "how": "Level 17"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Quick Attack",
@@ -15139,10 +16568,6 @@
         "contact": true,
         "learners": [
           {
-            "p": "nidoran-m",
-            "how": "Level 19"
-          },
-          {
             "p": "nidoking",
             "how": "Level 16"
           },
@@ -15234,7 +16659,8 @@
             "p": "nidorina",
             "how": "Egg Level 28"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Rage",
@@ -15273,7 +16699,8 @@
             "p": "blastoise",
             "how": "Egg Level 35"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Rain Dance",
@@ -15307,7 +16734,8 @@
         ],
         "flavor": "The target is hit with a flurry of punches that strike six to ten times in a row.",
         "contact": true,
-        "name": "Rapid Punches"
+        "name": "Rapid Punches",
+        "pp": 50
       }
     },
     "name": "Rapid Punch",
@@ -15342,7 +16770,8 @@
             "p": "blastoise",
             "how": "Level 10"
           }
-        ]
+        ],
+        "pp": 10
       }
     },
     "name": "Rapid Spin",
@@ -15418,7 +16847,9 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 25,
+        "target": "foes"
       },
       "4": {
         "category": "Physical"
@@ -15499,7 +16930,9 @@
             "p": "fearow",
             "how": "Level 25"
           }
-        ]
+        ],
+        "pp": 20,
+        "target": "foes"
       }
     },
     "name": "Razor Wind",
@@ -15615,7 +17048,8 @@
             "p": "wartortle",
             "how": "Egg Level 47"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Recover",
@@ -15803,7 +17237,6 @@
         "target": "user"
       },
       "3": {
-        "effect": "Sleeps for 2 turns but is healed completely.",
         "flavor": "The user sleeps for two turns to fully restore HP and heal any status problems.",
         "contact": false,
         "learners": [
@@ -15855,7 +17288,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Rest",
@@ -15874,7 +17308,8 @@
         "mech": {
           "strikeBack": true
         },
-        "accuracy": 100
+        "accuracy": 100,
+        "pp": 50
       }
     },
     "debut": 3,
@@ -15908,7 +17343,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Return",
@@ -15960,7 +17396,8 @@
             "p": "nidoqueen",
             "how": "Egg Level 30"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "debut": 3,
@@ -15980,11 +17417,26 @@
       },
       "3": {
         "flavor": "An all-out attack that becomes more powerful the less HP the user has.",
-        "contact": true
+        "contact": true,
+        "pp": 50
       }
     },
     "name": "Reversal",
     "debut": 2
+  },
+  "revival-blessing": {
+    "gens": {
+      "4": {
+        "type": "Fairy",
+        "category": "Status",
+        "target": "user",
+        "effect": "Revives a fainted party Pokémon to half HP.",
+        "flavor": "The user bestows a blessing, reviving a party Pokémon that has fainted and restoring half that Pokémon’s max HP.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Revival Blessing"
   },
   "roar": {
     "gens": {
@@ -16056,7 +17508,8 @@
       "3": {
         "target": "foes",
         "flavor": "Large boulders are hurled at the target. It may make the target flinch.",
-        "contact": false
+        "contact": false,
+        "pp": 50
       },
       "4": {
         "inflicts": [
@@ -16091,8 +17544,10 @@
         "outside": "Breaks cracked rocks that block the path. A wild Pokémon or an item may turn up."
       },
       "3": {
-        "flavor": "An attack that may also cut the target's Defense. It can also smash cracked boulders.",
-        "contact": true
+        "flavor": "An attack that smashes cracked boulders. It also lowers the target's Defense stat.",
+        "contact": true,
+        "pp": 25,
+        "effect": "Deals damage and lowers the target's Defense by one stage."
       }
     },
     "name": "Rock Smash",
@@ -16136,7 +17591,8 @@
       },
       "3": {
         "flavor": "A small rock is hurled at the target.",
-        "contact": false
+        "contact": false,
+        "pp": 5
       }
     },
     "name": "Rock Throw",
@@ -16167,7 +17623,8 @@
       },
       "3": {
         "flavor": "Boulders are hurled at the target. It also lowers the target's Speed stat.",
-        "contact": false
+        "contact": false,
+        "pp": 25
       }
     },
     "name": "Rock Tomb",
@@ -16208,7 +17665,8 @@
           "Kicking"
         ],
         "flavor": "A quick kick from a rolling spin. Frees the user from Bind, Wrap, Leech Seed, and Spikes.",
-        "contact": true
+        "contact": true,
+        "pp": 25
       }
     },
     "name": "Rolling Kick",
@@ -16248,7 +17706,8 @@
             "p": "wigglytuff",
             "how": "Level 17"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Rollout",
@@ -16272,9 +17731,9 @@
         "effect": "Deals damage and has a 50% chance to burn the target."
       },
       "3": {
-        "effect": "Deals damage and has a 50% chance to burn the target.",
         "flavor": "A mystical and powerful fire attack that may inflict a burn.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Sacred Fire",
@@ -16431,7 +17890,11 @@
               ]
             }
           }
-        }
+        },
+        "pp": 30
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "debut": 3,
@@ -16451,7 +17914,8 @@
         ],
         "effect": "Causes a Sandstorm that lasts for five turns.",
         "flavor": "Causes a five-turn sandstorm that damages all types except Rock, Ground, and Steel.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "debut": 3,
@@ -16471,7 +17935,8 @@
         ],
         "effect": "Causes a Sandy Terrain that lasts for five turns.",
         "flavor": "The terrain becomes sandy for five turns, powering up Ground-type moves.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "debut": 3,
@@ -16719,7 +18184,8 @@
             "p": "nidoqueen",
             "how": "Level 1"
           }
-        ]
+        ],
+        "pp": 1
       }
     },
     "name": "Scratch",
@@ -17037,7 +18503,8 @@
         },
         "effect": "Deals damage and inflicts more damage the heavier the target is.",
         "flavor": "A gravity-fed throw that inflicts more damage on heavier targets.",
-        "contact": true
+        "contact": true,
+        "pp": 50
       }
     },
     "name": "Seismic Toss",
@@ -17165,7 +18632,9 @@
             "p": "wigglytuff",
             "how": "Level 57"
           }
-        ]
+        ],
+        "pp": 200,
+        "target": "others"
       }
     },
     "name": "Self-Destruct",
@@ -17195,7 +18664,8 @@
           "Ballistic"
         ],
         "flavor": "A shadowy blob is hurled at the foe. May also lower the foe’s Special Defense.",
-        "contact": false
+        "contact": false,
+        "pp": 55
       }
     },
     "name": "Shadow Ball",
@@ -17207,7 +18677,6 @@
         "type": "Ghost",
         "category": "Special",
         "power": 60,
-        "accuracy": 100,
         "target": "single",
         "tags": [
           "Punching"
@@ -17217,7 +18686,11 @@
         "contact": true,
         "mech": {
           "neverMiss": true
-        }
+        },
+        "pp": 30
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "debut": 3,
@@ -17270,10 +18743,6 @@
         "flavor": "Reduces the polygon count and makes any Pokémon that attacks it take damage.",
         "learners": [
           {
-            "p": "nidoran-m",
-            "how": "Level 13"
-          },
-          {
             "p": "nidoking",
             "how": "Level 13"
           },
@@ -17299,7 +18768,8 @@
         },
         "flavor": "The target is attacked with ultimate cold that causes fainting if it hits.",
         "contact": false,
-        "effect": "Always makes the target faint. Accuracy increases if the user is a higher level than the target."
+        "effect": "Always makes the target faint. Accuracy increases if the user is a higher level than the target.",
+        "pp": 250
       }
     },
     "debut": 3,
@@ -17311,7 +18781,6 @@
         "type": "Electric",
         "category": "Special",
         "power": 60,
-        "accuracy": 100,
         "target": "single",
         "mech": {
           "neverMiss": true
@@ -17332,7 +18801,8 @@
             "p": "raichu",
             "how": "Egg Level 17"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "debut": 3,
@@ -17365,7 +18835,11 @@
             "p": "butterfree",
             "how": "Level 30"
           }
-        ]
+        ],
+        "pp": 25
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "debut": 3,
@@ -17422,7 +18896,11 @@
             "p": "butterfree",
             "how": "Level 42"
           }
-        ]
+        ],
+        "pp": 30
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "debut": 3,
@@ -17624,7 +19102,8 @@
             "p": "blastoise",
             "how": "Level 49"
           }
-        ]
+        ],
+        "pp": 110
       }
     },
     "name": "Skull Bash",
@@ -17698,7 +19177,8 @@
             "p": "pidgeot",
             "how": "Level 57"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Sky Attack",
@@ -17730,7 +19210,8 @@
             "p": "pidgeot",
             "how": "Level 28"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "debut": 3,
@@ -18024,7 +19505,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 45
       }
     },
     "name": "Slam",
@@ -18204,7 +19686,8 @@
             "p": "nidorina",
             "how": "Level 24"
           }
-        ]
+        ],
+        "pp": 35
       }
     },
     "name": "Slash",
@@ -18552,7 +20035,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 25
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Sludge",
@@ -18720,7 +20207,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 50
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Sludge Bomb",
@@ -18770,6 +20261,12 @@
           }
         ],
         "contact": false
+      },
+      "3": {
+        "pp": 5
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Smog",
@@ -18896,7 +20393,8 @@
             "p": "arbok",
             "how": "Egg Level 45"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "debut": 3,
@@ -18949,7 +20447,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 50
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Snore",
@@ -18989,7 +20491,8 @@
             "p": "blastoise",
             "how": "Egg Level 10"
           }
-        ]
+        ],
+        "pp": 25
       },
       "4": {
         "category": "Physical"
@@ -19014,7 +20517,8 @@
       },
       "3": {
         "flavor": "A snowstorm rages for five turns, powering up Ice-type moves.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Snowstorm",
@@ -19106,7 +20610,12 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "tags": [
+          "Beam",
+          "Light"
+        ],
+        "pp": 110
       }
     },
     "name": "Solar Beam",
@@ -19166,7 +20675,11 @@
             "p": "charizard",
             "how": "Egg Level 39"
           }
-        ]
+        ],
+        "pp": 50
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Sonic Boom",
@@ -19231,7 +20744,11 @@
             "p": "magnemite",
             "how": "Level 16"
           }
-        ]
+        ],
+        "pp": 30
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Spark",
@@ -19350,7 +20867,8 @@
             "p": "nidorina",
             "how": "Egg Level 16"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "name": "Spike Cannon",
@@ -19394,6 +20912,32 @@
     "name": "Spikes",
     "debut": 2
   },
+  "spirit-burst": {
+    "gens": {
+      "4": {
+        "type": "Fighting",
+        "category": "Special",
+        "power": 130,
+        "accuracy": 100,
+        "target": "single",
+        "statChanges": [
+          {
+            "stat": "spa",
+            "stages": -2,
+            "who": "user"
+          }
+        ],
+        "tags": [
+          "Ballistic"
+        ],
+        "effect": "The user will \"gather energy\" on the first turn. On the second turn, Spirit Burst deals damage. If the user currently has the \"Focus Energy\" effect active, Spirit Burst will complete in one turn.",
+        "flavor": "The user gathers its energy to blast the target.",
+        "contact": false
+      }
+    },
+    "debut": 4,
+    "name": "Spirit Burst"
+  },
   "spit-up": {
     "gens": {
       "3": {
@@ -19424,7 +20968,11 @@
             "p": "wigglytuff",
             "how": "Level 21"
           }
-        ]
+        ],
+        "pp": 50
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "debut": 3,
@@ -19511,11 +21059,28 @@
           "Kicking"
         ],
         "flavor": "A sudden kick that may make the target flinch.",
-        "contact": true
+        "contact": true,
+        "pp": 50
       }
     },
     "name": "Spring Kick",
     "debut": 1
+  },
+  "star-shower": {
+    "gens": {
+      "4": {
+        "type": "Fairy",
+        "category": "Special",
+        "power": 120,
+        "accuracy": 70,
+        "target": "single",
+        "effect": "Deals damage with no additional effect. Never misses in Full Moon. Accuracy is reduced to 50% in Harsh Sunlight.",
+        "contact": false,
+        "flavor": "The user summons a barrage of stars to attack the target."
+      }
+    },
+    "debut": 4,
+    "name": "Star Shower"
   },
   "steel-wing": {
     "gens": {
@@ -19555,7 +21120,8 @@
             "p": "fearow",
             "how": "Egg Level 13"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Steel Wing",
@@ -19661,7 +21227,6 @@
         "tags": [
           "Kicking"
         ],
-        "effect": "Deals damage and has a 30% chance of causing the target to flinch. Deals double damage to a target that has used Minimize.",
         "flavor": "Stomps on the target. It may make the target flinch.",
         "contact": true,
         "learners": [
@@ -19697,7 +21262,8 @@
             "p": "ivysaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Stomp",
@@ -19734,9 +21300,10 @@
           },
           {
             "p": "nidoqueen",
-            "how": "Egg Level 35"
+            "how": "Egg Level 30"
           }
-        ]
+        ],
+        "pp": 45
       }
     },
     "name": "Stone Jaws",
@@ -19756,7 +21323,8 @@
       "3": {
         "effect": "Deals damage and ignores all target stat changes.",
         "flavor": "The target is slugged at maximum power ignoring stat changes. Can also be used to move boulders.",
-        "contact": true
+        "contact": true,
+        "pp": 50
       }
     },
     "name": "Strength",
@@ -20036,7 +21604,8 @@
         },
         "effect": "Deals damage, but the user receives 1/3 of the damage it inflicted in recoil.",
         "flavor": "A reckless, full body throw attack that also hurts the user quite a lot.",
-        "contact": true
+        "contact": true,
+        "pp": 90
       }
     },
     "name": "Submission",
@@ -20104,6 +21673,26 @@
     "name": "Substitute",
     "debut": 1
   },
+  "sucker-punch": {
+    "gens": {
+      "4": {
+        "type": "Dark",
+        "category": "Physical",
+        "power": 70,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "preempt": true
+        },
+        "flavor": "This move enables the user to attack first. It fails if the foe is not readying an attack, however.",
+        "contact": true,
+        "priority": 6,
+        "effect": "Deals damage and will always go before the first attack that will hit the user. However, the move only works if the user is attacked that turn. Has +6 priority."
+      }
+    },
+    "debut": 4,
+    "name": "Sucker Punch"
+  },
   "sunny-day": {
     "gens": {
       "2": {
@@ -20126,7 +21715,8 @@
             "p": "charizard",
             "how": "Egg Level 39"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Sunny Day",
@@ -20169,7 +21759,8 @@
             "p": "raticate",
             "how": "Level 31"
           }
-        ]
+        ],
+        "pp": 50
       }
     },
     "name": "Super Fang",
@@ -20198,7 +21789,8 @@
             "p": "nidoqueen",
             "how": "Egg Level 50"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "debut": 3,
@@ -20335,7 +21927,8 @@
               ]
             }
           }
-        }
+        },
+        "pp": 60
       }
     },
     "name": "Surf",
@@ -20441,6 +22034,9 @@
             "how": "Egg Level 9"
           }
         ]
+      },
+      "4": {
+        "type": "Fairy"
       }
     },
     "name": "Sweet Kiss",
@@ -20543,7 +22139,11 @@
       },
       "3": {
         "flavor": "Star-shaped rays that never miss are fired at all targets in battle.",
-        "contact": false
+        "contact": false,
+        "pp": 20
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Swift",
@@ -20580,7 +22180,8 @@
           "Dance"
         ],
         "contact": false,
-        "flavor": "A frenetic dance of fighting. It sharply raises the Attack stat."
+        "flavor": "A frenetic dance of fighting. It sharply raises the Attack stat.",
+        "pp": 50
       },
       "4": {
         "flavor": "A frenetic dance of fighting. It sharply raises the Attack stat."
@@ -20588,11 +22189,6 @@
     },
     "name": "Swords Dance",
     "debut": 1
-  },
-  "syn": {
-    "name": "Syn",
-    "debut": 3,
-    "gens": {}
   },
   "synthesis": {
     "gens": {
@@ -20692,7 +22288,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 1
       }
     },
     "name": "Tackle",
@@ -20790,7 +22387,10 @@
             "p": "nidorina",
             "how": "Egg Level 20"
           }
-        ]
+        ],
+        "power": 20,
+        "accuracy": 100,
+        "pp": 20
       }
     },
     "debut": 3,
@@ -21037,7 +22637,9 @@
             "p": "raichu",
             "how": "Level 1"
           }
-        ]
+        ],
+        "pp": 1,
+        "target": "foes"
       }
     },
     "name": "Tail Whip",
@@ -21410,11 +23012,27 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 45
       }
     },
     "name": "Take Down",
     "debut": 1
+  },
+  "take-heart": {
+    "gens": {
+      "5": {
+        "type": "Psychic",
+        "category": "Special",
+        "power": 140,
+        "accuracy": 100,
+        "target": "single",
+        "effect": "Deals damage. The user loses the Psychic-type afterwards.",
+        "contact": false
+      }
+    },
+    "debut": 5,
+    "name": "Take Heart"
   },
   "taunt": {
     "gens": {
@@ -21544,7 +23162,8 @@
             "p": "arbok",
             "how": "Level 22"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "name": "Thief",
@@ -21642,7 +23261,8 @@
       },
       "3": {
         "flavor": "The user thrashes about for two to three turns, then becomes confused.",
-        "contact": true
+        "contact": true,
+        "pp": 80
       }
     },
     "name": "Thrash",
@@ -21695,7 +23315,6 @@
         "effect": "Deals damage and has a 10% chance of paralyzing the target. Never misses in a Thunderstorm or Heavy Rain. Accuracy reduced to 50% in Harsh Sunlight."
       },
       "3": {
-        "effect": "Deals damage and has a 10% chance of paralyzing the target. Never misses in a Thunderstorm or Heavy Rain. Accuracy reduced to 50% in Harsh Sunlight.",
         "flavor": "A brutal lightning attack that may also leave the target paralyzed.",
         "contact": false,
         "learners": [
@@ -21731,11 +23350,38 @@
             "p": "raichu",
             "how": "Level 51"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Thunder",
     "debut": 1
+  },
+  "thunder-claw": {
+    "gens": {
+      "4": {
+        "type": "Electric",
+        "category": "Physical",
+        "power": 80,
+        "accuracy": 100,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "paralysis",
+            "chance": 30,
+            "who": "target"
+          }
+        ],
+        "tags": [
+          "Slicing"
+        ],
+        "effect": "Deals damage and has a 30% chance to paralyze the target.",
+        "flavor": "The target is attacked with electrified claws. It may also paralyze the target.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "Thunder Claw"
   },
   "thunder-fang": {
     "gens": {
@@ -21828,7 +23474,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 30
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "debut": 3,
@@ -21893,7 +23543,8 @@
             "p": "nidoqueen",
             "how": "Egg Level 25"
           }
-        ]
+        ],
+        "pp": 40
       },
       "4": {
         "category": "Physical"
@@ -21989,11 +23640,35 @@
             "p": "raichu",
             "how": "Level 5"
           }
-        ]
+        ],
+        "pp": 10
       }
     },
     "name": "Thunder Shock",
     "debut": 1
+  },
+  "thunder-tail": {
+    "gens": {
+      "4": {
+        "type": "Electric",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 90,
+        "target": "single",
+        "contact": true,
+        "inflicts": [
+          {
+            "e": "paralysis",
+            "chance": 20,
+            "who": "target"
+          }
+        ],
+        "effect": "Deals damage and has a 20% chance of paralyzing the target.",
+        "flavor": "An attack with an electrified tail. It may paralyze the target."
+      }
+    },
+    "debut": 4,
+    "name": "Thunder Tail"
   },
   "thunder-wave": {
     "gens": {
@@ -22176,7 +23851,8 @@
             "p": "nidoran-f",
             "how": "TM24"
           }
-        ]
+        ],
+        "pp": 55
       }
     },
     "name": "Thunderbolt",
@@ -22208,7 +23884,8 @@
             "p": "raichu",
             "how": "Egg Level 56"
           }
-        ]
+        ],
+        "pp": 100
       }
     },
     "name": "Thunderstorm",
@@ -22340,10 +24017,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "nidoran-m",
-            "how": "Level 31"
-          },
-          {
             "p": "nidoking",
             "how": "Level 40"
           },
@@ -22418,6 +24091,10 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "nidoran-m",
+            "how": "Level 28"
           }
         ]
       }
@@ -22485,7 +24162,8 @@
             "mult": 2,
             "when": "the target is underground from Dig"
           }
-        }
+        },
+        "pp": 25
       }
     },
     "debut": 3,
@@ -22559,7 +24237,11 @@
           }
         ],
         "flavor": "A simultaneous 3-beam attack that may paralyze, burn, or give the target frostbite.",
-        "contact": false
+        "contact": false,
+        "pp": 35
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "name": "Tri Attack",
@@ -22632,7 +24314,8 @@
             "p": "raichu",
             "how": "Egg Level 36"
           }
-        ]
+        ],
+        "pp": 40
       }
     },
     "debut": 3,
@@ -22675,7 +24358,8 @@
             "p": "beedrill",
             "how": "Evolution"
           }
-        ]
+        ],
+        "pp": 30
       }
     },
     "name": "Twineedle",
@@ -22733,11 +24417,33 @@
             "p": "wigglytuff",
             "how": "Egg Level 57"
           }
-        ]
+        ],
+        "pp": 90
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "debut": 3,
     "name": "Uproar"
+  },
+  "vacuum-wave": {
+    "gens": {
+      "4": {
+        "type": "Fighting",
+        "category": "Special",
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "fixed": "level"
+        },
+        "flavor": "An attack of pure vacuum that inflicts damage matching the user's level.",
+        "contact": false,
+        "effect": "Deals damage equal to the user's level."
+      }
+    },
+    "debut": 4,
+    "name": "Vacuum Wave"
   },
   "vice-grip": {
     "gens": {
@@ -22771,7 +24477,8 @@
         ],
         "effect": "Deals damage and has a 50% chance to lower the target's Defense.",
         "flavor": "Huge, impressive pincers grip and squeeze the target. It may also lower the target's Defense.",
-        "contact": true
+        "contact": true,
+        "pp": 30
       }
     },
     "name": "Vice Grip",
@@ -22829,7 +24536,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 10
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "name": "Vine Whip",
@@ -22851,7 +24562,8 @@
       },
       "3": {
         "flavor": "Makes the user attack last. In return, it will not miss.",
-        "contact": true
+        "contact": true,
+        "pp": 25
       }
     },
     "name": "Vital Throw",
@@ -22886,7 +24598,11 @@
             "p": "raichu",
             "how": "Level 61"
           }
-        ]
+        ],
+        "pp": 130
+      },
+      "4": {
+        "category": "Physical"
       }
     },
     "debut": 3,
@@ -23024,7 +24740,8 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 10
       }
     },
     "name": "Water Gun",
@@ -23064,7 +24781,8 @@
             "p": "blastoise",
             "how": "Egg Level 16"
           }
-        ]
+        ],
+        "pp": 25
       }
     },
     "debut": 3,
@@ -23127,9 +24845,9 @@
       "3": {
         "type": "Water",
         "category": "Special",
-        "power": 150,
+        "power": 140,
         "accuracy": 100,
-        "target": "single",
+        "target": "foes",
         "effect": "Deals damage and does more damage when the user's HP is higher.",
         "flavor": "The higher the user’s HP, the more powerful this attack becomes.",
         "contact": false,
@@ -23141,7 +24859,8 @@
             "p": "blastoise",
             "how": "Level 44"
           }
-        ]
+        ],
+        "pp": 120
       }
     },
     "debut": 3,
@@ -23192,7 +24911,8 @@
         "effect": "Inflicts more damage the taller the target is and has a 30% chance of causing the target to flinch.",
         "mech": {
           "powerBy": "height"
-        }
+        },
+        "pp": 50
       }
     },
     "name": "Waterfall",
@@ -23213,9 +24933,9 @@
         "effect": "Causes a Watery Terrain that lasts for five turns."
       },
       "3": {
-        "effect": "Causes a Watery Terrain that lasts for five turns.",
         "flavor": "The terrain becomes watery for five turns, powering up Water-type moves.",
-        "contact": false
+        "contact": false,
+        "pp": 100
       }
     },
     "name": "Watery Terrain",
@@ -23263,7 +24983,11 @@
             "p": "venusaur",
             "how": "Tutor"
           }
-        ]
+        ],
+        "pp": 50
+      },
+      "4": {
+        "category": "Special"
       }
     },
     "debut": 3,
@@ -23317,7 +25041,8 @@
               ]
             }
           }
-        }
+        },
+        "pp": 35
       }
     },
     "name": "Whirlpool",
@@ -23367,6 +25092,31 @@
     "name": "Whirlwind",
     "debut": 1
   },
+  "wild-charge": {
+    "gens": {
+      "4": {
+        "type": "Electric",
+        "category": "Physical",
+        "power": 120,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "recoil": {
+            "amt": "1/3",
+            "of": "dealt"
+          }
+        },
+        "tags": [
+          "Recoil"
+        ],
+        "flavor": "The user throws an electrified tackle. It may also hurt the user.",
+        "contact": true,
+        "effect": "Deals damage, but the user receives 1/2 of the damage it inflicted in recoil."
+      }
+    },
+    "debut": 4,
+    "name": "Wild Charge"
+  },
   "wildfire": {
     "gens": {
       "1": {
@@ -23404,7 +25154,6 @@
       "3": {
         "flavor": "The target is razed by a wildfire that may also burn the target.",
         "contact": false,
-        "effect": "Deals damage and has a 10% chance of burning the target. Never misses in Harsh Sunlight.",
         "learners": [
           {
             "p": "charizard",
@@ -23418,7 +25167,9 @@
             "p": "charmander",
             "how": "Level 37"
           }
-        ]
+        ],
+        "pp": 100,
+        "target": "foes"
       }
     },
     "name": "Wildfire",
@@ -23620,6 +25371,9 @@
             "how": "Egg Level 65"
           }
         ]
+      },
+      "4": {
+        "type": "Fairy"
       }
     },
     "debut": 3,
@@ -23735,11 +25489,34 @@
             "p": "arbok",
             "how": "Level 1"
           }
-        ]
+        ],
+        "pp": 20
       }
     },
     "name": "Wrap",
     "debut": 1
+  },
+  "x-scissor": {
+    "gens": {
+      "4": {
+        "type": "Bug",
+        "category": "Physical",
+        "power": 80,
+        "accuracy": 100,
+        "target": "single",
+        "mech": {
+          "crit": 1
+        },
+        "tags": [
+          "Slicing"
+        ],
+        "effect": "Deals damage and has an increased critical hit ratio.",
+        "flavor": "The user slashes at the foe by crossing its scythes or claws as if they were a pair of scissors.",
+        "contact": true
+      }
+    },
+    "debut": 4,
+    "name": "X-Scissor"
   },
   "yawn": {
     "gens": {
@@ -23804,12 +25581,12 @@
         "effect": "Deals damage and paralyzes the target."
       },
       "3": {
-        "target": "foes",
         "tags": [
           "Ballistic"
         ],
         "contact": false,
-        "flavor": "An electric blast is fired like a cannon to inflict damage and paralyze."
+        "flavor": "An electric blast is fired like a cannon to inflict damage and paralyze.",
+        "pp": 120
       }
     },
     "name": "Zap Cannon",

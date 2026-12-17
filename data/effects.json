@@ -70,7 +70,8 @@
         "typeBoosts": {
           "Electric": 1.5
         },
-        "grounded": true
+        "grounded": true,
+        "speedMult": 1.25
       }
     },
     "name": "Electric Terrain",
@@ -291,6 +292,21 @@
     "debut": 1,
     "kind": "status"
   },
+  "plasma-terrain": {
+    "gens": {
+      "5": {
+        "group": "Terrain",
+        "typeBoosts": {
+          "Fire": 1.5,
+          "Electric": 1.5
+        },
+        "grounded": true
+      }
+    },
+    "debut": 5,
+    "kind": "battle",
+    "name": "Plasma Terrain"
+  },
   "poison": {
     "gens": {
       "1": {
@@ -331,7 +347,7 @@
           "Rock": 1.5
         },
         "grounded": true,
-        "speedMult": 0.5,
+        "speedMult": 0.75,
         "speedExcept": [
           "Ground",
           "Rock"
@@ -374,6 +390,17 @@
         "typeBoosts": {
           "Ice": 1.5
         }
+      },
+      "3": {
+        "effect": "Increases the Defense of Ice-types by 50%.",
+        "typeBoosts": null,
+        "typeStats": [
+          {
+            "type": "Ice",
+            "stat": "def",
+            "mult": 1.5
+          }
+        ]
       }
     },
     "name": "Snowstorm",

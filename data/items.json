@@ -1,4 +1,24 @@
 {
+  "abyss-scale": {
+    "gens": {
+      "3": {
+        "category": "Hold Items",
+        "effect": "While the holder is in battle, Heavy Rain and Watery Terrain last indefinitely and overpower other weathers and terrains."
+      }
+    },
+    "debut": 3,
+    "name": "Abyss Scale"
+  },
+  "aguav-berry": {
+    "gens": {
+      "3": {
+        "category": "Berry",
+        "effect": "When held by a Pokémon, an Aguav Berry will restore 1/2 of its maximum HP when it drops to 1/4 or below but causes confusion to Pokémon that dislike the bitter flavor."
+      }
+    },
+    "debut": 3,
+    "name": "Aguav Berry"
+  },
   "leftovers": {
     "gens": {
       "2": {
@@ -16,5 +36,15 @@
     },
     "name": "Light Ball",
     "debut": 2
+  },
+  "mantle-scale": {
+    "gens": {
+      "3": {
+        "category": "Hold Items",
+        "effect": "While the holder is in battle, Harsh Sunlight and Fiery Terrain last indefinitely and overpower other weathers and terrains."
+      }
+    },
+    "debut": 3,
+    "name": "Mantle Scale"
   }
 }
