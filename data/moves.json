@@ -565,10 +565,6 @@
             "how": "Level 25"
           },
           {
-            "p": "mankey",
-            "how": "Level 31"
-          },
-          {
             "p": "dragonite",
             "how": "Level 20"
           },
@@ -623,10 +619,6 @@
           {
             "p": "dodrio",
             "how": "Level 51"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 31"
           },
           {
             "p": "electrode",
@@ -711,6 +703,14 @@
           {
             "p": "seaking",
             "how": "Level 31"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 37"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 39"
           }
         ],
         "pp": 40
@@ -1039,6 +1039,14 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -3411,6 +3419,14 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 39"
           }
         ]
       }
@@ -4712,6 +4728,14 @@
           {
             "p": "poliwrath",
             "how": "Level 40"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -4892,6 +4916,14 @@
           {
             "p": "poliwrath",
             "how": "Evolution"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 31"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 31"
           }
         ]
       }
@@ -6079,16 +6111,8 @@
             "how": "Level 34"
           },
           {
-            "p": "mankey",
-            "how": "Level 40"
-          },
-          {
             "p": "machop",
             "how": "Level 31"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 42"
           },
           {
             "p": "machamp",
@@ -6217,6 +6241,14 @@
           {
             "p": "seaking",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 35"
           }
         ],
         "pp": 80
@@ -7052,6 +7084,14 @@
           {
             "p": "golem",
             "how": "Egg Level 40"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 51"
           }
         ]
       }
@@ -7858,6 +7898,14 @@
           {
             "p": "politoed",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 20
@@ -8423,6 +8471,14 @@
           {
             "p": "ursaring",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 40
@@ -8674,6 +8730,14 @@
           {
             "p": "seaking",
             "how": "Level 35"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 50
@@ -9235,6 +9299,10 @@
           {
             "p": "seaking",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "primeape",
+            "how": "Evolution"
           }
         ]
       }
@@ -9815,10 +9883,6 @@
         "contact": true,
         "learners": [
           {
-            "p": "mankey",
-            "how": "Level 13"
-          },
-          {
             "p": "meowth",
             "how": "Level 13"
           },
@@ -9829,10 +9893,6 @@
           {
             "p": "ninetales",
             "how": "Level 7"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 13"
           },
           {
             "p": "persian",
@@ -9901,6 +9961,14 @@
           {
             "p": "psyduck",
             "how": "Level 19"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 10"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 10"
           }
         ],
         "pp": 20
@@ -13491,6 +13559,14 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 23"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 40
@@ -14068,14 +14144,6 @@
         "pp": 5,
         "learners": [
           {
-            "p": "mankey",
-            "how": "Level 7"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 7"
-          },
-          {
             "p": "geodude",
             "how": "Level 5"
           },
@@ -14094,6 +14162,14 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 1"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 1"
           }
         ]
       }
@@ -14182,16 +14258,8 @@
             "how": "Level 4"
           },
           {
-            "p": "mankey",
-            "how": "Level 16"
-          },
-          {
             "p": "machop",
             "how": "Level 4"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 16"
           },
           {
             "p": "machamp",
@@ -14224,6 +14292,14 @@
           {
             "p": "poliwrath",
             "how": "Level 17"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 13"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 13"
           }
         ]
       }
@@ -14802,10 +14878,6 @@
             "how": "Level 36"
           },
           {
-            "p": "mankey",
-            "how": "Level 4"
-          },
-          {
             "p": "tauros",
             "how": "Level 35"
           },
@@ -14844,10 +14916,6 @@
           {
             "p": "machop",
             "how": "Level 10"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 4"
           },
           {
             "p": "machamp",
@@ -14920,6 +14988,14 @@
           {
             "p": "venomoth",
             "how": "Level 4"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 1"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 1"
           }
         ],
         "pp": 1,
@@ -15376,7 +15452,29 @@
         "mech": {
           "powerBy": "weight"
         },
-        "pp": 30
+        "pp": 30,
+        "learners": [
+          {
+            "p": "machoke",
+            "how": "Level 7"
+          },
+          {
+            "p": "machop",
+            "how": "Level 7"
+          },
+          {
+            "p": "machamp",
+            "how": "Level 7"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 4"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 4"
+          }
+        ]
       }
     },
     "name": "Low Kick",
@@ -15448,6 +15546,14 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -16016,6 +16122,14 @@
           {
             "p": "poliwrath",
             "how": "Level 23"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 22"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 22"
           }
         ],
         "pp": 30
@@ -17516,6 +17630,10 @@
           {
             "p": "nidoking",
             "how": "Level 50"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 47"
           }
         ],
         "pp": 100
@@ -19489,6 +19607,14 @@
           {
             "p": "ursaring",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 7"
           }
         ],
         "pp": 30
@@ -19631,10 +19757,6 @@
             "how": "Level 7"
           },
           {
-            "p": "mankey",
-            "how": "Level 19"
-          },
-          {
             "p": "meowth",
             "how": "Level 10"
           },
@@ -19665,10 +19787,6 @@
           {
             "p": "ekans",
             "how": "Level 7"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 19"
           },
           {
             "p": "electrode",
@@ -19729,6 +19847,14 @@
           {
             "p": "sandslash",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 20
@@ -19858,10 +19984,6 @@
             "how": "Level 34"
           },
           {
-            "p": "mankey",
-            "how": "Level 10"
-          },
-          {
             "p": "tauros",
             "how": "Level 44"
           },
@@ -19880,10 +20002,6 @@
           {
             "p": "dodrio",
             "how": "Level 39"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 10"
           },
           {
             "p": "marowak",
@@ -19940,6 +20058,14 @@
           {
             "p": "ursaring",
             "how": "Level 38"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 7"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 7"
           }
         ],
         "pp": 25
@@ -20742,6 +20868,14 @@
           {
             "p": "ursaring",
             "how": "Egg Level 38"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -20917,6 +21051,14 @@
           {
             "p": "nidoking",
             "how": "Egg Level 30"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 50
@@ -20940,7 +21082,17 @@
       "3": {
         "flavor": "An all-out attack that becomes more powerful the less HP the user has.",
         "contact": true,
-        "pp": 50
+        "pp": 50,
+        "learners": [
+          {
+            "p": "mankey",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 47"
+          }
+        ]
       }
     },
     "name": "Reversal",
@@ -21717,14 +21869,6 @@
             "how": "Level 50"
           },
           {
-            "p": "mankey",
-            "how": "Level 22"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 22"
-          },
-          {
             "p": "persian",
             "how": "Level 35"
           },
@@ -21783,6 +21927,14 @@
           {
             "p": "ursaring",
             "how": "Evolution"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 19"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 19"
           }
         ]
       }
@@ -21874,6 +22026,14 @@
           {
             "p": "psyduck",
             "how": "Level 1"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 1"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 1"
           }
         ],
         "pp": 1
@@ -22049,20 +22209,12 @@
             "how": "Level 19"
           },
           {
-            "p": "mankey",
-            "how": "Level 28"
-          },
-          {
             "p": "diglett",
             "how": "Level 19"
           },
           {
             "p": "meowth",
             "how": "Level 22"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 28"
           },
           {
             "p": "dugtrio",
@@ -22155,6 +22307,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 30"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 28"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 28"
           }
         ]
       }
@@ -22236,6 +22396,14 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 27"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 16"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 16"
           }
         ]
       }
@@ -25779,16 +25947,8 @@
             "how": "Level 38"
           },
           {
-            "p": "mankey",
-            "how": "Level 37"
-          },
-          {
             "p": "machop",
             "how": "Level 34"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 38"
           },
           {
             "p": "machamp",
@@ -25809,6 +25969,14 @@
           {
             "p": "poliwrath",
             "how": "Level 45"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 40"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 43"
           }
         ]
       }
@@ -26025,6 +26193,14 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 50"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 51"
           }
         ],
         "pp": 100
@@ -26219,6 +26395,14 @@
           {
             "p": "crobat",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 19"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 19"
           }
         ]
       }
@@ -27288,10 +27472,6 @@
             "how": "Level 19"
           },
           {
-            "p": "mankey",
-            "how": "Level 25"
-          },
-          {
             "p": "seel",
             "how": "Level 45"
           },
@@ -27306,10 +27486,6 @@
           {
             "p": "machop",
             "how": "Level 19"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 25"
           },
           {
             "p": "dewgong",
@@ -27454,6 +27630,14 @@
           {
             "p": "seaking",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 25"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 25"
           }
         ],
         "pp": 45
@@ -27514,6 +27698,14 @@
           {
             "p": "crobat",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -27612,6 +27804,14 @@
           {
             "p": "arbok",
             "how": "Level 22"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 30
@@ -27724,16 +27924,8 @@
             "how": "Level 40"
           },
           {
-            "p": "mankey",
-            "how": "Level 34"
-          },
-          {
             "p": "jynx",
             "how": "Level 47"
-          },
-          {
-            "p": "primeape",
-            "how": "Level 34"
           },
           {
             "p": "magikarp",
@@ -27758,6 +27950,14 @@
           {
             "p": "seaking",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "mankey",
+            "how": "Level 34"
+          },
+          {
+            "p": "primeape",
+            "how": "Level 35"
           }
         ]
       }
@@ -28095,6 +28295,14 @@
           {
             "p": "ursaring",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 40
@@ -29299,6 +29507,14 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 27"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 16"
           }
         ]
       }
