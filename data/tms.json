@@ -4,20 +4,60 @@
     "gen": 3,
     "tms": [
       {
+        "n": "TM02",
+        "m": "dragon-claw"
+      },
+      {
+        "n": "TM04",
+        "m": "calm-mind"
+      },
+      {
         "n": "TM06",
         "m": "toxic"
+      },
+      {
+        "n": "TM08",
+        "m": "bulk-up"
+      },
+      {
+        "n": "TM09",
+        "m": "bullet-seed"
+      },
+      {
+        "n": "TM10",
+        "m": "hidden-power"
       },
       {
         "n": "TM13",
         "m": "ice-beam"
       },
       {
+        "n": "TM14",
+        "m": "blizzard"
+      },
+      {
+        "n": "TM23",
+        "m": "iron-tail"
+      },
+      {
         "n": "TM24",
         "m": "thunderbolt"
       },
       {
+        "n": "TM25",
+        "m": "thunder"
+      },
+      {
         "n": "TM26",
         "m": "earthquake"
+      },
+      {
+        "n": "TM27",
+        "m": "return"
+      },
+      {
+        "n": "TM28",
+        "m": "frustration"
       },
       {
         "n": "TM29",
@@ -28,12 +68,20 @@
         "m": "shadow-ball"
       },
       {
+        "n": "TM31",
+        "m": "brick-break"
+      },
+      {
         "n": "TM35",
         "m": "flamethrower"
       },
       {
         "n": "TM36",
         "m": "sludge-bomb"
+      },
+      {
+        "n": "TM38",
+        "m": "wildfire"
       },
       {
         "n": "TM50",

@@ -82,6 +82,12 @@
           [
             "inner-focus"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Pokémon that sleeps 18 hours a day. Observation revealed that it uses Teleport to change its location once every hour."
+          }
         ]
       }
     },
@@ -420,6 +426,12 @@
           [
             "magic-guard"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "While it has strong psychic abilities and high intelligence, an Alakazam's muscles are very weak. It uses psychic power to move its body."
+          }
         ]
       },
       "4": {
@@ -1942,6 +1954,12 @@
           [
             "own-tempo"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its flower petals deepen in color through exposure to sunlight. When cloudy weather persists, it does a dance that is thought to be a ritual for summoning the sun."
+          }
         ]
       },
       "4": {
@@ -4706,6 +4724,12 @@
             "as": "Cleffa",
             "when": "A parent holds Moon Incense"
           }
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Clefable uses its wings to skip lightly as if it were flying. Its bouncy step lets it even walk on water. On quiet, moonlit nights, it strolls on lakes."
+          }
         ]
       },
       "4": {
@@ -4785,6 +4809,12 @@
             "as": "Cleffa",
             "when": "A parent holds Moon Incense"
           }
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "On every night of a full moon, they come out to play. When dawn arrives, the tired Clefairy go to sleep nestled up against each other in deep and quiet mountains."
+          }
         ]
       },
       "4": {
@@ -4842,7 +4872,13 @@
         "genderM": 12.5,
         "species": "Tiny Star Pokémon",
         "height": 0.3,
-        "weight": 3
+        "weight": 3,
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A recently discovered species, Cleffa can only be found on the moon. They have been observed dancing in a ring around other Clefairy and Clefable."
+          }
+        ]
       }
     },
     "name": "Cleffa",
@@ -5491,6 +5527,12 @@
           [
             "hibernate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Over the course of evolution, its hind legs turned into wings. By alternately resting its front and rear wings, it can fly all day without having to stop."
+          }
         ]
       },
       "4": {
@@ -10068,6 +10110,12 @@
           [
             "sturdy"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It climbs mountain paths using only the power of its arms. Because they look just like boulders lining paths, hikers may step on them without noticing."
+          }
         ]
       },
       "4": {
@@ -10530,6 +10578,22 @@
           [
             "stench"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A horribly noxious honey drools from its mouth. One whiff of the honey can result in memory loss. Some fans are said to enjoy this overwhelming stink, however."
+          }
+        ]
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "stench"
+          ],
+          [
+            "nocturnal"
+          ]
         ]
       }
     },
@@ -10618,6 +10682,12 @@
           [
             "hibernate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its fangs easily puncture even thick animal hide. It loves to feast on the blood of people and Pokémon. It flits about in darkness and strikes from behind."
+          }
         ]
       },
       "4": {
@@ -10648,7 +10718,7 @@
         ],
         "stats": {
           "hp": 45,
-          "atk": 67,
+          "atk": 72,
           "def": 60,
           "spc": 35,
           "spe": 42
@@ -10661,7 +10731,7 @@
       "2": {
         "stats": {
           "hp": 45,
-          "atk": 67,
+          "atk": 72,
           "def": 60,
           "spa": 35,
           "spd": 50,
@@ -10681,6 +10751,12 @@
           [
             "lightning-rod"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "In the springtime, schools of Goldeen can be seen swimming up falls and rivers. It metes out staggering damage with its single horn."
+          }
         ]
       }
     },
@@ -10727,6 +10803,12 @@
           [
             "headache"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "When its headache intensifies, it starts using strange powers. However, it has no recollection of its powers, so it always looks befuddled and bewildered."
+          }
         ]
       },
       "4": {
@@ -10789,6 +10871,12 @@
           [
             "sturdy"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is said to live in volcanic craters on mountain peaks. Once a year, it sheds its hide and grows larger. The shed hide crumbles and returns to the soil."
+          }
         ]
       },
       "4": {
@@ -10988,6 +11076,12 @@
           [
             "sturdy"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "They descend from mountains by tumbling down steep slopes. They are so brutal, they smash aside obstructing trees and massive boulders with thunderous tackles."
+          }
         ]
       },
       "4": {
@@ -14064,6 +14158,12 @@
           [
             "magic-guard"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Kadabra holds a silver spoon in its hand. The spoon is used to amplify the alpha waves in its brain. Without the spoon, the Pokémon is said to be limited to half the usual amount of its telekinetic powers."
+          }
         ]
       },
       "4": {
@@ -20665,7 +20765,13 @@
             "sheer-force"
           ]
         ],
-        "evoMethod": "Level 20 & Moon Stone"
+        "evoMethod": "Level 20 & Moon Stone",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Nidoking's thick tail packs enormously destructive power capable of toppling a metal transmission tower. Once it goes on a rampage, there is no stopping it."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -21016,6 +21122,12 @@
           [
             "hyper-cutter"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its horn is harder than a diamond. If it senses a hostile presence, all the barbs on its back bristle up at once, and it challenges the foe with all its might."
+          }
         ]
       },
       "4": {
@@ -21519,6 +21631,22 @@
         "abilitySlots": [
           [
             "run-away"
+          ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "This Pokémon grows by absorbing moonlight. During the daytime, it buries itself in the ground, leaving only its leaves exposed to avoid detection by its enemies."
+          }
+        ]
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "run-away"
+          ],
+          [
+            "nocturnal"
           ]
         ]
       }
@@ -22275,6 +22403,12 @@
           [
             "damp"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Paras has parasitic mushrooms growing on its back. They grow by drawing nutrients from the host. They are valued as a medicine for long life."
+          }
         ]
       },
       "4": {
@@ -22340,6 +22474,12 @@
           [
             "damp"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Parasect are known to infest the roots of large trees en masse and drain nutrients. When an infested tree dies, they move onto another tree all at once."
+          }
         ]
       },
       "4": {
@@ -23601,7 +23741,13 @@
             "drizzle"
           ]
         ],
-        "evoMethod": "King's Rock"
+        "evoMethod": "King's Rock",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "The curled hair on its head proves its status as a king. It is said that the longer and curlier the hair, the more respect it earns from its peers."
+          }
+        ]
       }
     },
     "name": "Politoed",
@@ -23653,6 +23799,12 @@
           [
             "damp"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is possible to see this Pokémon's spiral innards right through its thin skin. However, the skin is also very flexible. Even sharp fangs bounce right off it."
+          }
         ]
       }
     },
@@ -23705,6 +23857,12 @@
           [
             "damp"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its body surface is always wet and slick with an oily fluid. Because of this greasy covering, it can easily slip and slide out of the clutches of any enemy in battle."
+          }
         ]
       }
     },
@@ -23754,6 +23912,12 @@
           [
             "damp"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its highly developed muscles never grow fatigued, however much it exercises. This Pokémon can swim back and forth across the Pacific Ocean without effort."
+          }
         ]
       },
       "4": {
@@ -24286,6 +24450,12 @@
           [
             "drizzle"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Psyduck is an adept swimmer. It sometimes joins competitive swimmers in training. It uses psychic powers when its forehead shimmers with light."
+          }
         ]
       }
     },
@@ -26515,7 +26685,7 @@
         ],
         "stats": {
           "hp": 55,
-          "atk": 75,
+          "atk": 65,
           "def": 80,
           "spc": 20,
           "spe": 50
@@ -26528,10 +26698,10 @@
       "2": {
         "stats": {
           "hp": 55,
-          "atk": 75,
+          "atk": 65,
           "def": 80,
           "spa": 20,
-          "spd": 30,
+          "spd": 40,
           "spe": 50
         },
         "eggGroups": [
@@ -26548,6 +26718,12 @@
           [
             "sand-veil"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "When it curls up in a ball, it can make any attack bounce off harmlessly. Its hide has turned tough and solid as a result of living in the desert."
+          }
         ]
       },
       "4": {
@@ -26590,7 +26766,7 @@
           "atk": 105,
           "def": 110,
           "spa": 45,
-          "spd": 55,
+          "spd": 65,
           "spe": 80
         },
         "eggGroups": [
@@ -26610,6 +26786,12 @@
           [
             "rough-skin"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It curls up in a ball to protect itself from enemy attacks. It also curls up to prevent heatstroke during the daytime when temperatures rise sharply."
+          }
         ]
       },
       "4": {
@@ -26904,10 +27086,10 @@
         ],
         "stats": {
           "hp": 85,
-          "atk": 97,
+          "atk": 102,
           "def": 80,
           "spc": 65,
-          "spe": 72
+          "spe": 67
         },
         "evoMethod": "Level 30",
         "evolvesFrom": "goldeen",
@@ -26919,11 +27101,11 @@
       "2": {
         "stats": {
           "hp": 85,
-          "atk": 97,
+          "atk": 102,
           "def": 80,
           "spa": 65,
           "spd": 80,
-          "spe": 72
+          "spe": 67
         },
         "eggGroups": [
           "Fish"
@@ -26939,6 +27121,12 @@
           [
             "lightning-rod"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It punches holes in boulders on streambeds. This is a clever innovation that prevents its eggs from being attacked or washed away by the current."
+          }
         ]
       },
       "4": {
@@ -31231,6 +31419,12 @@
           [
             "hibernate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It licks its palms that are sweetened by being soaked in honey. A Teddiursa makes its own honey by blending fruits and pollen collected by Beedrill."
+          }
         ]
       },
       "4": {
@@ -32758,6 +32952,12 @@
           [
             "hibernate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "In forests, it is said that there are many streams and towering trees where an Ursaring gathers food. It walks through its forest collecting food every day."
+          }
         ]
       },
       "4": {
@@ -33070,6 +33270,12 @@
           [
             "effect-spore"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Venomoth are nocturnal--they only are active at night. Their favorite prey are insects that gather around streetlights, attracted by the light in the darkness."
+          }
         ]
       }
     },
@@ -33117,6 +33323,12 @@
           [
             "compound-eyes"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its coat of thin, stiff hair that covers its entire body is said to have evolved for protection. Its large eyes never fail to spot even miniscule prey."
+          }
         ]
       }
     },
@@ -33493,10 +33705,27 @@
           [
             "effect-spore"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "In seasons when it produces more pollen, the air around a Vileplume turns yellow with the powder as it walks. The pollen is highly toxic and causes paralysis."
+          }
         ]
       },
       "4": {
-        "evoMethod2": "Level 40, Level up near Moss Rock, and Nighttime"
+        "evoMethod2": "Level 40, Level up near Moss Rock, and Nighttime",
+        "abilitySlots": [
+          [
+            "stench"
+          ],
+          [
+            "effect-spore"
+          ],
+          [
+            "nocturnal"
+          ]
+        ]
       }
     },
     "name": "Vileplume",
@@ -35197,6 +35426,12 @@
           [
             "hibernate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "While living in pitch-black caverns, their eyes gradually grew shut and deprived them of vision. They use ultrasonic waves to detect obstacles."
+          }
         ]
       },
       "4": {

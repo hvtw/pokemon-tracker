@@ -179,11 +179,11 @@
     "debut": 3,
     "gens": {
       "3": {
+        "flavor": "Boosts the Pokémon's Special Attack in Harsh Sunlight.",
+        "effect": "Raises the Pokémon's Special Attack by 50% in Harsh Sunlight.",
         "statMults": {
           "spa": 1.5
         },
-        "flavor": "Boosts the Pokémon's Special Attack in Harsh Sunlight.",
-        "effect": "Raises the Pokémon's Special Attack by 50% in Harsh Sunlight.",
         "boostIf": {
           "k": "field",
           "ids": [
@@ -2040,7 +2040,11 @@
   "royal-privilege": {
     "name": "Royal Privilege",
     "debut": 4,
-    "gens": {}
+    "gens": {
+      "4": {
+        "effect": "good as gold-lite"
+      }
+    }
   },
   "run-away": {
     "name": "Run Away",
