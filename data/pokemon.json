@@ -906,7 +906,14 @@
             "serene-grace"
           ]
         ],
-        "evoMethod": "Level 30 & Fire Stone"
+        "evoMethod": "Level 30 & Fire Stone",
+        "hatchesAs": "Growlithe",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "This fleet-footed Pokémon is said to run over 6,200 miles in a single day and night. The fire that blazes wildly within its body is its source of power."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -5682,6 +5689,12 @@
           [
             "hyper-cutter"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It pines for the mother it will never see again. Seeing a likeness of its mother in the full moon, it cries. The stains on the skull it wears are from its tears."
+          }
         ]
       }
     },
@@ -6469,6 +6482,12 @@
           [
             "arena-trap"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Diglett are raised in most farms. The reason is simple--wherever they burrow, the soil is left perfectly tilled for growing delicious crops."
+          }
         ]
       },
       "4": {
@@ -7485,6 +7504,12 @@
           [
             "hypnotic"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "If your nose becomes itchy while you are sleeping, it’s a sure sign that a Drowzee is standing above your pillow and trying to eat your dream through your nostrils."
+          }
         ]
       },
       "4": {
@@ -7550,7 +7575,13 @@
             "triple-threat"
           ]
         ],
-        "evoMethod": "3 Level 20 Diglett"
+        "evoMethod": "3 Level 20 Diglett",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Because the triplets are originally from three different bodies, they often have disagreements. Early on, they struggle to work cooperatively to burrow through the ground."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -8184,6 +8215,12 @@
           [
             "static"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "They appear in great numbers at electric power plants. Because they feed on electricity, they cause massive and chaotic blackouts in nearby cities."
+          }
         ]
       },
       "4": {
@@ -8192,7 +8229,8 @@
             "soundproof"
           ],
           [
-            "static"
+            "static",
+            "volt-absorb"
           ],
           [
             "aftermath"
@@ -8323,7 +8361,7 @@
         ],
         "hatchesAs": "Meowth",
         "genderM": 50,
-        "species": "Wicked Pokémon",
+        "species": "Wicked Cat Pokémon",
         "height": 1.3,
         "weight": 110
       },
@@ -8335,7 +8373,8 @@
           [
             "wicked-power"
           ]
-        ]
+        ],
+        "sprite": "empurror.png"
       },
       "4": {
         "abilitySlots": [
@@ -8356,7 +8395,7 @@
     "name": "Empurror",
     "dex": 233,
     "debut": 2,
-    "art": 53
+    "art": 0
   },
   "enamorus": {
     "gens": {
@@ -11297,6 +11336,12 @@
           [
             "odor-sleuth"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its superb sense of smell ensures that this Pokémon won’t forget any scent, no matter what. It uses its sense of smell to detect the emotions of others."
+          }
         ]
       },
       "4": {
@@ -11598,7 +11643,13 @@
             "anger-point"
           ]
         ],
-        "evoMethod": "After Waterfall is Learned"
+        "evoMethod": "After Waterfall is Learned",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is an extremely vicious and violent Pokémon. When humans begin to fight, it will appear and burn everything to the ground with intensely hot flames."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -13235,7 +13286,7 @@
         ],
         "stats": {
           "hp": 85,
-          "atk": 73,
+          "atk": 83,
           "def": 70,
           "spc": 115,
           "spe": 62
@@ -13250,7 +13301,7 @@
       "2": {
         "stats": {
           "hp": 85,
-          "atk": 73,
+          "atk": 83,
           "def": 70,
           "spa": 83,
           "spd": 115,
@@ -13270,6 +13321,12 @@
           [
             "hypnotic"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "The arcing movement and glitter of the pendulum in a Hypno's hand lull the foe into deep hypnosis. While searching for prey, it polishes the pendulum."
+          }
         ]
       },
       "4": {
@@ -14716,6 +14773,12 @@
           [
             "shell-armor"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It waves its huge, oversized claw in the air to communicate with others. But since the claw is so heavy, this Pokémon quickly tires."
+          }
         ]
       },
       "4": {
@@ -15048,6 +15111,12 @@
           [
             "shell-armor"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Krabby live in holes dug into beaches. On sandy shores with little in the way of food, they can be seen squabbling with each other over territory."
+          }
         ]
       },
       "4": {
@@ -16845,12 +16914,19 @@
           [
             "iron-fists"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is impossible to defend against punches and chops doled out by its four arms. Its fighting spirit flares up when it faces a tough opponent."
+          }
         ]
       },
       "4": {
         "abilitySlots": [
           [
-            "guts"
+            "guts",
+            "defiant"
           ],
           [
             "iron-fists",
@@ -16911,6 +16987,23 @@
           [
             "iron-fists"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A belt is worn by a Machoke to keep its overwhelming power under control. Because it is so dangerous, no one has ever removed the belt."
+          }
+        ]
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "guts",
+            "defiant"
+          ],
+          [
+            "iron-fists"
+          ]
         ]
       }
     },
@@ -16957,6 +17050,23 @@
         "abilitySlots": [
           [
             "guts"
+          ],
+          [
+            "iron-fists"
+          ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It continually undertakes strenuous training to master all forms of martial arts. Its strength lets it easily hoist a sumo wrestler onto its shoulders."
+          }
+        ]
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "guts",
+            "defiant"
           ],
           [
             "iron-fists"
@@ -17113,6 +17223,12 @@
           [
             "swift-swim"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its swimming muscles are weak, so it is easily washed away by currents. In places where water pools, you can see many Magikarp deposited there by the flow."
+          }
         ]
       }
     },
@@ -17679,6 +17795,12 @@
           [
             "vital-spirit"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "When it starts shaking and its nasal breathing turns rough, it’s a sure sign of anger. However, since this happens instantly, there is no time to flee."
+          }
         ]
       },
       "4": {
@@ -17976,7 +18098,7 @@
           "Reptile",
           "Creature"
         ],
-        "hatchesAs": "Marowak",
+        "hatchesAs": "Cubone",
         "genderM": 37.5
       },
       "3": {
@@ -17990,6 +18112,12 @@
           [
             "defiant"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Marowak is the evolved form of a Cubone that has grown tough by overcoming the grief of losing its mother. Its tempered and hardened spirit is not easily broken."
+          }
         ]
       },
       "4": {
@@ -19226,6 +19354,12 @@
           [
             "unnerve"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Meowth withdraw their sharp claws into their paws to silently sneak about. For some reason, this Pokémon loves shiny coins that glitter with light."
+          }
         ]
       }
     },
@@ -21231,7 +21365,13 @@
             "conniving"
           ]
         ],
-        "evoMethod": "High Friendship & Fire Stone"
+        "evoMethod": "High Friendship & Fire Stone",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It has long been said that each of the nine tails embody an enchanted power. A long-lived Ninetales will have fur that shines like gold."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -21820,6 +21960,12 @@
           [
             "earth-eater"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "There is a magnet in its brain that prevents an Onix from losing direction while tunneling. As it grows older, its body becomes steadily rounder and smoother."
+          }
         ]
       },
       "4": {
@@ -22837,6 +22983,12 @@
           [
             "unnerve"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Perisan's six bold whiskers sense air movements to determine what is in its vicinity. It becomes docile if grabbed by the whiskers."
+          }
         ]
       },
       "4": {
@@ -24286,6 +24438,12 @@
           [
             "vital-spirit"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "When it becomes furious, its blood circulation becomes more robust, and its muscles are made stronger. But it also becomes much less intelligent."
+          }
         ]
       },
       "4": {
@@ -30359,13 +30517,19 @@
           [
             "earth-eater"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Steelix live even further underground than Onix. This Pokémon is known to dig toward the earth’s core, reaching a depth of over six-tenths of a mile underground."
+          }
         ]
       },
       "4": {
         "abilitySlots": [
           [
             "rock-head",
-            "solid-rock"
+            "filter"
           ],
           [
             "down-to-earth"
@@ -31250,7 +31414,8 @@
           [
             "sunbathe"
           ]
-        ]
+        ],
+        "sprite": "tangrowth.png"
       },
       "4": {
         "abilitySlots": [
@@ -31535,6 +31700,12 @@
           [
             "liquid-ooze"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its body is almost entirely composed of water. It ensnares its foe with its two long tentacles, then stabs with the poison stingers at their tips."
+          }
         ]
       }
     },
@@ -31590,6 +31761,12 @@
           [
             "liquid-ooze"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It lives in complex rock formations on the ocean floor and traps prey using its many tentacles. Its red orbs glow when it grows excited or agitated."
+          }
         ]
       }
     },
@@ -33862,6 +34039,12 @@
           [
             "static"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It bears an uncanny and unexplained resemblance to a Poké Ball.  It is dangerous because it may electrocute or explode on contact."
+          }
         ]
       },
       "4": {
@@ -33870,7 +34053,8 @@
             "soundproof"
           ],
           [
-            "static"
+            "static",
+            "volt-absorb"
           ],
           [
             "aftermath"
@@ -33920,6 +34104,12 @@
           [
             "flash-fire"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It can freely control fire, making fiery orbs fly like will-o’-the-wisps. Just before evolution, its six tails grow hot as if on fire."
+          }
         ]
       }
     },

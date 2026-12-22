@@ -141,6 +141,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 25
@@ -248,6 +256,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 13"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 13"
           }
         ],
         "pp": 5
@@ -305,7 +321,37 @@
         ]
       },
       "3": {
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "magcargo",
+            "how": "Level 25"
+          },
+          {
+            "p": "grimer",
+            "how": "Level 55"
+          },
+          {
+            "p": "slugma",
+            "how": "Level 25"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 42"
+          },
+          {
+            "p": "muk",
+            "how": "Level 60"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 33"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 33"
+          }
+        ]
       }
     },
     "name": "Acid Armor",
@@ -550,7 +596,7 @@
           },
           {
             "p": "arcanine",
-            "how": "Level 28"
+            "how": "Level 39"
           },
           {
             "p": "scyther",
@@ -558,7 +604,7 @@
           },
           {
             "p": "growlithe",
-            "how": "Level 28"
+            "how": "Level 34"
           },
           {
             "p": "pidgey",
@@ -585,16 +631,12 @@
             "how": "Level 55"
           },
           {
-            "p": "meowth",
-            "how": "Level 28"
-          },
-          {
             "p": "vulpix",
             "how": "Level 25"
           },
           {
             "p": "ninetales",
-            "how": "Level 25"
+            "how": "Level 33"
           },
           {
             "p": "dratini",
@@ -623,10 +665,6 @@
           {
             "p": "electrode",
             "how": "Level 23"
-          },
-          {
-            "p": "persian",
-            "how": "Level 28"
           },
           {
             "p": "ponyta",
@@ -711,6 +749,26 @@
           {
             "p": "primeape",
             "how": "Level 39"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 28"
+          },
+          {
+            "p": "persian",
+            "how": "Level 28"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 28"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 7"
           }
         ],
         "pp": 40
@@ -813,15 +871,7 @@
             "how": "Level 40"
           },
           {
-            "p": "drowzee",
-            "how": "Level 13"
-          },
-          {
             "p": "slugma",
-            "how": "Level 13"
-          },
-          {
-            "p": "hypno",
             "how": "Level 13"
           },
           {
@@ -899,6 +949,14 @@
           {
             "p": "politoed",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -991,6 +1049,30 @@
           {
             "p": "golem",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 29"
           }
         ]
       },
@@ -1047,6 +1129,10 @@
           {
             "p": "primeape",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "machamp",
+            "how": "Evolution"
           }
         ]
       }
@@ -1106,7 +1192,21 @@
         "target": "user",
         "effect": "Uses a random move known by any of the user's party Pokémon.",
         "flavor": "The user randomly picks and uses a move of an allied Pokémon.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "meowth",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 10"
+          }
+        ]
       }
     },
     "name": "Assist",
@@ -1207,6 +1307,30 @@
           {
             "p": "venomoth",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 4"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 4"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 5"
           }
         ],
         "pp": 25
@@ -1290,6 +1414,14 @@
           {
             "p": "nidoking",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 5"
           }
         ],
         "pp": 40
@@ -1386,7 +1518,37 @@
         "effect": "Deals damage and has a 10% chance of lowering the target's Special Attack by one stage.",
         "flavor": "A rainbow-colored attack beam. It may lower the target's Special Attack stat.",
         "contact": false,
-        "pp": 30
+        "pp": 30,
+        "learners": [
+          {
+            "p": "shellder",
+            "how": "Level 30"
+          },
+          {
+            "p": "seel",
+            "how": "Level 35"
+          },
+          {
+            "p": "dewgong",
+            "how": "Level 35"
+          },
+          {
+            "p": "goldeen",
+            "how": "Level 25"
+          },
+          {
+            "p": "seaking",
+            "how": "Level 25"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 25"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 25"
+          }
+        ]
       }
     },
     "name": "Aurora Beam",
@@ -1513,7 +1675,17 @@
         "tags": [
           "Ballistic"
         ],
-        "pp": 25
+        "pp": 25,
+        "learners": [
+          {
+            "p": "magnemite",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 13"
+          }
+        ]
       }
     },
     "name": "Barrage",
@@ -1581,24 +1753,8 @@
         "contact": false,
         "learners": [
           {
-            "p": "voltorb",
-            "how": "Level 25"
-          },
-          {
-            "p": "tentacool",
-            "how": "Level 37"
-          },
-          {
             "p": "mewtwo",
             "how": "Level 63"
-          },
-          {
-            "p": "electrode",
-            "how": "Level 25"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 38"
           },
           {
             "p": "wartortle",
@@ -1639,6 +1795,42 @@
           {
             "p": "alakazam",
             "how": "Level 31"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 41"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 43"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -1735,6 +1927,22 @@
           {
             "p": "crobat",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 20
@@ -1798,6 +2006,14 @@
           {
             "p": "politoed",
             "how": "Level 19"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 34"
           }
         ],
         "pp": 75
@@ -1897,6 +2113,14 @@
           {
             "p": "sandshrew",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -1963,14 +2187,6 @@
             "how": "Level 19"
           },
           {
-            "p": "tentacool",
-            "how": "Level 5"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 5"
-          },
-          {
             "p": "bulbasaur",
             "how": "Level 19"
           },
@@ -1985,6 +2201,14 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 5"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 5"
           }
         ],
         "pp": 15
@@ -2153,11 +2377,11 @@
           },
           {
             "p": "arcanine",
-            "how": "Level 7"
+            "how": "Level 1"
           },
           {
             "p": "growlithe",
-            "how": "Level 7"
+            "how": "Level 1"
           },
           {
             "p": "onix",
@@ -2166,10 +2390,6 @@
           {
             "p": "arbok",
             "how": "Level 4"
-          },
-          {
-            "p": "meowth",
-            "how": "Level 7"
           },
           {
             "p": "eevee",
@@ -2186,10 +2406,6 @@
           {
             "p": "ekans",
             "how": "Level 4"
-          },
-          {
-            "p": "persian",
-            "how": "Level 7"
           },
           {
             "p": "nidorina",
@@ -2310,6 +2526,34 @@
           {
             "p": "venomoth",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 7"
+          },
+          {
+            "p": "persian",
+            "how": "Level 7"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 7"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 13"
           }
         ],
         "pp": 20
@@ -2477,6 +2721,14 @@
           {
             "p": "golem",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -2624,6 +2876,42 @@
           {
             "p": "poliwrath",
             "how": "Level 27"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 19"
           }
         ],
         "pp": 45
@@ -2689,7 +2977,29 @@
         "effect": "Deals damage and hits the target 3-5 times.",
         "flavor": "The user strikes the target with a bone in hand three to five times.",
         "contact": false,
-        "pp": 25
+        "pp": 25,
+        "learners": [
+          {
+            "p": "marowak",
+            "how": "Evolution"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 9"
+          }
+        ]
       }
     },
     "name": "Bone Rush",
@@ -2724,7 +3034,13 @@
       "3": {
         "flavor": "The user throws a bone that hits the target once, then once again on return.",
         "contact": false,
-        "pp": 30
+        "pp": 30,
+        "learners": [
+          {
+            "p": "marowak",
+            "how": "Level 39"
+          }
+        ]
       }
     },
     "name": "Bonemerang",
@@ -2790,6 +3106,14 @@
           {
             "p": "politoed",
             "how": "Level 29"
+          },
+          {
+            "p": "magikarp",
+            "how": "Level 33"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 33"
           }
         ]
       },
@@ -2911,6 +3235,26 @@
           {
             "p": "poliwrath",
             "how": "Level 35"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 25"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 25"
+          },
+          {
+            "p": "machop",
+            "how": "Level 25"
+          },
+          {
+            "p": "machoke",
+            "how": "Evolution"
+          },
+          {
+            "p": "machamp",
+            "how": "Level 22"
           }
         ]
       }
@@ -3009,14 +3353,6 @@
             "how": "Level 7"
           },
           {
-            "p": "krabby",
-            "how": "Level 7"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 7"
-          },
-          {
             "p": "wartortle",
             "how": "Level 7"
           },
@@ -3051,6 +3387,30 @@
           {
             "p": "seaking",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 1"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 1"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 9"
           }
         ]
       }
@@ -3135,14 +3495,6 @@
             "how": "Level 16"
           },
           {
-            "p": "krabby",
-            "how": "Level 16"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 16"
-          },
-          {
             "p": "wartortle",
             "how": "Level 16"
           },
@@ -3177,6 +3529,30 @@
           {
             "p": "seaking",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 16"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 16"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -3244,14 +3620,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "krabby",
-            "how": "Level 25"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 25"
-          },
-          {
             "p": "squirtle",
             "how": "Level 31"
           },
@@ -3294,6 +3662,30 @@
           {
             "p": "seaking",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 37"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 36"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 38"
           }
         ],
         "pp": 55
@@ -3427,6 +3819,18 @@
           {
             "p": "primeape",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "machop",
+            "how": "Level 22"
+          },
+          {
+            "p": "machoke",
+            "how": "Level 22"
+          },
+          {
+            "p": "machamp",
+            "how": "Level 22"
           }
         ]
       }
@@ -3600,20 +4004,8 @@
         "flavor": "The user focuses its mind to raise the Special Attack and Special Defense stats.",
         "learners": [
           {
-            "p": "drowzee",
-            "how": "Level 28"
-          },
-          {
             "p": "vulpix",
             "how": "Level 31"
-          },
-          {
-            "p": "ninetales",
-            "how": "Level 31"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 28"
           },
           {
             "p": "wartortle",
@@ -3666,6 +4058,14 @@
           {
             "p": "psyduck",
             "how": "Level 35"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 34"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 40"
           }
         ]
       }
@@ -3756,6 +4156,18 @@
           {
             "p": "clefable",
             "how": "Egg Level 12"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 22"
           }
         ]
       },
@@ -3822,6 +4234,22 @@
           {
             "p": "raichu",
             "how": "Level 26"
+          },
+          {
+            "p": "magnemite",
+            "how": "Level 25"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 26"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 1"
+          },
+          {
+            "p": "electrode",
+            "how": "Level 1"
           }
         ]
       }
@@ -3985,6 +4413,34 @@
           {
             "p": "bellossom",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 5"
           }
         ]
       },
@@ -4032,7 +4488,21 @@
         "effect": "Inflicts damage on the first turn then traps the opponent, causing them to lose 1/6 of their maximum HP after each turn, for 3-5 turns. While the attack is active neither Pokémon's move can miss the other and the user cannot use this move against another Pokémon.",
         "flavor": "The target is clamped and squeezed by the user’s shell for three to five turns.",
         "contact": true,
-        "pp": 25
+        "pp": 25,
+        "learners": [
+          {
+            "p": "shellder",
+            "how": "Level 23"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 13"
+          }
+        ]
       },
       "4": {
         "category": "Physical"
@@ -4080,7 +4550,21 @@
         ],
         "effect": "Boosts the Attack and Defense of an ally by one stage each.",
         "flavor": "The user coaches its ally, boosting their Attack and Defense stats.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "machop",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 22"
+          }
+        ]
       }
     },
     "name": "Coaching",
@@ -4167,14 +4651,6 @@
             "how": "Level 31"
           },
           {
-            "p": "tentacool",
-            "how": "Level 25"
-          },
-          {
-            "p": "drowzee",
-            "how": "Level 7"
-          },
-          {
             "p": "magmar",
             "how": "Level 39"
           },
@@ -4184,15 +4660,7 @@
           },
           {
             "p": "ninetales",
-            "how": "Level 13"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 7"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 25"
+            "how": "Level 17"
           },
           {
             "p": "ekans",
@@ -4241,6 +4709,42 @@
           {
             "p": "venomoth",
             "how": "Level 13"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 29"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 29"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 13"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 13"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 10"
           }
         ]
       }
@@ -4308,20 +4812,12 @@
         "flavor": "A weak telekinetic attack that may also leave the target confused.",
         "learners": [
           {
-            "p": "drowzee",
-            "how": "Level 4"
-          },
-          {
             "p": "vulpix",
             "how": "Level 16"
           },
           {
             "p": "ninetales",
-            "how": "Level 16"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 4"
+            "how": "Level 21"
           },
           {
             "p": "butterfree",
@@ -4370,6 +4866,22 @@
           {
             "p": "psyduck",
             "how": "Level 13"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 7"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 7"
           }
         ],
         "pp": 10
@@ -4434,16 +4946,8 @@
         "flavor": "The target is attacked with long tentacles or vines. It always lowers the target's Speed stat.",
         "learners": [
           {
-            "p": "tentacool",
-            "how": "Level 13"
-          },
-          {
             "p": "venusaur",
             "how": "Level 31"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 13"
           },
           {
             "p": "ivysaur",
@@ -4472,6 +4976,22 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 17"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 17"
+          },
+          {
+            "p": "onix",
+            "how": "Level 16"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 21"
           }
         ],
         "pp": 20
@@ -4686,20 +5206,12 @@
             "how": "Level 53"
           },
           {
-            "p": "diglett",
-            "how": "Level 22"
-          },
-          {
             "p": "machop",
             "how": "Level 28"
           },
           {
-            "p": "dugtrio",
-            "how": "Level 22"
-          },
-          {
             "p": "machamp",
-            "how": "Level 32"
+            "how": "Level 31"
           },
           {
             "p": "geodude",
@@ -4736,6 +5248,38 @@
           {
             "p": "primeape",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -4809,6 +5353,34 @@
           {
             "p": "ursaring",
             "how": "Level 16"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 22"
+          },
+          {
+            "p": "persian",
+            "how": "Level 22"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 22"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 25
@@ -4860,7 +5432,17 @@
         "effect": "Deals damage and has a 20% chance of lowering the target's Speed by one stage.",
         "flavor": "A large pincer is used to hammer the target. It may lower the target's Speed stat.",
         "contact": true,
-        "pp": 60
+        "pp": 60,
+        "learners": [
+          {
+            "p": "krabby",
+            "how": "Level 34"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 32"
+          }
+        ]
       },
       "4": {
         "category": "Physical"
@@ -4924,6 +5506,26 @@
           {
             "p": "primeape",
             "how": "Level 31"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "machop",
+            "how": "Level 31"
+          },
+          {
+            "p": "machoke",
+            "how": "Level 34"
+          },
+          {
+            "p": "machamp",
+            "how": "Level 36"
           }
         ]
       }
@@ -5004,6 +5606,26 @@
           {
             "p": "ursaring",
             "how": "Level 42"
+          },
+          {
+            "p": "persian",
+            "how": "Level 43"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 43"
+          },
+          {
+            "p": "gyarados",
+            "how": "Evolution"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 49"
+          },
+          {
+            "p": "arcanine",
+            "how": "Level 35"
           }
         ],
         "pp": 45
@@ -5074,6 +5696,34 @@
           {
             "p": "ursaring",
             "how": "Level 34"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 34"
           }
         ],
         "pp": 35
@@ -5130,6 +5780,18 @@
           {
             "p": "golem",
             "how": "Egg Level 30"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 49"
           }
         ]
       }
@@ -5357,6 +6019,14 @@
           {
             "p": "sandslash",
             "how": "Level 1"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 5"
           }
         ],
         "pp": 5,
@@ -5381,6 +6051,18 @@
         "learners": [
           {
             "p": "parasect",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 44"
+          },
+          {
+            "p": "ninetales",
             "how": "Egg Level 49"
           }
         ]
@@ -5417,6 +6099,38 @@
           {
             "p": "pidgeot",
             "how": "Egg Level 20"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 39"
           }
         ]
       }
@@ -5611,6 +6325,46 @@
           {
             "p": "oddish",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 28"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 28"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 10"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 10"
+          },
+          {
+            "p": "cubone",
+            "how": "Level 25"
+          },
+          {
+            "p": "marowak",
+            "how": "Level 25"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 17"
           }
         ],
         "pp": 30
@@ -5716,20 +6470,12 @@
             "how": "Level 22"
           },
           {
-            "p": "drowzee",
-            "how": "Level 19"
-          },
-          {
             "p": "vulpix",
             "how": "Level 19"
           },
           {
             "p": "ninetales",
-            "how": "Level 19"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 19"
+            "how": "Level 25"
           },
           {
             "p": "alakazam",
@@ -5790,6 +6536,30 @@
           {
             "p": "venomoth",
             "how": "Level 34"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 10"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 10"
           }
         ]
       }
@@ -5933,6 +6703,22 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 23"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 32"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -6087,48 +6873,28 @@
         "contact": true,
         "learners": [
           {
-            "p": "voltorb",
-            "how": "Level 27"
-          },
-          {
             "p": "cubone",
             "how": "Level 41"
           },
           {
             "p": "arcanine",
-            "how": "Level 35"
+            "how": "Level 43"
           },
           {
             "p": "growlithe",
-            "how": "Level 34"
+            "how": "Level 37"
           },
           {
             "p": "chansey",
             "how": "Level 54"
           },
           {
-            "p": "machoke",
-            "how": "Level 34"
-          },
-          {
-            "p": "machop",
-            "how": "Level 31"
-          },
-          {
-            "p": "machamp",
-            "how": "Level 37"
-          },
-          {
             "p": "snorlax",
             "how": "Level 48"
           },
           {
-            "p": "electrode",
-            "how": "Level 27"
-          },
-          {
             "p": "marowak",
-            "how": "Level 41"
+            "how": "Level 49"
           },
           {
             "p": "ivysaur",
@@ -6249,6 +7015,42 @@
           {
             "p": "primeape",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 31"
+          },
+          {
+            "p": "electrode",
+            "how": "Level 31"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "onix",
+            "how": "Level 43"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 57"
           }
         ],
         "pp": 80
@@ -6285,7 +7087,25 @@
         ],
         "contact": true,
         "flavor": "Two legs are used to quickly kick the target twice in one turn.",
-        "pp": 30
+        "pp": 30,
+        "learners": [
+          {
+            "p": "jolteon",
+            "how": "Level 42"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 10"
+          }
+        ]
       }
     },
     "name": "Double Kick",
@@ -6373,6 +7193,18 @@
           {
             "p": "crobat",
             "how": "Level 33"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 46"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 25
@@ -6440,6 +7272,18 @@
           {
             "p": "arbok",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 50"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -6555,6 +7399,22 @@
           {
             "p": "arbok",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 50"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -6616,6 +7476,14 @@
           {
             "p": "charizard",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 50
@@ -6649,6 +7517,18 @@
           {
             "p": "charizard",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 55"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 50
@@ -6725,10 +7605,6 @@
         "flavor": "A vicious attack with a scaly tail. It may lower the target's Defense stat.",
         "learners": [
           {
-            "p": "gyarados",
-            "how": "Level 55"
-          },
-          {
             "p": "charizard",
             "how": "Level 44"
           },
@@ -6767,6 +7643,18 @@
           {
             "p": "nidoking",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 50"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 50
@@ -6826,14 +7714,6 @@
             "how": "Level 35"
           },
           {
-            "p": "drowzee",
-            "how": "Level 22"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 22"
-          },
-          {
             "p": "haunter",
             "how": "Level 38"
           },
@@ -6872,6 +7752,14 @@
           {
             "p": "politoed",
             "how": "Egg Level 34"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 25"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 25"
           }
         ]
       }
@@ -7007,6 +7895,14 @@
           {
             "p": "seaking",
             "how": "Evolution"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 40
@@ -7092,6 +7988,18 @@
           {
             "p": "primeape",
             "how": "Egg Level 51"
+          },
+          {
+            "p": "machop",
+            "how": "Level 40"
+          },
+          {
+            "p": "machoke",
+            "how": "Level 46"
+          },
+          {
+            "p": "machamp",
+            "how": "Level 51"
           }
         ]
       }
@@ -7147,15 +8055,7 @@
         "learners": [
           {
             "p": "onix",
-            "how": "Level 31"
-          },
-          {
-            "p": "diglett",
-            "how": "Level 25"
-          },
-          {
-            "p": "dugtrio",
-            "how": "Level 25"
+            "how": "Level 40"
           },
           {
             "p": "venusaur",
@@ -7232,6 +8132,38 @@
           {
             "p": "sandslash",
             "how": "TM26"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 37"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 42"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 53"
           }
         ],
         "pp": 100
@@ -7319,7 +8251,21 @@
         "effect": "Causes an Electric Terrain that lasts for five turns.",
         "flavor": "The terrain becomes electrified for five turns, powering up Electric-type moves.",
         "contact": false,
-        "pp": 100
+        "pp": 100,
+        "learners": [
+          {
+            "p": "magnemite",
+            "how": "Level 31"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 34"
+          },
+          {
+            "p": "electrode",
+            "how": "Evolution"
+          }
+        ]
       }
     },
     "name": "Electric Terrain",
@@ -7420,7 +8366,49 @@
       "3": {
         "flavor": "The target is attacked with small flames. The target may suffer a burn.",
         "contact": false,
-        "pp": 10
+        "pp": 10,
+        "learners": [
+          {
+            "p": "magcargo",
+            "how": "Level 9"
+          },
+          {
+            "p": "arcanine",
+            "how": "Level 4"
+          },
+          {
+            "p": "growlithe",
+            "how": "Level 4"
+          },
+          {
+            "p": "slugma",
+            "how": "Level 9"
+          },
+          {
+            "p": "vulpix",
+            "how": "Level 1"
+          },
+          {
+            "p": "ninetales",
+            "how": "Level 1"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 31"
+          },
+          {
+            "p": "charmander",
+            "how": "Level 7"
+          },
+          {
+            "p": "charmeleon",
+            "how": "Level 7"
+          },
+          {
+            "p": "charizard",
+            "how": "Level 7"
+          }
+        ]
       }
     },
     "name": "Ember",
@@ -7481,6 +8469,14 @@
           {
             "p": "psyduck",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 75
@@ -7514,6 +8510,14 @@
           {
             "p": "beedrill",
             "how": "Level 42"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 17"
           }
         ],
         "pp": 100
@@ -7570,6 +8574,22 @@
           {
             "p": "seaking",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -7654,10 +8674,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "voltorb",
-            "how": "Level 37"
-          },
-          {
             "p": "koffing",
             "how": "Level 48"
           },
@@ -7688,6 +8704,18 @@
           {
             "p": "graveler",
             "how": "Level 60"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 58"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 37"
           }
         ],
         "pp": 200,
@@ -7743,6 +8771,34 @@
           {
             "p": "butterfree",
             "how": "Level 42"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 45
@@ -7777,6 +8833,18 @@
           {
             "p": "crobat",
             "how": "Level 47"
+          },
+          {
+            "p": "persian",
+            "how": "Level 47"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 48"
+          },
+          {
+            "p": "arcanine",
+            "how": "Evolution"
           }
         ],
         "pp": 100
@@ -7906,6 +8974,18 @@
           {
             "p": "primeape",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 4"
+          },
+          {
+            "p": "persian",
+            "how": "Level 4"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 4"
           }
         ],
         "pp": 20
@@ -7970,6 +9050,14 @@
           {
             "p": "teddiursa",
             "how": "Level 31"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -8005,6 +9093,14 @@
           },
           {
             "p": "sandslash",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "marowak",
             "how": "Egg Level 13"
           }
         ]
@@ -8116,6 +9212,34 @@
           {
             "p": "ursaring",
             "how": "Level 19"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 25"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 26"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 17"
           }
         ],
         "pp": 25
@@ -8178,11 +9302,11 @@
         "learners": [
           {
             "p": "arcanine",
-            "how": "Level 39"
+            "how": "Level 47"
           },
           {
             "p": "growlithe",
-            "how": "Level 37"
+            "how": "Level 40"
           },
           {
             "p": "charizard",
@@ -8195,6 +9319,14 @@
           {
             "p": "charmander",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "vulpix",
+            "how": "Level 34"
+          },
+          {
+            "p": "ninetales",
+            "how": "Level 57"
           }
         ],
         "pp": 90
@@ -8331,6 +9463,46 @@
           {
             "p": "crobat",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "growlithe",
+            "how": "Level 16"
+          },
+          {
+            "p": "arcanine",
+            "how": "Level 16"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 30
@@ -8479,6 +9651,22 @@
           {
             "p": "primeape",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 32"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 40
@@ -8566,7 +9754,7 @@
           },
           {
             "p": "ninetales",
-            "how": "Level 22"
+            "how": "Level 29"
           },
           {
             "p": "flareon",
@@ -8677,7 +9865,25 @@
         "effect": "Always makes the target faint. Accuracy increases if the user is a higher level than the target.",
         "flavor": "The target is dropped into a fissure. The target faints if it hits.",
         "contact": false,
-        "pp": 250
+        "pp": 250,
+        "learners": [
+          {
+            "p": "onix",
+            "how": "Level 49"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 40"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 50"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 65"
+          }
+        ]
       }
     },
     "name": "Fissure",
@@ -8738,6 +9944,22 @@
           {
             "p": "primeape",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "magikarp",
+            "how": "Level 25"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 25"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 43"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 48"
           }
         ],
         "pp": 50
@@ -8766,7 +9988,17 @@
       "3": {
         "flavor": "The user makes a fiery charge at the target. It may cause a burn.",
         "contact": true,
-        "pp": 25
+        "pp": 25,
+        "learners": [
+          {
+            "p": "growlithe",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 13"
+          }
+        ]
       },
       "4": {
         "category": "Physical"
@@ -8869,7 +10101,7 @@
           },
           {
             "p": "ninetales",
-            "how": "Level 28"
+            "how": "Level 37"
           },
           {
             "p": "flareon",
@@ -9024,6 +10256,22 @@
           {
             "p": "raichu",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 5
@@ -9095,6 +10343,14 @@
           {
             "p": "clefable",
             "how": "Egg Level 27"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 17"
           }
         ]
       }
@@ -9258,7 +10514,7 @@
           },
           {
             "p": "machoke",
-            "how": "Level 22"
+            "how": "Level 7"
           },
           {
             "p": "hitmonlee",
@@ -9266,11 +10522,11 @@
           },
           {
             "p": "machop",
-            "how": "Level 22"
+            "how": "Level 7"
           },
           {
             "p": "machamp",
-            "how": "Level 22"
+            "how": "Level 7"
           },
           {
             "p": "spearow",
@@ -9303,6 +10559,22 @@
           {
             "p": "primeape",
             "how": "Evolution"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 17"
           }
         ]
       }
@@ -9348,6 +10620,18 @@
           {
             "p": "poliwrath",
             "how": "Level 55"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 50"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 56"
           }
         ]
       }
@@ -9780,6 +11064,14 @@
           {
             "p": "sandslash",
             "how": "Level 41"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 7"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 7"
           }
         ],
         "power": 30,
@@ -9883,20 +11175,12 @@
         "contact": true,
         "learners": [
           {
-            "p": "meowth",
-            "how": "Level 13"
-          },
-          {
             "p": "vulpix",
             "how": "Level 7"
           },
           {
             "p": "ninetales",
-            "how": "Level 7"
-          },
-          {
-            "p": "persian",
-            "how": "Level 13"
+            "how": "Level 9"
           },
           {
             "p": "pidgeotto",
@@ -9969,6 +11253,34 @@
           {
             "p": "primeape",
             "how": "Level 10"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 13"
+          },
+          {
+            "p": "persian",
+            "how": "Level 13"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 13"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 13"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 13"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 20
@@ -10186,6 +11498,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 38"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 38"
           }
         ],
         "pp": 55
@@ -10232,6 +11552,18 @@
           {
             "p": "arbok",
             "how": "Level 16"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -10452,20 +11784,12 @@
             "how": "Level 30"
           },
           {
-            "p": "diglett",
-            "how": "Level 4"
-          },
-          {
             "p": "doduo",
             "how": "Level 20"
           },
           {
             "p": "dodrio",
             "how": "Level 20"
-          },
-          {
-            "p": "dugtrio",
-            "how": "Level 4"
           },
           {
             "p": "dewgong",
@@ -10534,6 +11858,22 @@
           {
             "p": "politoed",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 4"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 4"
+          },
+          {
+            "p": "cubone",
+            "how": "Level 1"
+          },
+          {
+            "p": "marowak",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -10709,7 +12049,21 @@
         "flavor": "A vicious, tearing attack with big pincers. The target faints instantly if this attack hits.",
         "contact": true,
         "effect": "Always makes the target faint. Accuracy increases if the user is a higher level than the target.",
-        "pp": 250
+        "pp": 250,
+        "learners": [
+          {
+            "p": "pinsir",
+            "how": "Level 30"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 49"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 56"
+          }
+        ]
       }
     },
     "name": "Guillotine",
@@ -10801,6 +12155,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 46"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 53"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 58"
           }
         ],
         "pp": 80
@@ -11104,6 +12466,22 @@
           {
             "p": "sandslash",
             "how": "Level 10"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 4"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 4"
+          },
+          {
+            "p": "onix",
+            "how": "Level 1"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -11158,20 +12536,12 @@
         "contact": false,
         "learners": [
           {
-            "p": "drowzee",
-            "how": "Level 25"
-          },
-          {
             "p": "koffing",
             "how": "Level 45"
           },
           {
             "p": "vaporeon",
             "how": "Level 44"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 25"
           },
           {
             "p": "weezing",
@@ -11216,6 +12586,22 @@
           {
             "p": "seaking",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -11322,10 +12708,6 @@
             "how": "Level 19"
           },
           {
-            "p": "voltorb",
-            "how": "Level 13"
-          },
-          {
             "p": "slowbro",
             "how": "Level 22"
           },
@@ -11342,35 +12724,7 @@
             "how": "Level 22"
           },
           {
-            "p": "drowzee",
-            "how": "Level 10"
-          },
-          {
-            "p": "magneton",
-            "how": "Level 13"
-          },
-          {
-            "p": "diglett",
-            "how": "Level 10"
-          },
-          {
-            "p": "dugtrio",
-            "how": "Level 10"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 10"
-          },
-          {
-            "p": "electrode",
-            "how": "Level 13"
-          },
-          {
             "p": "marowak",
-            "how": "Level 13"
-          },
-          {
-            "p": "magnemite",
             "how": "Level 13"
           },
           {
@@ -11488,6 +12842,46 @@
           {
             "p": "venomoth",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 19"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 19"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 15"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 15"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 25
@@ -11525,6 +12919,18 @@
           {
             "p": "golem",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -11636,7 +13042,17 @@
         "priority": 5,
         "effect": "Boosts the power of an ally's attack by 50%. Has +5 priority.",
         "flavor": "A move that boosts the power of the ally’s attack in a battle.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "growlithe",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 25"
+          }
+        ]
       },
       "4": {
         "type": "Normal",
@@ -11675,6 +13091,30 @@
         "learners": [
           {
             "p": "parasect",
+            "how": "Evolution"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "ninetales",
             "how": "Evolution"
           }
         ]
@@ -12445,7 +13885,17 @@
         ],
         "effect": "Raises the user and ally's Attack by one stage each.",
         "flavor": "The user howls to raise its spirit and boost its Attack stat.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "growlithe",
+            "how": "Level 25"
+          },
+          {
+            "p": "arcanine",
+            "how": "Level 25"
+          }
+        ]
       }
     },
     "name": "Howl",
@@ -12593,20 +14043,8 @@
             "how": "Level 46"
           },
           {
-            "p": "gyarados",
-            "how": "Level 65"
-          },
-          {
-            "p": "tentacool",
-            "how": "Level 49"
-          },
-          {
             "p": "staryu",
             "how": "Level 47"
-          },
-          {
-            "p": "krabby",
-            "how": "Level 31"
           },
           {
             "p": "kabuto",
@@ -12635,14 +14073,6 @@
           {
             "p": "vaporeon",
             "how": "Level 54"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 32"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 53"
           },
           {
             "p": "wartortle",
@@ -12675,6 +14105,26 @@
           {
             "p": "seaking",
             "how": "Level 39"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 65"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 53"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 58"
           }
         ],
         "pp": 90
@@ -12730,10 +14180,6 @@
         "contact": false,
         "flavor": "A severely damaging attack that makes the user rest on the next turn.",
         "learners": [
-          {
-            "p": "gyarados",
-            "how": "Level 70"
-          },
           {
             "p": "dragonite",
             "how": "Level 60"
@@ -12825,6 +14271,10 @@
           {
             "p": "venomoth",
             "how": "TM50"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 70"
           }
         ],
         "pp": 150
@@ -12916,27 +14366,11 @@
         "learners": [
           {
             "p": "arcanine",
-            "how": "Level 25"
-          },
-          {
-            "p": "gyarados",
-            "how": "Level 50"
+            "how": "Level 28"
           },
           {
             "p": "growlithe",
-            "how": "Level 25"
-          },
-          {
-            "p": "onix",
-            "how": "Level 22"
-          },
-          {
-            "p": "meowth",
-            "how": "Level 31"
-          },
-          {
-            "p": "persian",
-            "how": "Level 31"
+            "how": "Level 28"
           },
           {
             "p": "rattata",
@@ -12981,6 +14415,18 @@
           {
             "p": "crobat",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 31"
+          },
+          {
+            "p": "persian",
+            "how": "Level 31"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 31"
           }
         ],
         "pp": 40
@@ -13066,6 +14512,26 @@
           {
             "p": "politoed",
             "how": "Level 24"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 45
@@ -13196,6 +14662,38 @@
           {
             "p": "politoed",
             "how": "Level 10"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 1"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 1"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 17"
           }
         ]
       }
@@ -13336,6 +14834,10 @@
           {
             "p": "seaking",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 65"
           }
         ],
         "pp": 55
@@ -13446,6 +14948,30 @@
           {
             "p": "crobat",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -13567,6 +15093,22 @@
           {
             "p": "primeape",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 32"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 40
@@ -13719,7 +15261,17 @@
         ],
         "effect": "Opponents are unable to use moves the user knows.",
         "flavor": "Prevents foes from using any move that is also known by the user.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "hypno",
+            "how": "Level 48"
+          },
+          {
+            "p": "ninetales",
+            "how": "Level 45"
+          }
+        ]
       }
     },
     "name": "Imprison",
@@ -13764,7 +15316,17 @@
         "effect": "Deals damage and burns the target.",
         "flavor": "An intense razing fire engulfs the target to inflict damage and burn.",
         "contact": false,
-        "pp": 120
+        "pp": 120,
+        "learners": [
+          {
+            "p": "vulpix",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 57"
+          }
+        ]
       }
     },
     "name": "Inferno",
@@ -13933,6 +15495,26 @@
           {
             "p": "sandslash",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "steelix",
+            "how": "Evolution"
           }
         ]
       }
@@ -13986,6 +15568,26 @@
           {
             "p": "ursaring",
             "how": "Egg Level 42"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 35"
           }
         ],
         "pp": 45
@@ -14111,6 +15713,46 @@
           {
             "p": "seaking",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 37"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 50
@@ -14171,6 +15813,9 @@
             "p": "primeape",
             "how": "Level 1"
           }
+        ],
+        "tags": [
+          "Punching"
         ]
       }
     },
@@ -14300,6 +15945,14 @@
           {
             "p": "primeape",
             "how": "Level 13"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -14393,6 +16046,18 @@
           {
             "p": "poliwrath",
             "how": "Egg Level 23"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -14858,10 +16523,6 @@
             "how": "Level 50"
           },
           {
-            "p": "gyarados",
-            "how": "Level 50"
-          },
-          {
             "p": "shellder",
             "how": "Level 39"
           },
@@ -14871,7 +16532,7 @@
           },
           {
             "p": "machoke",
-            "how": "Level 10"
+            "how": "Level 1"
           },
           {
             "p": "magmar",
@@ -14915,15 +16576,11 @@
           },
           {
             "p": "machop",
-            "how": "Level 10"
+            "how": "Level 1"
           },
           {
             "p": "machamp",
-            "how": "Level 10"
-          },
-          {
-            "p": "persian",
-            "how": "Level 30"
+            "how": "Level 1"
           },
           {
             "p": "marowak",
@@ -14996,6 +16653,38 @@
           {
             "p": "primeape",
             "how": "Level 1"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "gyarados",
+            "how": "Evolution"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 1"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 1"
+          },
+          {
+            "p": "growlithe",
+            "how": "Level 1"
+          },
+          {
+            "p": "arcanine",
+            "how": "Level 1"
           }
         ],
         "pp": 1,
@@ -15052,6 +16741,18 @@
           {
             "p": "alakazam",
             "how": "Egg Level 36"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 53"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 48"
+          },
+          {
+            "p": "ninetales",
+            "how": "Level 41"
           }
         ]
       }
@@ -15111,23 +16812,15 @@
         "learners": [
           {
             "p": "arcanine",
-            "how": "Level 10"
+            "how": "Level 7"
           },
           {
             "p": "growlithe",
-            "how": "Level 10"
+            "how": "Level 7"
           },
           {
             "p": "jynx",
             "how": "Level 18"
-          },
-          {
-            "p": "meowth",
-            "how": "Level 19"
-          },
-          {
-            "p": "persian",
-            "how": "Level 19"
           },
           {
             "p": "ivysaur",
@@ -15192,6 +16885,18 @@
           {
             "p": "politoed",
             "how": "Level 16"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 19"
+          },
+          {
+            "p": "persian",
+            "how": "Level 19"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 19"
           }
         ],
         "pp": 25
@@ -15277,14 +16982,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "voltorb",
-            "how": "Level 25"
-          },
-          {
-            "p": "tentacool",
-            "how": "Level 37"
-          },
-          {
             "p": "staryu",
             "how": "Level 42"
           },
@@ -15299,14 +16996,6 @@
           {
             "p": "zapdos",
             "how": "Level 60"
-          },
-          {
-            "p": "electrode",
-            "how": "Level 25"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 38"
           },
           {
             "p": "wartortle",
@@ -15347,6 +17036,42 @@
           {
             "p": "alakazam",
             "how": "Level 31"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -15364,7 +17089,17 @@
         "effect": "User's next moves against the target are guaranteed to hit. Effect ends after either Pokémon is removed from battle."
       },
       "3": {
-        "flavor": "The user locks on to the target, making sure every move hits the target."
+        "flavor": "The user locks on to the target, making sure every move hits the target.",
+        "learners": [
+          {
+            "p": "magnemite",
+            "how": "Level 34"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 38"
+          }
+        ]
       }
     },
     "name": "Lock-On",
@@ -15456,15 +17191,15 @@
         "learners": [
           {
             "p": "machoke",
-            "how": "Level 7"
+            "how": "Level 10"
           },
           {
             "p": "machop",
-            "how": "Level 7"
+            "how": "Level 10"
           },
           {
             "p": "machamp",
-            "how": "Level 7"
+            "how": "Level 10"
           },
           {
             "p": "mankey",
@@ -15554,6 +17289,18 @@
           {
             "p": "primeape",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -15598,6 +17345,22 @@
           {
             "p": "alakazam",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 40"
           }
         ]
       }
@@ -15708,7 +17471,17 @@
         "effect": "Deals damage and never misses.",
         "flavor": "The user launches a steel bomb that will not miss.",
         "contact": false,
-        "pp": 25
+        "pp": 25,
+        "learners": [
+          {
+            "p": "magnemite",
+            "how": "Level 10"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 10"
+          }
+        ]
       }
     },
     "name": "Magnet Bomb",
@@ -15730,7 +17503,25 @@
         "target": "others",
         "flavor": "A ground-shaking attack against all standing Pokémon. The power is equal to the user's level.",
         "contact": false,
-        "pp": 50
+        "pp": 50,
+        "learners": [
+          {
+            "p": "diglett",
+            "how": "Level 28"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 30"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 33"
+          }
+        ]
       }
     },
     "name": "Magnitude",
@@ -15788,6 +17579,42 @@
           {
             "p": "ursaring",
             "how": "Egg Level 34"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 32"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -15944,6 +17771,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 40
@@ -16080,10 +17915,6 @@
             "how": "Level 13"
           },
           {
-            "p": "hypno",
-            "how": "Level 26"
-          },
-          {
             "p": "raichu",
             "how": "Egg Level 21"
           },
@@ -16130,6 +17961,10 @@
           {
             "p": "primeape",
             "how": "Level 22"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 32"
           }
         ],
         "pp": 30
@@ -16228,6 +18063,14 @@
           {
             "p": "parasect",
             "how": "Egg Level 49"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -16300,6 +18143,34 @@
           {
             "p": "ursaring",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 31"
+          },
+          {
+            "p": "kingler",
+            "how": "Evolution"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 34"
           }
         ],
         "pp": 40
@@ -16335,7 +18206,21 @@
           "Sound"
         ],
         "flavor": "A horrible metallic screech is used to sharply lower the target's Special Defense.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "magnemite",
+            "how": "Level 19"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 19"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 41"
+          }
+        ]
       }
     },
     "name": "Metal Sound",
@@ -16376,6 +18261,18 @@
           {
             "p": "clefable",
             "how": "Level 61"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 41"
           }
         ]
       }
@@ -16425,6 +18322,14 @@
           {
             "p": "clefable",
             "how": "Level 36"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 28"
           }
         ]
       }
@@ -16496,6 +18401,14 @@
           {
             "p": "clefable",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -16555,6 +18468,30 @@
           {
             "p": "venomoth",
             "how": "Egg Level 30"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 28"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 28"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 17"
           }
         ]
       }
@@ -16719,6 +18656,14 @@
           {
             "p": "clefable",
             "how": "Level 16"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -16751,6 +18696,22 @@
           {
             "p": "alakazam",
             "how": "Egg Level 51"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 40"
           }
         ]
       }
@@ -17092,6 +19053,30 @@
           {
             "p": "seaking",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 19"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 19"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 22"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 22"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 25
@@ -17191,6 +19176,30 @@
           {
             "p": "seaking",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 7"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 7"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 5"
           }
         ],
         "pp": 5
@@ -17278,6 +19287,22 @@
           },
           {
             "p": "seaking",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 13"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 13"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "dugtrio",
             "how": "Egg Level 7"
           }
         ]
@@ -17428,6 +19453,22 @@
           {
             "p": "parasect",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 36"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -17481,6 +19522,22 @@
           {
             "p": "ursaring",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "persian",
+            "how": "Evolution"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 30"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -17515,6 +19572,14 @@
           {
             "p": "parasect",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "hypno",
+            "how": "Evolution"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 49"
           }
         ]
       }
@@ -17592,10 +19657,6 @@
         "flavor": "The user rampages about for two to three turns, then becomes confused.",
         "learners": [
           {
-            "p": "gyarados",
-            "how": "Level 50"
-          },
-          {
             "p": "dragonite",
             "how": "Level 45"
           },
@@ -17634,6 +19695,18 @@
           {
             "p": "primeape",
             "how": "Level 47"
+          },
+          {
+            "p": "gyarados",
+            "how": "Evolution"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 57"
           }
         ],
         "pp": 100
@@ -17741,6 +19814,18 @@
           {
             "p": "venomoth",
             "how": "Egg Level 42"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 49"
           }
         ]
       }
@@ -17887,7 +19972,21 @@
       },
       "3": {
         "flavor": "Numerous coins are hurled at the target. Money is earned after battle.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "meowth",
+            "how": "Level 16"
+          },
+          {
+            "p": "persian",
+            "how": "Level 16"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 16"
+          }
+        ]
       }
     },
     "name": "Pay Day",
@@ -18012,6 +20111,14 @@
           {
             "p": "politoed",
             "how": "Level 44"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -18414,6 +20521,14 @@
           {
             "p": "ivysaur",
             "how": "Tutor"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -18692,6 +20807,14 @@
           {
             "p": "seaking",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 1"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 1"
           }
         ],
         "pp": 5
@@ -18745,6 +20868,14 @@
           {
             "p": "sandshrew",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 50
@@ -18772,7 +20903,29 @@
       },
       "3": {
         "category": "Special",
-        "pp": 90
+        "pp": 90,
+        "learners": [
+          {
+            "p": "cubone",
+            "how": "Tutor"
+          },
+          {
+            "p": "marowak",
+            "how": "Tutor"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 54"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 53"
+          }
+        ]
       }
     },
     "name": "Poltergeist",
@@ -18897,6 +21050,30 @@
           {
             "p": "politoed",
             "how": "Level 1"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 1"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 1"
+          },
+          {
+            "p": "cubone",
+            "how": "Level 1"
+          },
+          {
+            "p": "marowak",
+            "how": "Level 1"
+          },
+          {
+            "p": "onix",
+            "how": "Level 1"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -18968,6 +21145,18 @@
           {
             "p": "raichu",
             "how": "Level 56"
+          },
+          {
+            "p": "magnemite",
+            "how": "Level 43"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 50"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 110
@@ -19167,6 +21356,46 @@
           {
             "p": "seaking",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 16"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 16"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 30
@@ -19236,6 +21465,14 @@
           {
             "p": "psyduck",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 22"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 22"
           }
         ]
       }
@@ -19330,16 +21567,8 @@
             "how": "Level 48"
           },
           {
-            "p": "drowzee",
-            "how": "Level 31"
-          },
-          {
             "p": "ninetales",
-            "how": "Level 39"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 32"
+            "how": "Level 53"
           },
           {
             "p": "mewtwo",
@@ -19400,6 +21629,14 @@
           {
             "p": "venomoth",
             "how": "TM29"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 37"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 44"
           }
         ],
         "pp": 55
@@ -19435,6 +21672,10 @@
           {
             "p": "alakazam",
             "how": "Level 61"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 52"
           }
         ]
       }
@@ -19498,14 +21739,6 @@
         "pp": 50,
         "learners": [
           {
-            "p": "drowzee",
-            "how": "Level 16"
-          },
-          {
-            "p": "hypno",
-            "how": "Level 16"
-          },
-          {
             "p": "cleffa",
             "how": "Level 13"
           },
@@ -19524,6 +21757,14 @@
           {
             "p": "alakazam",
             "how": "Level 46"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 31"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 36"
           }
         ]
       }
@@ -19615,6 +21856,34 @@
           {
             "p": "primeape",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -19757,16 +22026,12 @@
             "how": "Level 7"
           },
           {
-            "p": "meowth",
-            "how": "Level 10"
-          },
-          {
             "p": "vulpix",
-            "how": "Level 10"
+            "how": "Level 4"
           },
           {
             "p": "ninetales",
-            "how": "Level 10"
+            "how": "Level 5"
           },
           {
             "p": "eevee",
@@ -19791,10 +22056,6 @@
           {
             "p": "electrode",
             "how": "Level 11"
-          },
-          {
-            "p": "persian",
-            "how": "Level 10"
           },
           {
             "p": "pidgeotto",
@@ -19855,6 +22116,26 @@
           {
             "p": "primeape",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 10"
+          },
+          {
+            "p": "persian",
+            "how": "Level 10"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 10"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 20
@@ -19973,15 +22254,11 @@
         "learners": [
           {
             "p": "cubone",
-            "how": "Level 29"
-          },
-          {
-            "p": "gyarados",
-            "how": "Level 60"
+            "how": "Level 33"
           },
           {
             "p": "onix",
-            "how": "Level 34"
+            "how": "Level 19"
           },
           {
             "p": "tauros",
@@ -20005,7 +22282,7 @@
           },
           {
             "p": "marowak",
-            "how": "Level 29"
+            "how": "Level 34"
           },
           {
             "p": "charmeleon",
@@ -20066,6 +22343,34 @@
           {
             "p": "primeape",
             "how": "Level 7"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 55"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 25"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 25
@@ -20118,6 +22423,14 @@
           {
             "p": "poliwrath",
             "how": "Level 31"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 60"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 40"
           }
         ],
         "pp": 100
@@ -20159,7 +22472,7 @@
         "learners": [
           {
             "p": "machamp",
-            "how": "Level 47"
+            "how": "Level 56"
           },
           {
             "p": "graveler",
@@ -20219,6 +22532,22 @@
           {
             "p": "sandslash",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 3"
+          },
+          {
+            "p": "electrode",
+            "how": "Level 3"
           }
         ],
         "pp": 10
@@ -20503,10 +22832,6 @@
             "how": "Level 33"
           },
           {
-            "p": "tentacool",
-            "how": "Level 45"
-          },
-          {
             "p": "staryu",
             "how": "Level 27"
           },
@@ -20515,20 +22840,8 @@
             "how": "Level 33"
           },
           {
-            "p": "krabby",
-            "how": "Level 28"
-          },
-          {
             "p": "mewtwo",
             "how": "Level 70"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 28"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 48"
           },
           {
             "p": "porygon",
@@ -20537,6 +22850,22 @@
           {
             "p": "wartortle",
             "how": "Egg Level 47"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 44"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 49"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 53"
           }
         ],
         "pp": 100
@@ -20694,6 +23023,22 @@
           {
             "p": "psyduck",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 44"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 53"
           }
         ]
       }
@@ -20876,6 +23221,14 @@
           {
             "p": "primeape",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 17"
           }
         ]
       }
@@ -21059,6 +23412,34 @@
           {
             "p": "primeape",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 55"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 31"
           }
         ],
         "pp": 50
@@ -21091,6 +23472,18 @@
           {
             "p": "primeape",
             "how": "Egg Level 47"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 31"
           }
         ]
       }
@@ -21141,6 +23534,26 @@
           {
             "p": "ursaring",
             "how": "Level 38"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "growlithe",
+            "how": "Level 10"
+          },
+          {
+            "p": "arcanine",
+            "how": "Level 10"
           }
         ]
       }
@@ -21191,7 +23604,7 @@
         "learners": [
           {
             "p": "onix",
-            "how": "Level 28"
+            "how": "Level 34"
           },
           {
             "p": "geodude",
@@ -21204,6 +23617,26 @@
           {
             "p": "golem",
             "how": "Level 35"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 45"
           }
         ]
       },
@@ -21313,6 +23746,18 @@
           {
             "p": "golem",
             "how": "Level 9"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 9"
           }
         ]
       }
@@ -21350,7 +23795,7 @@
         "learners": [
           {
             "p": "onix",
-            "how": "Level 16"
+            "how": "Level 22"
           },
           {
             "p": "geodude",
@@ -21363,6 +23808,38 @@
           {
             "p": "golem",
             "how": "Level 25"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 29"
           }
         ]
       }
@@ -21465,6 +23942,22 @@
           {
             "p": "sandslash",
             "how": "Level 7"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 9"
+          },
+          {
+            "p": "electrode",
+            "how": "Level 9"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 20,
@@ -21542,6 +24035,30 @@
           {
             "p": "clefable",
             "how": "Egg Level 52"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 41"
           }
         ]
       }
@@ -21604,14 +24121,6 @@
             "how": "Level 4"
           },
           {
-            "p": "krabby",
-            "how": "Level 4"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 4"
-          },
-          {
             "p": "pidgeotto",
             "how": "Level 4"
           },
@@ -21634,6 +24143,38 @@
           {
             "p": "sandslash",
             "how": "Level 4"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 4"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 4"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 1"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 1"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -21670,7 +24211,25 @@
             }
           }
         },
-        "pp": 30
+        "pp": 30,
+        "learners": [
+          {
+            "p": "diglett",
+            "how": "Level 19"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 19"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 53"
+          }
+        ]
       },
       "4": {
         "category": "Special"
@@ -21703,6 +24262,14 @@
           {
             "p": "sandshrew",
             "how": "Level 31"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 38"
           }
         ]
       }
@@ -21734,6 +24301,14 @@
           {
             "p": "sandslash",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 34"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 38"
           }
         ]
       }
@@ -21865,14 +24440,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "gyarados",
-            "how": "Level 50"
-          },
-          {
-            "p": "persian",
-            "how": "Level 35"
-          },
-          {
             "p": "arbok",
             "how": "Evolution"
           },
@@ -21935,6 +24502,46 @@
           {
             "p": "primeape",
             "how": "Level 19"
+          },
+          {
+            "p": "persian",
+            "how": "Level 39"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 39"
+          },
+          {
+            "p": "gyarados",
+            "how": "Evolution"
+          },
+          {
+            "p": "machop",
+            "how": "Level 37"
+          },
+          {
+            "p": "machoke",
+            "how": "Level 42"
+          },
+          {
+            "p": "machamp",
+            "how": "Level 46"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 10"
           }
         ]
       }
@@ -22034,6 +24641,34 @@
           {
             "p": "primeape",
             "how": "Egg Level 1"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 1"
+          },
+          {
+            "p": "persian",
+            "how": "Level 1"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 1"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 1"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 1"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 1
@@ -22182,7 +24817,7 @@
         "learners": [
           {
             "p": "voltorb",
-            "how": "Level 15"
+            "how": "Level 17"
           },
           {
             "p": "grimer",
@@ -22190,11 +24825,11 @@
           },
           {
             "p": "cubone",
-            "how": "Level 25"
+            "how": "Level 29"
           },
           {
             "p": "onix",
-            "how": "Level 25"
+            "how": "Level 31"
           },
           {
             "p": "pidgey",
@@ -22205,44 +24840,20 @@
             "how": "Level 37"
           },
           {
-            "p": "magneton",
-            "how": "Level 19"
-          },
-          {
-            "p": "diglett",
-            "how": "Level 19"
-          },
-          {
-            "p": "meowth",
-            "how": "Level 22"
-          },
-          {
-            "p": "dugtrio",
-            "how": "Level 19"
-          },
-          {
             "p": "muk",
             "how": "Level 53"
           },
           {
             "p": "electrode",
-            "how": "Level 15"
-          },
-          {
-            "p": "persian",
-            "how": "Level 22"
+            "how": "Level 17"
           },
           {
             "p": "marowak",
-            "how": "Level 25"
+            "how": "Level 29"
           },
           {
             "p": "pidgeot",
             "how": "Level 20"
-          },
-          {
-            "p": "magnemite",
-            "how": "Level 19"
           },
           {
             "p": "pidgeotto",
@@ -22315,6 +24926,26 @@
           {
             "p": "primeape",
             "how": "Level 28"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 22"
+          },
+          {
+            "p": "persian",
+            "how": "Level 22"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 22"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -22371,15 +25002,15 @@
           },
           {
             "p": "machoke",
-            "how": "Level 26"
+            "how": "Level 16"
           },
           {
             "p": "machop",
-            "how": "Level 25"
+            "how": "Level 16"
           },
           {
             "p": "machamp",
-            "how": "Level 27"
+            "how": "Level 16"
           },
           {
             "p": "graveler",
@@ -22487,19 +25118,11 @@
           },
           {
             "p": "magneton",
-            "how": "Level 44"
+            "how": "Level 54"
           },
           {
             "p": "koffing",
             "how": "Level 40"
-          },
-          {
-            "p": "krabby",
-            "how": "Level 34"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 36"
           },
           {
             "p": "electrode",
@@ -22511,7 +25134,7 @@
           },
           {
             "p": "magnemite",
-            "how": "Level 40"
+            "how": "Level 46"
           },
           {
             "p": "jigglypuff",
@@ -22536,6 +25159,22 @@
           {
             "p": "parasect",
             "how": "Level 49"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 46"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 52"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 65"
           }
         ],
         "pp": 200,
@@ -22611,6 +25250,14 @@
           {
             "p": "venomoth",
             "how": "TM30"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "ninetales",
+            "how": "Level 49"
           }
         ]
       }
@@ -22634,7 +25281,13 @@
         "mech": {
           "neverMiss": true
         },
-        "pp": 30
+        "pp": 30,
+        "learners": [
+          {
+            "p": "hypno",
+            "how": "Egg Level 32"
+          }
+        ]
       },
       "4": {
         "category": "Physical"
@@ -22692,6 +25345,14 @@
           {
             "p": "sandslash",
             "how": "Level 37"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 7"
           }
         ]
       }
@@ -22743,6 +25404,22 @@
           {
             "p": "raichu",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "magnemite",
+            "how": "Level 22"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 22"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 15"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 15"
           }
         ],
         "pp": 30
@@ -22793,6 +25470,22 @@
           {
             "p": "seaking",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 25
@@ -23003,6 +25696,22 @@
           {
             "p": "venomoth",
             "how": "Egg Level 34"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -23080,14 +25789,6 @@
         "contact": true,
         "learners": [
           {
-            "p": "cubone",
-            "how": "Level 45"
-          },
-          {
-            "p": "marowak",
-            "how": "Level 45"
-          },
-          {
             "p": "blastoise",
             "how": "Level 49"
           },
@@ -23106,6 +25807,14 @@
           {
             "p": "seaking",
             "how": "Egg Level 47"
+          },
+          {
+            "p": "marowak",
+            "how": "Level 54"
+          },
+          {
+            "p": "cubone",
+            "how": "Level 45"
           }
         ],
         "pp": 110
@@ -23395,10 +26104,6 @@
             "how": "Level 25"
           },
           {
-            "p": "tentacool",
-            "how": "Level 21"
-          },
-          {
             "p": "blastoise",
             "how": "Level 27"
           },
@@ -23408,7 +26113,7 @@
           },
           {
             "p": "onix",
-            "how": "Level 19"
+            "how": "Level 28"
           },
           {
             "p": "dragonite",
@@ -23421,10 +26126,6 @@
           {
             "p": "dragonair",
             "how": "Level 35"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 21"
           },
           {
             "p": "wartortle",
@@ -23533,6 +26234,42 @@
           {
             "p": "seaking",
             "how": "Level 28"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 45
@@ -23640,28 +26377,12 @@
             "how": "Level 49"
           },
           {
-            "p": "meowth",
-            "how": "Level 25"
-          },
-          {
-            "p": "krabby",
-            "how": "Level 19"
-          },
-          {
             "p": "kabuto",
             "how": "Level 39"
           },
           {
             "p": "kabutops",
             "how": "Level 39"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 19"
-          },
-          {
-            "p": "persian",
-            "how": "Level 25"
           },
           {
             "p": "charmeleon",
@@ -23718,6 +26439,34 @@
           {
             "p": "ursaring",
             "how": "Level 22"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 25"
+          },
+          {
+            "p": "persian",
+            "how": "Level 25"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 25"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 22"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 22"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 31"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 34"
           }
         ],
         "pp": 35
@@ -24025,10 +26774,6 @@
             "how": "Level 37"
           },
           {
-            "p": "tentacool",
-            "how": "Level 29"
-          },
-          {
             "p": "koffing",
             "how": "Level 32"
           },
@@ -24039,10 +26784,6 @@
           {
             "p": "weezing",
             "how": "Level 32"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 29"
           },
           {
             "p": "ivysaur",
@@ -24127,6 +26868,14 @@
           {
             "p": "venomoth",
             "how": "Level 22"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 25"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 25"
           }
         ],
         "pp": 25
@@ -24196,14 +26945,6 @@
         "flavor": "Filthy sludge is hurled at the target. It may poison the target.",
         "contact": false,
         "learners": [
-          {
-            "p": "tentacool",
-            "how": "Level 41"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 43"
-          },
           {
             "p": "ivysaur",
             "how": "Level 39"
@@ -24359,6 +27100,14 @@
           {
             "p": "venomoth",
             "how": "TM36"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 45"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 48"
           }
         ],
         "pp": 50
@@ -24559,6 +27308,10 @@
           {
             "p": "arbok",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "empurror",
+            "how": "Evolution"
           }
         ],
         "pp": 50
@@ -24859,16 +27612,8 @@
             "how": "Level 3"
           },
           {
-            "p": "magneton",
-            "how": "Level 7"
-          },
-          {
             "p": "electrode",
             "how": "Level 3"
-          },
-          {
-            "p": "magnemite",
-            "how": "Level 7"
           },
           {
             "p": "charizard",
@@ -24885,6 +27630,14 @@
           {
             "p": "crobat",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "magnemite",
+            "how": "Level 13"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 13"
           }
         ],
         "pp": 50
@@ -24941,7 +27694,7 @@
         "learners": [
           {
             "p": "voltorb",
-            "how": "Level 17"
+            "how": "Level 15"
           },
           {
             "p": "magneton",
@@ -24949,7 +27702,7 @@
           },
           {
             "p": "electrode",
-            "how": "Level 17"
+            "how": "Level 15"
           },
           {
             "p": "magnemite",
@@ -25097,6 +27850,14 @@
           {
             "p": "seaking",
             "how": "Level 22"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 25
@@ -25160,6 +27921,18 @@
           {
             "p": "seaking",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 44"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 41"
           }
         ]
       }
@@ -25222,6 +27995,14 @@
           {
             "p": "wigglytuff",
             "how": "Level 21"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 23"
           }
         ],
         "pp": 50
@@ -25243,7 +28024,17 @@
       },
       "3": {
         "flavor": "The user just flops and splashes around without having any effect.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "magikarp",
+            "how": "Level 1"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 1"
+          }
+        ]
       }
     },
     "name": "Splash",
@@ -25445,6 +28236,14 @@
           {
             "p": "wigglytuff",
             "how": "Level 21"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 23"
           }
         ]
       }
@@ -25581,6 +28380,30 @@
           {
             "p": "graveler",
             "how": "Level 55"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "onix",
+            "how": "Level 46"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 61"
           }
         ]
       }
@@ -25632,6 +28455,22 @@
           {
             "p": "ursaring",
             "how": "Egg Level 42"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "onix",
+            "how": "Level 37"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 35"
           }
         ],
         "pp": 45
@@ -25952,7 +28791,7 @@
           },
           {
             "p": "machamp",
-            "how": "Level 42"
+            "how": "Level 41"
           },
           {
             "p": "geodude",
@@ -26013,14 +28852,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "krabby",
-            "how": "Level 37"
-          },
-          {
-            "p": "kingler",
-            "how": "Level 40"
-          },
-          {
             "p": "ekans",
             "how": "Level 34"
           },
@@ -26039,6 +28870,22 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "krabby",
+            "how": "Level 40"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 44"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 46"
           }
         ]
       }
@@ -26091,6 +28938,22 @@
           {
             "p": "bellossom",
             "how": "Level 45"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 47"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 100
@@ -26200,6 +29063,30 @@
           },
           {
             "p": "primeape",
+            "how": "Egg Level 51"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 52"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "arcanine",
             "how": "Egg Level 51"
           }
         ],
@@ -26316,6 +29203,22 @@
           {
             "p": "seaking",
             "how": "Level 16"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 1"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 1"
+          },
+          {
+            "p": "magnemite",
+            "how": "Level 1"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 1"
           }
         ]
       }
@@ -26435,6 +29338,14 @@
           {
             "p": "wigglytuff",
             "how": "Level 21"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 23"
           }
         ]
       }
@@ -26638,14 +29549,6 @@
             "how": "Level 32"
           },
           {
-            "p": "magneton",
-            "how": "Level 22"
-          },
-          {
-            "p": "magnemite",
-            "how": "Level 22"
-          },
-          {
             "p": "cleffa",
             "how": "Level 8"
           },
@@ -26711,6 +29614,18 @@
           {
             "p": "sandslash",
             "how": "Level 33"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 40"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 34"
           }
         ]
       },
@@ -26816,14 +29731,6 @@
         "contact": true,
         "learners": [
           {
-            "p": "gyarados",
-            "how": "Level 10"
-          },
-          {
-            "p": "magikarp",
-            "how": "Level 10"
-          },
-          {
             "p": "bulbasaur",
             "how": "Tutor"
           },
@@ -26853,6 +29760,30 @@
           },
           {
             "p": "venomoth",
+            "how": "Level 1"
+          },
+          {
+            "p": "magikarp",
+            "how": "Level 9"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 9"
+          },
+          {
+            "p": "magnemite",
+            "how": "Level 1"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 1"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 1"
+          },
+          {
+            "p": "electrode",
             "how": "Level 1"
           }
         ],
@@ -26969,6 +29900,42 @@
           {
             "p": "poliwag",
             "how": "Level 19"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 5"
           }
         ],
         "power": 20,
@@ -27109,10 +30076,6 @@
             "how": "Level 28"
           },
           {
-            "p": "meowth",
-            "how": "Level 4"
-          },
-          {
             "p": "eevee",
             "how": "Level 31"
           },
@@ -27127,10 +30090,6 @@
           {
             "p": "vaporeon",
             "how": "Level 37"
-          },
-          {
-            "p": "persian",
-            "how": "Level 4"
           },
           {
             "p": "ponyta",
@@ -27230,6 +30189,34 @@
           },
           {
             "p": "seaking",
+            "how": "Level 1"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 1"
+          },
+          {
+            "p": "persian",
+            "how": "Level 1"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 1"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "vulpix",
+            "how": "Level 1"
+          },
+          {
+            "p": "ninetales",
             "how": "Level 1"
           }
         ],
@@ -27469,7 +30456,7 @@
           },
           {
             "p": "machoke",
-            "how": "Level 19"
+            "how": "Level 26"
           },
           {
             "p": "seel",
@@ -27485,7 +30472,7 @@
           },
           {
             "p": "machop",
-            "how": "Level 19"
+            "how": "Level 25"
           },
           {
             "p": "dewgong",
@@ -27493,7 +30480,7 @@
           },
           {
             "p": "machamp",
-            "how": "Level 19"
+            "how": "Level 26"
           },
           {
             "p": "electrode",
@@ -27638,6 +30625,26 @@
           {
             "p": "primeape",
             "how": "Level 25"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 45
@@ -27706,6 +30713,26 @@
           {
             "p": "primeape",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "meowth",
+            "how": "Level 34"
+          },
+          {
+            "p": "persian",
+            "how": "Level 35"
+          },
+          {
+            "p": "empurror",
+            "how": "Level 35"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -27812,6 +30839,34 @@
           {
             "p": "primeape",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "diglett",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 30
@@ -27920,20 +30975,12 @@
             "how": "Level 37"
           },
           {
-            "p": "gyarados",
-            "how": "Level 40"
-          },
-          {
             "p": "jynx",
             "how": "Level 47"
           },
           {
-            "p": "magikarp",
-            "how": "Level 40"
-          },
-          {
             "p": "marowak",
-            "how": "Level 37"
+            "how": "Level 44"
           },
           {
             "p": "teddiursa",
@@ -27958,6 +31005,30 @@
           {
             "p": "primeape",
             "how": "Level 35"
+          },
+          {
+            "p": "magikarp",
+            "how": "Level 41"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 41"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 57"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 43"
           }
         ]
       }
@@ -28021,7 +31092,7 @@
           },
           {
             "p": "magneton",
-            "how": "Level 36"
+            "how": "Level 42"
           },
           {
             "p": "zapdos",
@@ -28033,7 +31104,7 @@
           },
           {
             "p": "magnemite",
-            "how": "Level 34"
+            "how": "Level 37"
           },
           {
             "p": "pikachu",
@@ -28054,6 +31125,14 @@
           {
             "p": "clefable",
             "how": "TM25"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 33"
+          },
+          {
+            "p": "electrode",
+            "how": "Level 34"
           }
         ],
         "pp": 100
@@ -28202,6 +31281,38 @@
           {
             "p": "crobat",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "onix",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "steelix",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 30
@@ -28303,6 +31414,22 @@
           {
             "p": "primeape",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 32"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 40
@@ -28484,10 +31611,6 @@
         "flavor": "A weak electric shock that is sure to cause paralysis if it hits.",
         "learners": [
           {
-            "p": "magneton",
-            "how": "Level 10"
-          },
-          {
             "p": "dragonite",
             "how": "Level 10"
           },
@@ -28502,10 +31625,6 @@
           {
             "p": "jolteon",
             "how": "Level 40"
-          },
-          {
-            "p": "magnemite",
-            "how": "Level 10"
           },
           {
             "p": "pichu",
@@ -28526,6 +31645,22 @@
           {
             "p": "seaking",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 13"
+          },
+          {
+            "p": "electrode",
+            "how": "Level 13"
+          },
+          {
+            "p": "magnemite",
+            "how": "Level 7"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 7"
           }
         ]
       }
@@ -28570,7 +31705,7 @@
         "learners": [
           {
             "p": "magneton",
-            "how": "Level 28"
+            "how": "Level 30"
           },
           {
             "p": "magnemite",
@@ -28639,6 +31774,14 @@
           {
             "p": "clefable",
             "how": "TM24"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 27"
+          },
+          {
+            "p": "electrode",
+            "how": "Level 27"
           }
         ],
         "pp": 55
@@ -28672,6 +31815,22 @@
           {
             "p": "raichu",
             "how": "Egg Level 56"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 34"
           }
         ],
         "pp": 100
@@ -28758,6 +31917,14 @@
           {
             "p": "bellossom",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -28786,6 +31953,30 @@
           {
             "p": "crobat",
             "how": "Egg Level 47"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -28982,6 +32173,10 @@
           {
             "p": "venomoth",
             "how": "TM06"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Evolution"
           }
         ]
       }
@@ -29085,6 +32280,42 @@
           {
             "p": "sandslash",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "diglett",
+            "how": "Level 16"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Level 16"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "cubone",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "marowak",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "onix",
+            "how": "Level 25"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 33"
           }
         ]
       }
@@ -29161,7 +32392,29 @@
         ],
         "flavor": "A simultaneous 3-beam attack that may paralyze, burn, or give the target frostbite.",
         "contact": false,
-        "pp": 35
+        "pp": 35,
+        "learners": [
+          {
+            "p": "magneton",
+            "how": "Evolution"
+          },
+          {
+            "p": "doduo",
+            "how": "Level 40"
+          },
+          {
+            "p": "dodrio",
+            "how": "Level 45"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 42"
+          },
+          {
+            "p": "dugtrio",
+            "how": "Evolution"
+          }
+        ]
       },
       "4": {
         "category": "Special"
@@ -29194,6 +32447,22 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 25"
           }
         ]
       },
@@ -29236,6 +32505,22 @@
           {
             "p": "raichu",
             "how": "Egg Level 36"
+          },
+          {
+            "p": "magnemite",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "magneton",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "voltorb",
+            "how": "Egg Level 15"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 15"
           }
         ],
         "pp": 40
@@ -29343,6 +32628,14 @@
           {
             "p": "politoed",
             "how": "Level 39"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 43"
           }
         ],
         "pp": 90
@@ -29515,6 +32808,18 @@
           {
             "p": "primeape",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "machop",
+            "how": "Level 19"
+          },
+          {
+            "p": "machoke",
+            "how": "Level 19"
+          },
+          {
+            "p": "machamp",
+            "how": "Level 19"
           }
         ]
       }
@@ -29622,10 +32927,6 @@
             "how": "Level 33"
           },
           {
-            "p": "tentacool",
-            "how": "Level 9"
-          },
-          {
             "p": "staryu",
             "how": "Level 17"
           },
@@ -29644,10 +32945,6 @@
           {
             "p": "vaporeon",
             "how": "Level 31"
-          },
-          {
-            "p": "tentacruel",
-            "how": "Level 9"
           },
           {
             "p": "ivysaur",
@@ -29716,6 +33013,30 @@
           {
             "p": "seaking",
             "how": "Level 4"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 1"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 1"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 9"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 9"
           }
         ],
         "pp": 10
@@ -29789,6 +33110,30 @@
           {
             "p": "seaking",
             "how": "Level 19"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 21"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 21"
           }
         ],
         "pp": 25
@@ -29882,6 +33227,14 @@
           {
             "p": "seaking",
             "how": "Level 7"
+          },
+          {
+            "p": "krabby",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kingler",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -29964,12 +33317,12 @@
         "pp": 50,
         "learners": [
           {
-            "p": "gyarados",
-            "how": "Level 50"
+            "p": "magikarp",
+            "how": "Level 45"
           },
           {
-            "p": "magikarp",
-            "how": "Level 50"
+            "p": "gyarados",
+            "how": "Level 45"
           }
         ]
       }
@@ -30140,6 +33493,18 @@
           {
             "p": "seaking",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "gyarados",
+            "how": "Level 60"
+          },
+          {
+            "p": "tentacool",
+            "how": "Level 37"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Level 38"
           }
         ]
       }
@@ -30293,6 +33658,22 @@
           {
             "p": "clefable",
             "how": "TM38"
+          },
+          {
+            "p": "growlithe",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "arcanine",
+            "how": "Egg Level 47"
+          },
+          {
+            "p": "vulpix",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "ninetales",
+            "how": "Egg Level 57"
           }
         ],
         "pp": 100,
@@ -30330,6 +33711,14 @@
           {
             "p": "charizard",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "vulpix",
+            "how": "Level 10"
+          },
+          {
+            "p": "ninetales",
+            "how": "Level 13"
           }
         ]
       }
@@ -30528,6 +33917,10 @@
           {
             "p": "clefable",
             "how": "Level 52"
+          },
+          {
+            "p": "magikarp",
+            "how": "Egg Level 85"
           }
         ]
       },
@@ -30647,6 +34040,14 @@
           {
             "p": "arbok",
             "how": "Level 1"
+          },
+          {
+            "p": "gyarados",
+            "how": "Egg Level 65"
+          },
+          {
+            "p": "steelix",
+            "how": "Level 5"
           }
         ],
         "pp": 20
@@ -30748,6 +34149,14 @@
           {
             "p": "politoed",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "drowzee",
+            "how": "Level 4"
+          },
+          {
+            "p": "hypno",
+            "how": "Level 4"
           }
         ]
       }
@@ -30777,7 +34186,17 @@
         ],
         "contact": false,
         "flavor": "An electric blast is fired like a cannon to inflict damage and paralyze.",
-        "pp": 120
+        "pp": 120,
+        "learners": [
+          {
+            "p": "magnemite",
+            "how": "Level 40"
+          },
+          {
+            "p": "magneton",
+            "how": "Level 46"
+          }
+        ]
       }
     },
     "name": "Zap Cannon",
