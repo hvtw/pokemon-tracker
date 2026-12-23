@@ -1376,7 +1376,7 @@
   },
   "magnet-pull": {
     "name": "Magnet Pull",
-    "debut": 4,
+    "debut": 3,
     "gens": {
       "3": {
         "flavor": "Traps Steel-type Pokémon.",
@@ -2348,8 +2348,13 @@
   },
   "snow-cloak": {
     "name": "Snow Cloak",
-    "debut": 4,
-    "gens": {}
+    "debut": 3,
+    "gens": {
+      "3": {
+        "flavor": "Boosts the Pokémon's Evasion in a Snowstorm.",
+        "effect": "The Pokémon's Evasion increases by 20% in a Snowstorm."
+      }
+    }
   },
   "snow-warning": {
     "name": "Snow Warning",

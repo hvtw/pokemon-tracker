@@ -406,3 +406,123 @@ tbody .msgroup:first-child th{padding-top:6px}
 .eggcard:hover{background:var(--hover)}
 .eggcard .name{font-weight:600;font-size:17px}
 .eggpeek{display:flex;flex-wrap:wrap;gap:2px;margin-top:6px;min-height:32px}
+.themebtn[aria-pressed="true"]{background:var(--band-fg);border-color:var(--band-fg);color:#10161F}
+#menu{display:none}
+
+/* Phones. The header's second row (menu, search, generation) stays on screen while the page scrolls. */
+@media (max-width:720px){
+.band{position:sticky;top:calc(env(safe-area-inset-top,0px) - 54px);z-index:20;padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}
+.band-in{gap:0 8px;padding-block:0}
+.logo{flex:1 1 0;min-width:0;height:54px;display:flex;align-items:center;font-size:21px;letter-spacing:.01em;white-space:nowrap}
+#shiny,#theme{min-height:44px;padding:0 9px;font-size:13px;white-space:nowrap}
+#addmon{display:none}
+#shiny{order:1}#theme{order:2}
+.band-in::before{content:"";order:3;flex:0 0 100%;height:0}
+#menu{display:inline-flex;order:4;padding:0 10px;font-size:14px}
+.gsearch{order:5;position:static;flex:1 1 0;min-width:0;max-width:none;margin:6px 0}
+.gsearch input{min-height:44px;font-size:16px}
+.gres{top:100%;left:12px;right:12px;min-width:0;max-height:60vh;max-height:60dvh}
+.genpick{order:6;flex-wrap:wrap}
+.genlbl{display:none}
+.genpick>span:only-child{margin:0;font-size:12px;white-space:nowrap}
+.genbtn{min-width:40px}
+/* Your own copy has more generations, so they get a row to themselves. */
+.genpick:has(.genbtn:nth-of-type(4)){flex:1 1 100%;margin-bottom:6px}
+.nav{order:7;display:none;padding-block:4px 10px}
+.nav.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.nav a{border-bottom:0;border-left:3px solid transparent}
+.nav a[aria-current]{border-left-color:var(--mark)}
+
+.wrap{padding-block:18px 40px;padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px));gap:14px}
+.foot{padding-left:max(12px,env(safe-area-inset-left,0px));padding-right:max(12px,env(safe-area-inset-right,0px))}
+h1{font-size:38px;overflow-wrap:anywhere}
+.card{padding:16px}.enc{padding:14px}
+.hero{padding:16px;gap:14px}
+.hero .grow{flex-basis:170px}
+.bigstats{gap:8px 20px}.bigstats dd{font-size:34px}
+/* 16px text stops iPhones from zooming in when a box is tapped. */
+.ctl input,.ctl select,.ctl textarea,.slotopts input,.calcin,.dcabsel{font-size:16px}
+.toolbar{gap:8px 10px}
+.toolbar>.ctl{flex:1 1 calc(50% - 5px)!important;max-width:none!important}
+.toolbar>.ctl:has(input[type="search"]){flex-basis:100%!important}
+.toolbar .push{margin-left:0}
+.pnav>.btns{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.pnav .btn{min-height:44px;text-align:center;line-height:1.2}
+.btn.small{min-height:40px}
+.stattabs button{min-height:40px}
+.formtabs{flex-wrap:nowrap;overflow:auto hidden}.formtabs>*{flex:none}
+.stat{grid-template-columns:62px 32px minmax(0,1fr) 78px;gap:8px}
+.gsec,[id^="mx-"]{scroll-margin-top:72px}
+
+/* Tables marked "stack" become one card per row (see labelCells in app.js). */
+table.stack{display:block;min-width:0!important}
+.stack>tbody{display:block}
+.stack>thead{display:none}
+.stack>tbody>tr{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px 16px;padding:12px;border-top:1px solid var(--soft)}
+.stack>tbody>tr:first-child{border-top:0}
+.card .stack>tbody>tr{padding-inline:0}
+.stack>tbody>tr>td{display:block;padding:0;border:0;text-align:left}
+.stack tr:hover td{background:none}
+.stack td[data-l]:not([data-l=""])::before{content:attr(data-l);display:block;margin-bottom:2px;color:var(--muted);font-family:var(--body);font-size:12px;font-weight:500;font-style:normal}
+.stack>tbody>tr>td.name{order:-1;flex:1 1 100%;font-size:17px}
+.stack td.name[data-l]::before{display:none!important}
+.stack>tbody>tr>td.long{flex:1 1 100%;overflow-wrap:anywhere}
+.stack>tbody>tr>td.none{display:none}
+.stack .name a{display:inline-block;padding-block:4px}
+/* Sortable lists keep their column buttons as a row of sort choices. */
+.stack.sortable>thead{display:block}
+.stack.sortable>thead tr{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;padding:2px 12px;background:var(--band);color:var(--band-fg)}
+.stack.sortable>thead tr::before{content:"Sort by";color:var(--band-muted);font-size:13px}
+.stack.sortable>thead th{padding:0;background:none}
+.stack.sortable>thead th:not(:has(button)){display:none}
+.stack.sortable>thead th button{min-height:40px;min-width:28px}
+
+/* National Dex rows: sprite and name on top, stats in one line below. */
+.stack.dexrows>tbody>tr{display:grid;grid-template-columns:48px repeat(6,minmax(0,1fr));gap:6px 4px;align-items:center}
+.dexrows td:nth-child(1){grid-column:6/-1;grid-row:1;justify-self:end}
+.dexrows td:nth-child(2){grid-column:1;grid-row:1/span 2}
+.dexrows>tbody>tr>td:nth-child(3){grid-column:2/6;grid-row:1}
+.dexrows td:nth-child(4){grid-column:2/-1;grid-row:2}
+.dexrows>tbody>tr>td:nth-child(5){grid-column:1/-1;font-size:14px}
+.stack.dexrows td:nth-child(-n+4)::before{display:none!important}
+.stack.dexrows td:nth-child(5)::before{display:inline!important;margin-right:8px}
+.dexrows td:nth-child(5) br{display:none}
+.dexrows td .abl+.abl::before{content:" · "}
+.dexrows>tbody>tr>td.num{order:0;text-align:center;font-size:14px}
+.stack.dexrows td.num[data-l]::before{display:block!important}
+
+/* Movesets: name and how it's learned, then type, category and numbers in columns that line up. */
+.stack.msrows>tbody>tr{display:grid;grid-template-columns:82px 82px repeat(3,minmax(0,1fr));gap:4px 6px;align-items:end;padding:8px 2px}
+.msrows>tbody>tr>td.name{grid-column:1/4;grid-row:1;font-size:16px;align-self:center}
+.msrows>tbody>tr>td:nth-child(7){grid-column:4/-1;grid-row:1;text-align:right;font-size:14px;align-self:center}
+.stack.msrows td:nth-child(2)::before,.stack.msrows td:nth-child(3)::before,.stack.msrows td:nth-child(7)::before{display:none!important}
+.msrows>tbody>tr>td.none{display:block}
+.msrows>tbody>tr>td.num{text-align:center}
+.msrows .chip,.msrows .cat{font-size:11px;padding:2px 6px}
+.stack.msrows>tbody>tr.msgroup{display:block;padding:0}
+.msrows .msgroup th{display:block;padding-inline:2px}
+
+/* Wide grids still scroll sideways, with their row names pinned. */
+.natgrid{min-width:0}.box table[style*="min-width:420px"]{min-width:0!important}
+.natgrid td,.natgrid th,.box td,.box th{padding-inline:8px}
+.chartbox{padding:10px}
+.grid tbody th,.natgrid tbody th,.cmp thead th:first-child,.cmp tbody th[scope="row"]{position:sticky;left:0;z-index:1}
+.grid tbody th{background:var(--surface)}
+.grid .rowhdr{width:78px;padding:0 6px;font-size:12px}
+.grid .hdr:not(.rowhdr),.grid .c{width:36px}
+.cmp{min-width:calc(98px + var(--n,1)*124px)!important}
+.cmp th[scope="row"]{width:98px;background:var(--surface);font-size:13px;white-space:normal;overflow-wrap:anywhere}
+.cmp thead th:first-child{width:98px}
+.cmphead{white-space:normal}.cmphead a{flex-direction:column;align-items:flex-start;gap:4px;font-size:15px}
+.cmpstat{grid-template-columns:30px minmax(0,1fr);gap:6px}
+.calc{min-width:0}.calc td,.calc th{padding:4px 3px}.calc .calcin{max-width:58px;padding:4px}
+.strip{flex-direction:column;align-items:stretch;gap:2px}.striplbl{width:auto}.stripvals{flex:none}.stripvals span{font-size:12px}
+.dcid{flex-wrap:wrap}.dcsides{gap:8px}
+.mon{grid-template-columns:92px minmax(0,1fr);gap:10px;padding:10px}
+.monid .chips{flex-wrap:wrap}
+
+/* Editors fill the screen. */
+.overlay{padding:env(safe-area-inset-top,0px) 0 0;background:var(--surface)}
+.dialog,.dialog header{border-radius:0}
+.formbody,.formfoot{padding-inline:14px}
+}

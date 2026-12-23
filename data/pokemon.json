@@ -2901,9 +2901,6 @@
           ],
           [
             "swarm"
-          ],
-          [
-            "honey-gather"
           ]
         ],
         "dexEntries": [
@@ -7108,14 +7105,22 @@
           ],
           [
             "steady-wings"
+          ]
+        ]
+      },
+      "4": {
+        "evoMethod2": "Level 50 & Level up at Dragonite Island",
+        "abilitySlots": [
+          [
+            "thick-fat"
+          ],
+          [
+            "steady-wings"
           ],
           [
             "multiscale"
           ]
         ]
-      },
-      "4": {
-        "evoMethod2": "Level 50 & Level up at Dragonite Island"
       },
       "5": {}
     },

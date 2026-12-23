@@ -1,5 +1,10 @@
 'use strict';
-const GENS=[1,2,3,4,5,6],ROMAN={1:'I',2:'II',3:'III',4:'IV',5:'V',6:'VI'},MAX_GEN=GENS[GENS.length-1];
+/* The copy running on your computer (canEdit) shows everything. Visitors to the online copy see generations up to PUBLIC_MAX,
+   and Pokémon movesets only from PUBLIC_MOVESETS_FROM. limitData drops the rest as the data loads, so no page, search or
+   list can show it. Add ?visitor to the address of your own copy to see what visitors see. */
+const ALL_GENS=[1,2,3,4,5,6],PUBLIC_MAX=3,PUBLIC_MOVESETS_FROM=3,ROMAN={1:'I',2:'II',3:'III',4:'IV',5:'V',6:'VI'};
+// Until the page knows it is your own copy, it shows only what visitors may see.
+let GENS=ALL_GENS.filter(g=>g<=PUBLIC_MAX),MAX_GEN=PUBLIC_MAX;
 const COLS=['pokemon','abilities','items','moves','effects','trainers','tms','games'];
 /* Trainer encounters belong to an era: a generation plus, when the generation has more than one, a region.
    Remakes put two eras in one generation, like Gen III (Kanto) and Gen III (Hoenn). The era's generation decides
@@ -48,10 +53,38 @@ const targetsAt=g=>Object.keys(TARGETS).filter(k=>g>=(TARGET_FROM[k]||1));
 const prioText=p=>p==null||p===''?'':p>0?'+'+p:String(p);
 const contactText=c=>c===true?'Yes':c===false?'No':'';
 const S={pokemon:{},abilities:{},items:{},moves:{},effects:{},trainers:{},tms:{},games:{},chart:null};
-const UI={gen:4,route:'dex',arg:null,q:'',type:'All',cat:'All',mq:'All',group:'All',view:'all',when:'',timeline:'',tgroup:'all',newOnly:false,battleForms:false,megaOnly:false,sort:'dex',dir:1,msort:'name',mdir:1,sel:null,editChart:false,chartFuture:true,perPage:'all',page:0};
+const UI={gen:PUBLIC_MAX,shiny:false,route:'dex',arg:null,q:'',type:'All',cat:'All',mq:'All',group:'All',view:'all',when:'',timeline:'',tgroup:'all',newOnly:false,battleForms:false,megaOnly:false,sort:'dex',dir:1,msort:'name',mdir:1,sel:null,editChart:false,chartFuture:true,perPage:'all',page:0};
 const PER_PAGE=[['25','25'],['50','50'],['100','100'],['all','Endless']];
 let canEdit=false,loaded=false,failed=false,bodyFn=null,F=null,timer=0;
-try{const g=+localStorage.getItem('gen');if(GENS.includes(g))UI.gen=g;const pp=localStorage.getItem('perPage');if(PER_PAGE.some(o=>o[0]===pp))UI.perPage=pp;const tg=localStorage.getItem('tgroup');if(['all','timeline','game'].includes(tg))UI.tgroup=tg}catch(e){}
+function pickGen(){let g=0;try{g=+localStorage.getItem('gen')}catch(e){}UI.gen=GENS.includes(g)?g:canEdit?4:PUBLIC_MAX}
+pickGen();
+try{UI.shiny=localStorage.getItem('shiny')==='1';const pp=localStorage.getItem('perPage');if(PER_PAGE.some(o=>o[0]===pp))UI.perPage=pp;const tg=localStorage.getItem('tgroup');if(['all','timeline','game'].includes(tg))UI.tgroup=tg}catch(e){}
+
+const movesetsShown=g=>canEdit||g>=PUBLIC_MOVESETS_FROM;
+function setAccess(){GENS=canEdit?ALL_GENS:ALL_GENS.filter(g=>g<=PUBLIC_MAX);MAX_GEN=GENS[GENS.length-1];pickGen()}
+// What visitors get: d is {collection: records} and cfg is data/config.json. Nothing is changed in place.
+function limitData(d,cfg){
+  const map=(o,f)=>Object.fromEntries(Object.entries(o||{}).map(([k,x])=>[k,f(x,k)]).filter(([,x])=>x));
+  const upTo=o=>Object.fromEntries(Object.entries(o||{}).filter(([g])=>+g<=PUBLIC_MAX));
+  const cut=(o,first=1)=>map(o,x=>(x.debut||first)<=PUBLIC_MAX&&{...x,gens:upTo(x.gens)});
+  const out={...d,pokemon:cut(d.pokemon),items:cut(d.items),effects:cut(d.effects)};
+  // An ability marked as newer but already given to a Pokémon in these generations still counts as part of them.
+  const held=new Set(Object.values(out.pokemon).flatMap(p=>Object.values(p.gens)).flatMap(x=>(x.abilitySlots||[]).flat()));
+  out.abilities=map(d.abilities,(x,k)=>((x.debut||3)<=PUBLIC_MAX||held.has(k))&&{...x,debut:Math.min(x.debut||3,PUBLIC_MAX),gens:upTo(x.gens)});
+  // Learners saved before the first shown movesets are removed. A move that still relies on them there gets its own copy.
+  out.moves=map(cut(d.moves),m=>{
+    const F=PUBLIC_MOVESETS_FROM,now=eff(m,F).learners,gens=map(m.gens,(x,g)=>{const{learners,...r}=x;return +g>=F&&learners?{...r,learners:learners.filter(l=>out.pokemon[l.p])}:r});
+    if(now&&!gens[F]?.learners)gens[F]={...gens[F],learners:now.filter(l=>out.pokemon[l.p])};
+    return {...m,gens}});
+  const eras=Array.isArray(cfg.eras)&&cfg.eras.length?cfg.eras:ERAS,genOf=x=>eras.find(y=>y.id===x.era)?.gen??x.gen??1,late=eras.filter(x=>x.gen>PUBLIC_MAX);
+  const without=(o,ks)=>o&&Object.fromEntries(Object.entries(o).filter(([k])=>!ks.includes(k)));
+  out.trainers=map(d.trainers,t=>{const all=t.encounters||[],encounters=all.filter(e=>genOf(e)<=PUBLIC_MAX);
+    return (encounters.length||!all.length)&&{...t,encounters,stories:without(t.stories,late.map(x=>x.id)),endings:without(t.endings,late.map(x=>x.timeline))}});
+  out.tms=map(d.tms,x=>(x.gen||1)<=PUBLIC_MAX&&x);
+  out.games=map(d.games,x=>genOf(x)<=PUBLIC_MAX&&x);
+  const c=cfg.typechart;
+  return {data:out,chart:c?{...c,types:(c.types||[]).filter(t=>(t.debut||1)<=PUBLIC_MAX),gens:upTo(c.gens)}:null};
+}
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -96,8 +129,9 @@ const qualChecks=(attr,on)=>`<div class="qualgrid">${on.list.map(q=>`<label clas
 const checkedQuals=attr=>[...document.querySelectorAll(`#modal-root [${attr}]`)].filter(x=>x.checked).map(x=>x.getAttribute(attr));
 // Flavor text rewrites alone don't count as a change, and neither does contact
 // first appearing in Gen III (it didn't exist before, so nothing changed).
+// Learners only count in your own copy: visitors can't see the earlier movesets they'd be compared with.
 // Flavor text never counts as a change. Contact and qualifiers (tags) start in Gen III, so setting them there isn't one either.
-const cmpFields=(x,gen)=>{const{flavor,contact,tags,...r}=x||{};return gen>CONTACT_FROM?{...r,...(contact!=null?{contact}:{}),tags:blank(tags)?null:tags}:r};
+const cmpFields=(x,gen)=>{const{flavor,contact,tags,...r}=x||{};if(!canEdit)delete r.learners;return gen>CONTACT_FROM?{...r,...(contact!=null?{contact}:{}),tags:blank(tags)?null:tags}:r};
 /* Moves are compared by the category shown, not the one saved: before the physical/special split the category comes from the
    type, so Ghost and Dark moves change in Gen III with nothing saved, and a leftover saved category that isn't shown isn't a change. */
 const isMoveDoc=d=>!!d?.id&&S.moves[d.id]?.gens===d.gens;
@@ -118,14 +152,19 @@ function chip(t){if(t===TYPELESS)return chipText(t);const c=typeColor(t);return 
 const chips=ts=>(ts||[]).length?`<span class="chips">${ts.map(t=>chip(t)).join('')}</span>`:'<span class="muted">No type set</span>';
 const RAW='https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/';
 const artNo=p=>p.art!==undefined?(p.art||null):(p.dex&&p.dex<=493?p.dex:null);
+// The newest generation with its own sprite set. It can be newer than the generations being shown: some Pokémon borrow later art.
+const ART_MAX=6;
 function pokeArt(p,gen,e){
   if(e.sprite)return['data/sprites/'+e.sprite];
   const a=artNo(p);if(!a)return[];
   // From Gen VI on, the Black/White pixel sprites are kept (they cover every Pokémon up to 721) instead of the 3D renders.
   // Plain Dex numbers start at the Pokémon's debut gen; forms (422-east, 10013) try the viewed gen first, then later gens.
-  const dexNo=/^\d+$/.test(String(a))&&+a<=721?+a:0,from=dexNo?Math.max(gen,dexNo<=151?1:dexNo<=251?2:dexNo<=386?3:dexNo<=493?4:5):Math.min(gen,MAX_GEN);
+  const dexNo=/^\d+$/.test(String(a))&&+a<=721?+a:0,from=dexNo?Math.max(gen,dexNo<=151?1:dexNo<=251?2:dexNo<=386?3:dexNo<=493?4:5):Math.min(gen,ART_MAX);
   const file={1:`generation-i/red-blue/transparent/${a}.png`,2:`generation-ii/crystal/transparent/${a}.png`,3:`generation-iii/emerald/${a}.png`,4:`generation-iv/platinum/${a}.png`,5:`generation-v/black-white/${a}.png`,6:`generation-v/black-white/${a}.png`};
-  const out=[];for(let g=from;g<=MAX_GEN;g++)out.push(RAW+'pokemon/versions/'+file[g]);
+  const out=[];
+  // Shiny sprites sit in a "shiny" folder beside the regular ones. Gen I has none, so it borrows Gen II's. A regular sprite is the last resort.
+  if(UI.shiny){for(let g=Math.max(from,2);g<=ART_MAX;g++)out.push(RAW+'pokemon/versions/'+file[g].replace(/([^/]+)$/,'shiny/$1'));out.push(RAW+`pokemon/shiny/${a}.png`)}
+  for(let g=from;g<=ART_MAX;g++)out.push(RAW+'pokemon/versions/'+file[g]);
   return[...out,RAW+`pokemon/${a}.png`];
 }
 function tile(name,type,srcs,size){
@@ -315,21 +354,38 @@ function fillLists(){
   $('dl-itemcats').innerHTML=opt(rows('items').flatMap(i=>GENS.map(g=>i.gens?.[g]?.category)));
   $('dl-groups').innerHTML=opt(['Weather','Terrain','Field','Major','Volatile',...rows('effects').flatMap(e=>GENS.map(g=>e.gens?.[g]?.group))]);
 }
+function toggleShiny(){UI.shiny=!UI.shiny;try{localStorage.setItem('shiny',UI.shiny?'1':'0')}catch(e){}render()}
+// On phones the page links sit behind a Menu button.
+function setMenu(open){$('nav').classList.toggle('open',open);$('menu').setAttribute('aria-expanded',String(open))}
 function renderChrome(){
+  $('gq').placeholder=PHONE.matches?'Search':'Search everything';
+  $('shiny').setAttribute('aria-pressed',String(UI.shiny));
   const dark=themeNow()==='dark';$('theme').textContent=dark?'Light mode':'Dark mode';$('addmon').hidden=!canEdit;
   const cur=({p:'dex',m:'moves',a:'abilities',e:'mechanics',t:'trainers',g:'games',ty:'types',combos:'types',eg:'eggs'})[UI.route]||UI.route;
   $('nav').innerHTML=NAV.map(([k,l])=>`<a href="#${k}"${k===cur?' aria-current="page"':''}>${l}</a>`).join('');
   const allGens=cur==='trainers'||cur==='games';
-  $('genpick').innerHTML=allGens?'<span>All generations</span>':'<span>Generation</span>'+GENS.map(g=>`<button type="button" class="genbtn" data-act="gen" data-v="${g}" aria-pressed="${g===UI.gen}" aria-label="Generation ${ROMAN[g]}">${ROMAN[g]}</button>`).join('');
+  $('genpick').innerHTML=allGens?'<span>All generations</span>':'<span class="genlbl">Generation</span>'+GENS.map(g=>`<button type="button" class="genbtn" data-act="gen" data-v="${g}" aria-pressed="${g===UI.gen}" aria-label="Generation ${ROMAN[g]}">${ROMAN[g]}</button>`).join('');
 }
 function render(){
   fillLists();renderChrome();bodyFn=null;
   const fn=PAGES[UI.route]||PAGES.dex;
   $('app').innerHTML=(failed?'<p class="error">The data files could not be read. Run the tracker with start.bat, not by opening index.html directly.</p>':'')+fn();
-  if(bodyFn)renderBody();
+  if(bodyFn)renderBody();else labelCells();
   dmgFill();
 }
-function renderBody(){const b=$('body');if(b&&bodyFn)b.innerHTML=bodyFn()}
+function renderBody(){const b=$('body');if(b&&bodyFn)b.innerHTML=bodyFn();labelCells()}
+/* On phones, tables with the "stack" class turn each row into a card, so every cell carries its column's name, whether its
+   text is long, and whether it is empty. The styles are in the phone section of style.css. */
+const LONG_COLS=['Flavor text','Actual effect','Effect','Users','Where to get it','Abilities'];
+function labelCells(){
+  for(const t of document.querySelectorAll('#app table.stack')){
+    const heads=[...t.tHead.rows[0].cells].map(h=>h.textContent.replace(/[↑↓]/g,'').trim());
+    for(const r of t.tBodies[0].rows)[...r.cells].forEach((c,i)=>{if(c.tagName!=='TD')return;
+      if(!c.querySelector('button'))c.dataset.l=heads[i]||'';
+      if(LONG_COLS.includes(heads[i]))c.classList.add('long');
+      if(c.textContent.trim()==='—')c.classList.add('none')});
+  }
+}
 const titleBar=(t,sub,action)=>`<div class="title"><div><h1>${esc(t)}</h1>${sub?`<p class="sub">${sub}</p>`:''}</div>${action||''}</div>`;
 const addBtn=(label,act,extra='')=>canEdit?`<button type="button" class="btn primary" data-act="${act}" ${extra}>${esc(label)}</button>`:'';
 const search=(ph)=>`<label class="ctl" style="flex:1 1 240px;max-width:380px">Search by name<input id="q" type="search" data-model="q" value="${esc(UI.q)}" placeholder="${esc(ph)}"></label>`;
@@ -397,8 +453,8 @@ function dexBody(){
   const arrow=k=>UI.sort===k?(UI.dir>0?' ↑':' ↓'):'';
   const short={hp:'HP',atk:'Atk',def:'Def',spa:'SpA',spd:'SpD',spc:'Spc',spe:'Spe'};
   const th=(k,l)=>`<th class="num"><button type="button" data-act="sort" data-v="${k}">${l}${arrow(k)}</button></th>`;
-  return `${pager('top')}<div class="box" id="dextable"><table style="min-width:980px"><thead><tr><th><button type="button" data-act="sort" data-v="dex">No.${arrow('dex')}</button></th><th aria-label="Sprite"></th><th><button type="button" data-act="sort" data-v="name">Name${arrow('name')}</button></th><th>Type</th><th>Abilities</th>${keys.map(k=>th(k,short[k])).join('')}${th('bst','Total')}</tr></thead><tbody>${list.map(p=>{const e=eff(p,g),st=statsAt(e,g);
-    return `<tr><td class="mono mid muted">${pad(p.dex)}</td><td class="mid">${pokeTile(p,e,g,40)}</td><td class="mid name"><a href="#p-${esc(p.id)}">${esc(p.name)}</a>${discName(p,g)?`<small class="discsmall">${esc(discName(p,g))}</small>`:''}${changedTag(p)}</td><td class="mid">${chips(e.types)}</td><td class="mid">${g<3?'<span class="muted">—</span>':(slotText(e.abilitySlots).map(esc).join('<br>')||'<span class="muted">Not set</span>')}</td>${st.map(s=>`<td class="num mono mid">${dash(s[2])}</td>`).join('')}<td class="num mono mid name">${dash(total(e,g))}</td></tr>`}).join('')}</tbody></table></div>${pages<2?`<p class="hint">${count} shown</p>`:pager('bottom')}`;
+  return `${pager('top')}<div class="box" id="dextable"><table class="stack sortable dexrows" style="min-width:980px"><thead><tr><th><button type="button" data-act="sort" data-v="dex">No.${arrow('dex')}</button></th><th aria-label="Sprite"></th><th><button type="button" data-act="sort" data-v="name">Name${arrow('name')}</button></th><th>Type</th><th>Abilities</th>${keys.map(k=>th(k,short[k])).join('')}${th('bst','Total')}</tr></thead><tbody>${list.map(p=>{const e=eff(p,g),st=statsAt(e,g);
+    return `<tr><td class="mono mid muted">${pad(p.dex)}</td><td class="mid">${pokeTile(p,e,g,40)}</td><td class="mid name"><a href="#p-${esc(p.id)}">${esc(p.name)}</a>${discName(p,g)?`<small class="discsmall">${esc(discName(p,g))}</small>`:''}${changedTag(p)}</td><td class="mid">${chips(e.types)}</td><td class="mid">${g<3?'<span class="muted">—</span>':(slotText(e.abilitySlots).map(t=>`<span class="abl">${esc(t)}</span>`).join('<br>')||'<span class="muted">Not set</span>')}</td>${st.map(s=>`<td class="num mono mid">${dash(s[2])}</td>`).join('')}<td class="num mono mid name">${dash(total(e,g))}</td></tr>`}).join('')}</tbody></table></div>${pages<2?`<p class="hint">${count} shown</p>`:pager('bottom')}`;
 }
 
 /* A short version of effect text for list pages: indented lines and bullet points (-, *, •, 1.) are details kept for the
@@ -414,12 +470,12 @@ function shortText(t,href){
 function abilityBody(){
   if(!loaded)return loading();
   const g=UI.gen;
-  if(g<3)return emptyMsg('Abilities arrive in Gen III. Switch to Gen III or IV to see them.');
+  if(g<3)return emptyMsg('Abilities arrive in Gen III. Switch to Gen III'+(MAX_GEN>3?' or IV':'')+' to see them.');
   const list=rows('abilities').filter(a=>(a.debut||3)<=g&&!(UI.newOnly&&g>=4&&(a.debut||3)!==g)).filter(matchQ).sort((a,b)=>a.name.localeCompare(b.name));
   if(!rows('abilities').length)return emptyMsg('No abilities yet. Add your first one, or type a new ability on a Pokémon and it appears here.','new-abilities','Add ability');
   if(!list.length)return emptyMsg(UI.newOnly&&g>=4?`No new abilities in Gen ${ROMAN[g]} match.`:'No abilities match that search.');
   const users=a=>rows('pokemon').filter(p=>(p.debut||1)<=g&&(eff(p,g).abilitySlots||[]).some(o=>o.includes(a.id))).sort((x,y)=>(x.dex??0)-(y.dex??0));
-  const table=r=>`<div class="box"><table style="min-width:900px"><thead><tr><th>Name</th><th>Flavor text</th><th>Actual effect</th><th>Users</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(a=>{const e=eff(a,g),u=users(a);
+  const table=r=>`<div class="box"><table class="stack" style="min-width:900px"><thead><tr><th>Name</th><th>Flavor text</th><th>Actual effect</th><th>Users</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(a=>{const e=eff(a,g),u=users(a);
     return `<tr><td class="name"><a href="#a-${esc(a.id)}">${esc(a.name)}</a>${changedTag(a)}</td><td class="flavor">${dash(e.flavor)}</td><td>${shortText(e.effect,'#a-'+esc(a.id))}</td><td>${u.map(p=>pokeLink(p.id)).join(', ')||'<span class="muted">None yet</span>'}</td><td class="mono">${ROMAN[a.debut||3]}</td>${editCell('edit-abilities',a.id)}</tr>`}).join('')}</tbody></table></div>`;
   return grouped(list,table);
 }
@@ -431,7 +487,7 @@ function itemBody(){
   list.sort((a,b)=>a.name.localeCompare(b.name));
   if(!rows('items').length)return emptyMsg('No items yet. Add your first one.','new-items','Add item');
   if(!list.length)return emptyMsg('No items match these filters.');
-  const table=r=>`<div class="box"><table style="min-width:860px"><thead><tr><th>Name</th><th>Category</th><th>Flavor text</th><th>Actual effect</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(i=>{const e=eff(i,g);return `<tr><td class="name"><span class="withicon">${itemIcon(i.id)}${esc(i.name)}</span>${changedTag(i)}</td><td>${dash(e.category)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}${(t=>t.length?`<p class="hint" style="margin:6px 0 0">Form change: ${t.map(({p,x})=>`${pokeLink(p)} into ${formRef(x)}`).join(', ')}</p>`:'')(triggersOf('item',i.id,g))}</td><td class="mono">${ROMAN[i.debut||1]}</td>${editCell('edit-items',i.id)}</tr>`}).join('')}</tbody></table></div>`;
+  const table=r=>`<div class="box"><table class="stack" style="min-width:860px"><thead><tr><th>Name</th><th>Category</th><th>Flavor text</th><th>Actual effect</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(i=>{const e=eff(i,g);return `<tr><td class="name"><span class="withicon">${itemIcon(i.id)}${esc(i.name)}</span>${changedTag(i)}</td><td>${dash(e.category)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}${(t=>t.length?`<p class="hint" style="margin:6px 0 0">Form change: ${t.map(({p,x})=>`${pokeLink(p)} into ${formRef(x)}`).join(', ')}</p>`:'')(triggersOf('item',i.id,g))}</td><td class="mono">${ROMAN[i.debut||1]}</td>${editCell('edit-items',i.id)}</tr>`}).join('')}</tbody></table></div>`;
   return grouped(list,table);
 }
 function moveBody(){
@@ -449,7 +505,7 @@ function moveBody(){
   const mth=(k,l,num)=>{const on=UI.msort===k;return `<th${num?' class="num"':''}${on?` aria-sort="${UI.mdir>0?'ascending':'descending'}"`:''}><button type="button" data-act="msort" data-v="${k}">${l}${on?(UI.mdir>0?' ↑':' ↓'):''}</button></th>`};
   if(!rows('moves').length)return emptyMsg('No moves yet. Add your first one.','new-moves','Add move');
   if(!list.length)return emptyMsg('No moves match these filters.');
-  const table=r=>`<div class="box"><table style="min-width:900px"><thead><tr>${mth('name','Name')}${mth('type','Type')}${mth('category','Category')}${mth('power','Power',1)}${mth('accuracy','Accuracy',1)}${mth('pp','MP',1)}${mth('effect','Effect')}${mth('gen','Gen')}${editHead()}</tr></thead><tbody>${r.map(m=>{const e=effMove(m,g);
+  const table=r=>`<div class="box"><table class="stack sortable" style="min-width:900px"><thead><tr>${mth('name','Name')}${mth('type','Type')}${mth('category','Category')}${mth('power','Power',1)}${mth('accuracy','Accuracy',1)}${mth('pp','MP',1)}${mth('effect','Effect')}${mth('gen','Gen')}${editHead()}</tr></thead><tbody>${r.map(m=>{const e=effMove(m,g);
     return `<tr><td class="name mid"><a href="#m-${esc(m.id)}">${esc(m.name)}</a>${changedTag(m)}${(e.tags||[]).length?`<div class="chips" style="margin-top:4px">${e.tags.map(qualPill).join('')}</div>`:''}</td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${shortText(e.effect,'#m-'+esc(m.id))}</td><td class="mono mid">${ROMAN[m.debut||1]}</td>${editCell('edit-moves',m.id)}</tr>`}).join('')}</tbody></table></div>`;
   return grouped(list,table);
 }
@@ -461,7 +517,7 @@ function effectBody(kind){
   list.sort((a,b)=>a.name.localeCompare(b.name));
   if(!all.length)return `<div class="empty"><p>Nothing here yet. Add your first ${kind==='battle'?'weather, terrain or field effect':'status effect'}.</p>${canEdit?`<button type="button" class="btn primary" data-act="new-effect" data-v="${kind}">Add effect</button>`:''}</div>`;
   if(!list.length)return emptyMsg('Nothing matches these filters.');
-  const table=r=>`<div class="box"><table style="min-width:760px"><thead><tr><th>Name</th><th>Group</th><th>Flavor text</th><th>Actual effect</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(x=>{const e=eff(x,g);return `<tr><td class="name"><a href="#e-${esc(x.id)}">${esc(x.name)}</a>${changedTag(x)}</td><td>${dash(e.group)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}</td><td class="mono">${ROMAN[x.debut||1]}</td>${editCell('edit-effects',x.id)}</tr>`}).join('')}</tbody></table></div>`;
+  const table=r=>`<div class="box"><table class="stack" style="min-width:760px"><thead><tr><th>Name</th><th>Group</th><th>Flavor text</th><th>Actual effect</th><th>Gen</th>${editHead()}</tr></thead><tbody>${r.map(x=>{const e=eff(x,g);return `<tr><td class="name"><a href="#e-${esc(x.id)}">${esc(x.name)}</a>${changedTag(x)}</td><td>${dash(e.group)}</td><td class="flavor">${dash(e.flavor)}</td><td>${dash(e.effect)}</td><td class="mono">${ROMAN[x.debut||1]}</td>${editCell('edit-effects',x.id)}</tr>`}).join('')}</tbody></table></div>`;
   return grouped(list,table);
 }
 
@@ -608,12 +664,12 @@ function typePage(name){
   const mons=rows('pokemon').filter(p=>(p.debut||1)<=g&&(eff(p,g).types||[]).includes(name)).sort((a,b)=>(a.dex??1e9)-(b.dex??1e9));
   const moves=rows('moves').filter(m=>(m.debut||1)<=g&&effMove(m,g).type===name).sort((a,b)=>a.name.localeCompare(b.name));
   return `<a href="#types" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Type Chart</a>
-  <section class="hero">${typeIcon(name,96)}<div class="grow"><span class="mono">Introduced in Gen ${ROMAN[debut]} · Showing Gen ${ROMAN[g]}</span><h1>${esc(name)}</h1>${g<SPLIT_FROM&&typeCat(name,g)?`<p style="margin:0;color:var(--band-muted)">Before Gen IV, damaging ${esc(name)} moves are all ${typeCat(name,g)}.</p>`:''}</div></section>
+  <section class="hero">${typeIcon(name,96)}<div class="grow"><span class="mono">Introduced in Gen ${ROMAN[debut]} · Showing Gen ${ROMAN[g]}</span><h1>${esc(name)}</h1>${g<SPLIT_FROM&&typeCat(name,g)?`<p style="margin:0;color:var(--band-muted)">${MAX_GEN<SPLIT_FROM?'Damaging':'Before Gen IV, damaging'} ${esc(name)} moves are all ${typeCat(name,g)}.</p>`:''}</div></section>
   <div class="tcols"><section class="card"><h2>Attacking</h2><p class="muted" style="margin:-6px 0 12px">${esc(name)} moves against each type.</p>${atkHtml}</section>
   <section class="card"><h2>Defending</h2><p class="muted" style="margin:-6px 0 12px">Moves against a ${esc(name)} Pokémon. Dual types multiply both.</p>${defHtml}</section></div>
   <section class="card"><h2>Changes across generations</h2>${changes.length?`<ul style="margin:0;padding-left:18px">${changes.map(x=>`<li><span class="pill">Gen ${ROMAN[x.h]}</span> ${esc(x.txt)}</li>`).join('')}</ul>`:`<p class="muted" style="margin:0">No matchup changes after Gen ${ROMAN[debut]}.</p>`}</section>
   <section class="card"><h2>${esc(name)} Pokémon <span class="muted mono" style="font-size:18px">${mons.length}</span></h2>${mons.length?`<div class="tmons">${mons.map(p=>{const e=eff(p,g);return `<a class="tmon" href="#p-${esc(p.id)}">${pokeTile(p,e,g,40)}<span><span class="name">${esc(p.name)}</span><span class="mono muted" style="display:block;font-size:12px">No. ${pad(p.dex)}${(e.types||[]).length>1?' · '+esc(e.types.join('/')):''}</span></span></a>`}).join('')}</div>`:'<p class="muted" style="margin:0">No Pokémon of this type in your Dex yet.</p>'}</section>
-  <section class="card"><h2>${esc(name)} moves <span class="muted mono" style="font-size:18px">${moves.length}</span></h2>${moves.length?`<div class="box"><table style="min-width:560px"><thead><tr><th>Name</th><th>Category</th><th class="num">Power</th><th class="num">Accuracy</th><th class="num">MP</th></tr></thead><tbody>${moves.map(m=>{const e=effMove(m,g);return `<tr><td class="name mid"><a href="#m-${esc(m.id)}">${esc(m.name)}</a></td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td></tr>`}).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No moves of this type yet.</p>'}</section>`;
+  <section class="card"><h2>${esc(name)} moves <span class="muted mono" style="font-size:18px">${moves.length}</span></h2>${moves.length?`<div class="box"><table class="stack" style="min-width:560px"><thead><tr><th>Name</th><th>Category</th><th class="num">Power</th><th class="num">Accuracy</th><th class="num">MP</th></tr></thead><tbody>${moves.map(m=>{const e=effMove(m,g);return `<tr><td class="name mid"><a href="#m-${esc(m.id)}">${esc(m.name)}</a></td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td></tr>`}).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No moves of this type yet.</p>'}</section>`;
 }
 
 /* Battle Mechanics: your battle and status effects, then how stats, natures, damage and stat stages work in the generation you're viewing. */
@@ -641,7 +697,7 @@ function mechanicsPage(){
       <div class="box"><table class="natgrid"><thead><tr><th>Raises ↓ · Lowers →</th>${NATURE_STATS.map(s=>`<th>${s[1]}</th>`).join('')}</tr></thead><tbody>${NATURES.map((row,i)=>`<tr><th>${NATURE_STATS[i][1]}</th>${row.map((n,j)=>`<td class="${i===j?'neutral':''}">${n}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
   const types=typesAt(g);
   const split=g<SPLIT_FROM
-    ?`<p>Before Gen IV a damaging move's <b>type</b> decides whether it is physical or special.</p>
+    ?`<p>${MAX_GEN<SPLIT_FROM?'A':'Before Gen IV a'} damaging move's <b>type</b> decides whether it is physical or special.</p>
       <div class="tgroup"><h3>Physical, using Attack and Defense</h3><div class="chips">${physicalTypes(g).filter(t=>types.includes(t)).map(t=>chip(t)).join('')}</div></div>
       <div class="tgroup"><h3>Special, using ${g===1?'Special':'Sp. Atk and Sp. Def'}</h3><div class="chips">${specialTypes(g).filter(t=>types.includes(t)).map(t=>chip(t)).join('')}</div></div>`
     :'<p>From Gen IV each move has its own category. Physical moves use Attack and Defense. Special moves use Sp. Atk and Sp. Def.</p>';
@@ -847,10 +903,12 @@ async function saveDexEntries(){
   if(!await put('pokemon/'+pid,doc))return;
   S.pokemon[pid]=doc;closeModal();render();toast('Saved');
 }
+const noMovesets=()=>`<p class="muted" style="margin:0">Movesets are shown from Gen ${ROMAN[PUBLIC_MOVESETS_FROM]} on.</p>`;
 function movesetCard(id,g){
+  if(!movesetsShown(g))return `<section class="card"><h2>Moveset</h2>${noMovesets()}</section>`;
   const own=movesetOf(id,g),shared=!own.length&&isForm(id)?movesetOf(baseOf(id),g):[],set=own.length?own:shared,btn=canEdit?`<button type="button" class="btn small" data-act="edit-moveset" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} moveset</button>`:'';
   const row=(x,txt)=>{const e=effMove(S.moves[x.m],g);return `<tr><td class="name mid"><a href="#m-${esc(x.m)}">${esc(label('moves',x.m))}</a></td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${dash(txt||howText(x.how,id,g))}</td></tr>`};
-  return `<section class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;margin-bottom:10px"><h2 style="margin:0">Moveset${set.length?` <span class="muted mono" style="font-size:18px" title="Different moves it can learn">${new Set(set.map(x=>x.m)).size}</span>`:''}</h2>${btn}</div>${shared.length?`<p class="hint" style="margin-bottom:8px">Same as ${esc(pname(baseOf(id),g))}. Editing gives this form its own moveset.</p>`:''}${set.length?`<div class="box" style="border:0"><table style="min-width:640px"><thead><tr><th>Move</th><th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">MP</th><th>How it learns it</th></tr></thead><tbody>${LEARN_GROUPS.map(([k,lab])=>{const list=set.filter(x=>learnGroup(x.how)===k);if(k==='tm')list.sort((a,b)=>tmOrder({n:a.how},{n:b.how}));if(k==='egg')list.sort(eggOrder);return list.length?`<tr class="msgroup"><th colspan="7">${lab} <span class="muted">${list.length}</span></th></tr>${list.map(x=>row(x,k==='egg'?eggText(x.how):'')).join('')}`:''}).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No moves added yet.</p>'}</section>`;
+  return `<section class="card"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;margin-bottom:10px"><h2 style="margin:0">Moveset${set.length?` <span class="muted mono" style="font-size:18px" title="Different moves it can learn">${new Set(set.map(x=>x.m)).size}</span>`:''}</h2>${btn}</div>${shared.length?`<p class="hint" style="margin-bottom:8px">Same as ${esc(pname(baseOf(id),g))}. Editing gives this form its own moveset.</p>`:''}${set.length?`<div class="box" style="border:0"><table class="stack msrows" style="min-width:640px"><thead><tr><th>Move</th><th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">MP</th><th>How it learns it</th></tr></thead><tbody>${LEARN_GROUPS.map(([k,lab])=>{const list=set.filter(x=>learnGroup(x.how)===k);if(k==='tm')list.sort((a,b)=>tmOrder({n:a.how},{n:b.how}));if(k==='egg')list.sort(eggOrder);return list.length?`<tr class="msgroup"><th colspan="7">${lab} <span class="muted">${list.length}</span></th></tr>${list.map(x=>row(x,k==='egg'?eggText(x.how):'')).join('')}`:''}).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No moves added yet.</p>'}</section>`;
 }
 /* Stat calculator. The formulas match the Battle Mechanics page, including this tracker's IV, EV and DV limits. */
 const SE_MAX=65535;
@@ -936,9 +994,9 @@ function comparePage(){
     sec('Vitals'),line('Growth rate',x=>dash(x.e.growthRate)),line('Height',x=>dash(heightText(x.e.height))),line('Weight',x=>dash(weightText(x.e.weight))),line('Evolves from',x=>x.e.evolvesFrom?`${pokeLink(x.e.evolvesFrom)}${x.e.evoMethod?` <span class="muted">(${esc(x.e.evoMethod)})</span>`:''}`:'<span class="muted">—</span>'),
     sec('Damage taken'),matchRows||`<tr><td colspan="${cols+1}" class="muted">Neutral against every type.</td></tr>`,
     sec('Resistances'),resRows,
-    sec(`Moves <span class="muted" style="font-weight:400;text-transform:none">${allMoves.length} total${cols>1?`, ${shared} shared by all`:''}</span>`),moveRows||`<tr><td colspan="${cols+1}" class="muted">No moves added yet.</td></tr>`
+    ...(movesetsShown(g)?[sec(`Moves <span class="muted" style="font-weight:400;text-transform:none">${allMoves.length} total${cols>1?`, ${shared} shared by all`:''}</span>`),moveRows||`<tr><td colspan="${cols+1}" class="muted">No moves added yet.</td></tr>`]:[])
   ].join('');
-  return top+`<div class="box"><table class="cmp" style="min-width:${200+cols*200}px"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
+  return top+`<div class="box"><table class="cmp" style="--n:${cols};min-width:${200+cols*200}px"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 function cmpPick(){
   const ids=[0,1,2].map(i=>byName('pokemon',$('cmp-'+i)?.value)).filter(Boolean);
@@ -961,7 +1019,7 @@ function tmPage(){
   const row=t=>{const mv=S.moves[t.m],e=mv?effMove(mv,g):{};return `<tr><td class="mono mid" style="font-weight:600">${esc(t.n)}</td><td class="name mid">${moveLink(t.m)||'—'}</td><td class="mid">${e.type?chip(e.type):'—'}</td><td class="mid">${e.category?`<span class="cat" style="background:${CAT[e.category]||'var(--soft)'}">${esc(e.category)}</span>`:'—'}</td><td class="num mono mid">${dash(e.power)}</td><td class="num mono mid">${dash(e.accuracy)}</td><td class="num mono mid">${dash(e.pp)}</td><td class="mid">${dash(t.where)}</td><td class="num mono mid">${t.price==null?'—':'₽'+Number(t.price).toLocaleString()}</td></tr>`};
   const nTM=list.filter(t=>tmParse(t.n)?.kind==='TM').length,nHM=list.length-nTM;
   return top+`<div class="toolbar">${tabs}${canEdit?`<button type="button" class="btn push" data-act="edit-tms" data-id="${esc(cur.id)}">Edit ${esc(cur.name)}</button>`:''}</div>
-  <section class="card"><h2>${esc(cur.name)} <span class="muted" style="font-size:16px;font-family:var(--body);text-transform:none">${nTM} TMs, ${nHM} HMs</span></h2>${list.length?`<div class="box" style="border:0"><table style="min-width:760px"><thead><tr><th>No.</th><th>Move</th><th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">MP</th><th>Where to get it</th><th class="num">Price</th></tr></thead><tbody>${list.map(row).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No TMs added yet.</p>'}</section>`;
+  <section class="card"><h2>${esc(cur.name)} <span class="muted" style="font-size:16px;font-family:var(--body);text-transform:none">${nTM} TMs, ${nHM} HMs</span></h2>${list.length?`<div class="box" style="border:0"><table class="stack" style="min-width:760px"><thead><tr><th>No.</th><th>Move</th><th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">MP</th><th>Where to get it</th><th class="num">Price</th></tr></thead><tbody>${list.map(row).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No TMs added yet.</p>'}</section>`;
 }
 function openTms(id){
   const d=id?S.tms[id]:{name:'',gen:UI.gen,tms:[]};
@@ -1436,7 +1494,7 @@ function abilityPage(id){
   return `<a href="#abilities" style="align-self:flex-start;display:flex;align-items:center;min-height:44px;font-weight:600">Back to Abilities</a>
   <section class="hero"><div class="grow"><span class="mono">Debuted in Gen ${ROMAN[a.debut||3]}</span><h1>${esc(a.name)}</h1></div>${canEdit?`<button type="button" class="btn" data-act="edit-abilities" data-id="${esc(id)}">Edit Gen ${ROMAN[g]} data</button>`:''}</section>
   <section class="card"><h2>Effect</h2>${defs?`<dl class="defs" style="margin-bottom:14px">${defs}</dl>`:''}<p style="margin:0">${dash(e.effect)}</p>${e.flavor?`<p class="flavor" style="margin:10px 0 0">${esc(e.flavor)}</p>`:''}</section>
-  ${qAll.length||anyTb?`<section class="card"><h2>Moves it affects in Gen ${ROMAN[g]}</h2>${qMoves.length?`<div class="box" style="border:0"><table><thead><tr><th>Move</th><th>Type</th><th>Qualifier</th><th>Effect</th><th style="width:28%">Power</th></tr></thead><tbody>${qMoves.map(x=>{const {m,me,q,tb}=x;return `<tr><td class="name"><a href="#m-${esc(m.id)}">${esc(m.name)}</a></td><td>${me.type?chip(me.type):'—'}</td><td>${q.length?`<span class="chips">${q.map(qualPill).join('')}</span>`:'<span class="muted">—</span>'}</td><td>${[tb!=null&&`×${tb} power (${esc(me.type)} type${e.typeBoostIf?`, ${esc(condText(e.typeBoostIf))}`:''})`,...q.map(y=>e.moveBoosts?.[y]!=null?`×${e.moveBoosts[y]} power`:'Doesn’t affect the holder')].filter((y,i,a)=>y&&a.indexOf(y)===i).join(', ')}</td><td>${boostedPow(x)}</td></tr>`}).join('')}</tbody></table></div>`:`<p class="muted" style="margin:0">${qAll.length?`No moves have ${qAll.map(esc).join(' or ')} set yet. Add qualifiers when editing a move.`:'No damaging moves of the boosted types yet.'}</p>`}</section>`:''}
+  ${qAll.length||anyTb?`<section class="card"><h2>Moves it affects in Gen ${ROMAN[g]}</h2>${qMoves.length?`<div class="box" style="border:0"><table class="stack"><thead><tr><th>Move</th><th>Type</th><th>Qualifier</th><th>Effect</th><th style="width:28%">Power</th></tr></thead><tbody>${qMoves.map(x=>{const {m,me,q,tb}=x;return `<tr><td class="name"><a href="#m-${esc(m.id)}">${esc(m.name)}</a></td><td>${me.type?chip(me.type):'—'}</td><td>${q.length?`<span class="chips">${q.map(qualPill).join('')}</span>`:'<span class="muted">—</span>'}</td><td>${[tb!=null&&`×${tb} power (${esc(me.type)} type${e.typeBoostIf?`, ${esc(condText(e.typeBoostIf))}`:''})`,...q.map(y=>e.moveBoosts?.[y]!=null?`×${e.moveBoosts[y]} power`:'Doesn’t affect the holder')].filter((y,i,a)=>y&&a.indexOf(y)===i).join(', ')}</td><td>${boostedPow(x)}</td></tr>`}).join('')}</tbody></table></div>`:`<p class="muted" style="margin:0">${qAll.length?`No moves have ${qAll.map(esc).join(' or ')} set yet. Add qualifiers when editing a move.`:'No damaging moves of the boosted types yet.'}</p>`}</section>`:''}
   <section class="card"><h2>Pokémon with it in Gen ${ROMAN[g]}</h2>${users.length?`<div class="box" style="border:0"><table><thead><tr><th>No.</th><th>Pokémon</th><th>Slot</th></tr></thead><tbody>${users.map(x=>`<tr><td class="mono muted">${pad(x.p.dex)}</td><td class="name">${pokeLink(x.p.id)}</td><td>${SLOT_NAMES[x.i]||'—'}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No Pokémon have it yet.</p>'}</section>`;
 }
 /* A status condition or battle/field effect's own page: its effect, plus longer notes saved per generation like its other data. */
@@ -1475,8 +1533,8 @@ function movePage(id){
   ${e.outside?`<section class="card"><h2>Outside of battle effect</h2><p style="margin:0">${dash(e.outside)}</p></section>`:''}
   ${(r=>r.length?`<section class="card"><h2>Abilities that affect it in Gen ${ROMAN[g]}</h2><dl class="defs">${r.map(({a,boost,block,tb})=>`<div><dt><a href="#a-${esc(a.id)}">${esc(a.name)}</a></dt><dd>${[tb&&`Powers up ${esc(tb.t)} moves ×${tb.m}${tb.when?` (${esc(tb.when)})`:''}`,...boost.map(([q,x])=>`Powers up ${esc(q)} moves ×${x}`),...block.map(q=>`Immune to ${esc(q)} moves`)].filter(Boolean).join('; ')}</dd></div>`).join('')}</dl></section>`:'')(abilitiesForMove(moveQuals(e,g),g,e.type))}
   ${(t=>t.length?`<section class="card"><h2>Form changes it triggers in Gen ${ROMAN[g]}</h2><dl class="defs">${t.map(({p,x})=>`<div><dt>${pokeLink(p)}</dt><dd>${formRef(x)}${x.kind?` <span class="muted">· ${esc(x.kind)}</span>`:''}</dd></div>`).join('')}</dl></section>`:'')(triggersOf('move',id,g))}
-  <section class="card"><h2>By generation</h2><div class="box" style="border:0"><table><thead><tr><th>Gens</th>${renamed?'<th>Name</th>':''}<th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">MP</th><th class="num">Priority</th><th>Target</th><th>Contact</th></tr></thead><tbody>${hist.map(h=>`<tr><td class="name">${h.from===h.to?ROMAN[h.from]:ROMAN[h.from]+' to '+ROMAN[h.to]}</td>${renamed?`<td>${esc(mname(raw,h.from))}</td>`:''}<td>${dash(h.f.type)}</td><td>${dash(h.f.category)}</td><td class="num mono">${dash(h.f.power)}</td><td class="num mono">${dash(h.f.accuracy)}</td><td class="num mono">${dash(h.f.pp)}</td><td class="num mono">${dash(prioText(h.f.priority))}</td><td>${dash(TARGETS[h.f.target])}</td><td>${h.to<CONTACT_FROM?'<span class="muted">—</span>':dash(contactText(h.f.contact))}</td></tr>`).join('')}</tbody></table></div></section>
-  <section class="card"><h2>Pokémon that learn it in Gen ${ROMAN[g]}</h2>${learn.length?`<div class="box" style="border:0"><table><thead><tr><th>No.</th><th>Pokémon</th><th>How</th></tr></thead><tbody>${learn.map(l=>`<tr><td class="mono muted">${pad(S.pokemon[l.p]?.dex)}</td><td class="name">${pokeLink(l.p)}</td><td>${(h=>h.length?h.join('<br>'):dash(''))(l.hows.filter(Boolean).map(x=>dash(howText(x,l.p,g))))}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No learners added yet.</p>'}</section>`;
+  <section class="card"><h2>By generation</h2><div class="box" style="border:0"><table class="stack"><thead><tr><th>Gens</th>${renamed?'<th>Name</th>':''}<th>Type</th><th>Category</th><th class="num">Power</th><th class="num">Acc.</th><th class="num">MP</th><th class="num">Priority</th><th>Target</th><th>Contact</th></tr></thead><tbody>${hist.map(h=>`<tr><td class="name">${h.from===h.to?ROMAN[h.from]:ROMAN[h.from]+' to '+ROMAN[h.to]}</td>${renamed?`<td>${esc(mname(raw,h.from))}</td>`:''}<td>${dash(h.f.type)}</td><td>${dash(h.f.category)}</td><td class="num mono">${dash(h.f.power)}</td><td class="num mono">${dash(h.f.accuracy)}</td><td class="num mono">${dash(h.f.pp)}</td><td class="num mono">${dash(prioText(h.f.priority))}</td><td>${dash(TARGETS[h.f.target])}</td><td>${h.to<CONTACT_FROM?'<span class="muted">—</span>':dash(contactText(h.f.contact))}</td></tr>`).join('')}</tbody></table></div></section>
+  <section class="card"><h2>Pokémon that learn it in Gen ${ROMAN[g]}</h2>${!movesetsShown(g)?noMovesets():learn.length?`<div class="box" style="border:0"><table><thead><tr><th>No.</th><th>Pokémon</th><th>How</th></tr></thead><tbody>${learn.map(l=>`<tr><td class="mono muted">${pad(S.pokemon[l.p]?.dex)}</td><td class="name">${pokeLink(l.p)}</td><td>${(h=>h.length?h.join('<br>'):dash(''))(l.hows.filter(Boolean).map(x=>dash(howText(x,l.p,g))))}</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted" style="margin:0">No learners added yet.</p>'}</section>`;
 }
 
 function trainerList(){
@@ -2313,6 +2371,8 @@ function addType(){
 
 const ACT={
   theme:toggleTheme,
+  shiny:toggleShiny,
+  menu:()=>setMenu(!$('nav').classList.contains('open')),
   gen:(d)=>setGen(+d.v),
   view:(d)=>{UI.view=d.v;render()},
   when:(d)=>{UI.when=d.v;render()},
@@ -2526,7 +2586,13 @@ document.addEventListener('keydown',e=>{
   const typing=e.target.closest&&e.target.closest('input,select,textarea,[contenteditable]');
   if(((e.key==='/'&&!typing)||((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'))&&!$('modal-root').firstChild){e.preventDefault();$('gq').focus();$('gq').select()}
 });
+/* On phones lists are long, so opening a page starts at its top and going back returns to where the list was. Stepping
+   between pages of the same kind keeps the position, as it always does on wider screens. */
+const PHONE=matchMedia('(max-width:720px)'),listY={};
+const setScrollMode=()=>{history.scrollRestoration=PHONE.matches?'manual':'auto'};
+PHONE.addEventListener('change',()=>{setScrollMode();renderChrome()});setScrollMode();
 function route(){
+  setMenu(false);
   let h=location.hash.slice(1)||'dex';if(h==='effects'||h==='status')h='mechanics';
   const m=h.match(/^(ty|eg|cmp|calc|[pmtaeg])-(.+)$/),prev=UI.route;
   const prevArg=UI.arg;
@@ -2536,6 +2602,7 @@ function route(){
   if(prev!==UI.route){UI.q='';UI.type='All';UI.cat='All';UI.mq='All';UI.group='All';UI.newOnly=false;UI.megaOnly=false;UI.editChart=false;UI.when=''}
   // Switching pages or tabs keeps the scroll position; only a global search result starts at the top.
   let y=window.scrollY;
+  if(PHONE.matches&&prev!==UI.route){if(prevArg==null)listY[prev]=y;y=UI.arg==null?listY[UI.route]||0:0}
   if(gsPendingQ!=null){UI.q=gsPendingQ;gsPendingQ=null;y=0}
   render();window.scrollTo(0,y);
 }
@@ -2544,11 +2611,14 @@ window.addEventListener('hashchange',route);
 async function boot(){
   route();
   try{const r=await fetch('api/ping',{cache:'no-store'});canEdit=r.ok&&(await r.json()).ok===true}catch(e){canEdit=false}
+  if(new URLSearchParams(location.search).has('visitor'))canEdit=false;
+  setAccess();
   try{
     const get=async f=>{const r=await fetch(`data/${f}.json`,{cache:'no-store'});return r.ok?r.json():{}};
     const lists=await Promise.all(COLS.map(get));
-    COLS.forEach((c,i)=>{S[c]=lists[i]});
-    const cfg=await get('config');S.chart=cfg.typechart||null;
+    const cfg=await get('config'),raw=Object.fromEntries(COLS.map((c,i)=>[c,lists[i]]));
+    const {data,chart}=canEdit?{data:raw,chart:cfg.typechart||null}:limitData(raw,cfg);
+    Object.assign(S,data);S.chart=chart;
     if(Array.isArray(cfg.timelines)&&cfg.timelines.length)TIMELINES=cfg.timelines.filter(x=>x&&x.id);
     if(Array.isArray(cfg.eras)&&cfg.eras.length)ERAS=cfg.eras.filter(x=>x&&x.id&&GENS.includes(x.gen));
   }catch(e){failed=true}

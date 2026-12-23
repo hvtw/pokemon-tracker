@@ -1,6 +1,6 @@
 # Pokémon Tracker
 
-Your own Gen I–IV Pokémon reference. Everything you enter is saved as plain files in the `data` folder.
+Your own Pokémon reference. Everything you enter is saved as plain files in the `data` folder.
 
 ```
  Your computer                            Free host (optional)
@@ -56,10 +56,19 @@ Your site appears at `https://YOUR-NAME.github.io/pokemon-tracker/` within a few
 
 The online copy can't be edited. Make changes on your computer, then push them.
 
+### What visitors can see
+
+The copy on your computer shows everything. The online copy shows Gen I to Gen III, and Pokémon movesets only in Gen III. To see your site as a visitor does, open http://localhost:4173/?visitor.
+
+To change the limits, edit `PUBLIC_MAX` and `PUBLIC_MOVESETS_FROM` at the top of `app.js`.
+
+This hides the rest on the site itself. The full `data/*.json` files are still uploaded with it, so someone who looks for those files can read them.
+
 ## Art
 
 - Pokémon use PokéAPI sprites for the generation you're viewing: Red/Blue, Crystal, Emerald or Platinum.
 - Each Pokémon's "PokéAPI sprite number" controls this. Blank uses its Dex number, up to 493. 0 turns PokéAPI art off. Any other number borrows that Pokémon's sprites.
+- The Shiny button switches every Pokémon to its shiny sprite. Gen I has no shinies, so it uses Gen II's. A sprite you uploaded has no shiny version, so it stays the same.
 - Sprites you upload go in `data/sprites` and replace PokéAPI art.
 - Trainers use Pokémon Showdown art when a file matches their name. Otherwise, upload a picture.
 - Each team in an encounter can have its own trainer picture. A team without one uses the trainer's picture.
