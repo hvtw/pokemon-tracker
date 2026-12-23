@@ -4980,6 +4980,13 @@
           [
             "skill-link"
           ]
+        ],
+        "evoMethod": "Level 20 & Water Stone",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It swims in the sea by swallowing water, then jetting it out toward the rear. The Cloyster shoots spikes from its shell using the same system."
+          }
         ]
       },
       "4": {
@@ -6322,6 +6329,12 @@
           [
             "ice-body"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It loves to snooze on bitterly cold ice. The sight of this Pokémon sleeping on a glacier was mistakenly thought to be a mermaid by a mariner long ago."
+          }
         ]
       },
       "4": {
@@ -6649,6 +6662,12 @@
           [
             "run-away"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A peculiar Pokémon species with three heads. It vigorously races across grassy plains even in arid seasons with little rainfall."
+          }
         ]
       },
       "4": {
@@ -6725,9 +6744,9 @@
           "hp": 65,
           "atk": 118,
           "def": 75,
-          "spa": 50,
+          "spa": 55,
           "spd": 60,
-          "spe": 125
+          "spe": 120
         },
         "evoMethod": "Level 31 & Level up in Desert",
         "growthRate": "Medium Fast",
@@ -6806,6 +6825,12 @@
           [
             "run-away"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Even while eating or sleeping, one of the heads remains always vigilant for any sign of danger. When threatened, it flees at over 60 miles per hour."
+          }
         ]
       },
       "4": {
@@ -8062,6 +8087,12 @@
           [
             "electric-surge"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "When a storm approaches, it competes with others to scale heights that are likely to be stricken by lightning. Some towns use Electabuzz in place of lightning rods."
+          }
         ]
       },
       "4": {
@@ -8274,6 +8305,12 @@
           [
             "volt-absorb"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "If it touches metal and discharges the electricity it has stored in its body, an Elekid begins swinging its arms in circles to recharge itself."
+          }
         ]
       },
       "4": {
@@ -9882,6 +9919,12 @@
           [
             "levitate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "When exposed to a strong wind, a Gastly's gaseous body quickly dwindles away. They cluster under the eaves of houses to escape the ravages of wind."
+          }
         ]
       },
       "4": {
@@ -10087,7 +10130,13 @@
           ]
         ],
         "evoMethod": "Level 41",
-        "growthRate": "Erratic"
+        "growthRate": "Erratic",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Deep in the night, your shadow cast by a streetlight may suddenly overtake you. It is actually a Gengar running past you, pretending to be your shadow."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -11180,6 +11229,12 @@
           [
             "poison-touch"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Born from polluted sludge in the sea, Grimer's favorite food is anything filthy. They feed on wastewater pumped out from factories."
+          }
         ]
       },
       "4": {
@@ -11910,6 +11965,12 @@
           [
             "levitate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "If a Haunter beckons you while it is floating in darkness, don’t approach it. This Pokémon will try to lick you with its tongue and steal your life away."
+          }
         ]
       },
       "4": {
@@ -12890,7 +12951,7 @@
           "atk": 40,
           "def": 70,
           "spa": 70,
-          "spd": 35,
+          "spd": 45,
           "spe": 40
         },
         "eggGroups": [
@@ -12907,6 +12968,12 @@
           [
             "sniper"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "By cleverly flicking the fins on its back side to side, it moves in any direction while facing forward. It spits ink to escape if it senses danger."
+          }
         ]
       }
     },
@@ -13952,6 +14019,12 @@
           [
             "oblivious"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Jynx sashays rhythmically as if it were dancing. Its motions are so bouncingly alluring, people seeing it are compelled to shake their hips without noticing."
+          }
         ]
       },
       "4": {
@@ -14481,7 +14554,8 @@
           [
             "inner-focus"
           ]
-        ]
+        ],
+        "sprite": "kangaskhan-m.png"
       },
       "4": {
         "abilitySlots": [
@@ -14671,7 +14745,7 @@
           "atk": 85,
           "def": 95,
           "spa": 135,
-          "spd": 95,
+          "spd": 105,
           "spe": 60
         },
         "evoMethod": "Trade with Dragon Scale",
@@ -14696,6 +14770,12 @@
           [
             "sniper"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It sleeps quietly, deep on the seafloor. When it comes up to the surface, it creates a huge whirlpool that can swallow even ships."
+          }
         ]
       },
       "4": {
@@ -15049,6 +15129,12 @@
           [
             "stench"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Getting up close to a Koffing will give you a chance to observe, through its thin skin, the toxic gases swirling inside. It blows up at the slightest stimulation."
+          }
         ]
       },
       "4": {
@@ -17110,6 +17196,12 @@
           [
             "flash-fire"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "If a Magby is spouting yellow flames from its mouth, it is in good health. When it is fatigued, black smoke will be mixed in with the flames."
+          }
         ]
       }
     },
@@ -17162,6 +17254,12 @@
           [
             "flame-body"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "The shell on its back is made of hardened magma. Tens of thousands of years spent living in volcanic craters have turned Magcargo's bodies into magma."
+          }
         ]
       },
       "4": {
@@ -17173,8 +17271,7 @@
             "flame-body"
           ],
           [
-            "weak-armor",
-            "drought"
+            "weak-armor"
           ]
         ]
       }
@@ -17283,6 +17380,12 @@
           [
             "fiery-surge"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "In battle, it blows out intense flames from all over its body to intimidate its foe. These fiery bursts create heat waves that ignite grass and trees in the area."
+          }
         ]
       }
     },
@@ -17631,7 +17734,8 @@
           [
             "defiant"
           ]
-        ]
+        ],
+        "sprite": "mallar-kee.png"
       }
     },
     "name": "Mallar'kee",
@@ -20577,6 +20681,12 @@
           [
             "poison-touch"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It prefers warm and humid habitats. In the summertime, the toxic substances in its body intensify, making Muk reek like putrid kitchen garbage."
+          }
         ]
       },
       "4": {
@@ -24125,7 +24235,8 @@
         ],
         "species": "Colony Pokémon",
         "height": 1.4,
-        "weight": 120
+        "weight": 120,
+        "sprite": "polypolony.png"
       },
       "4": {
         "abilitySlots": [
@@ -24190,6 +24301,12 @@
           [
             "speed-boost"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Ponyta is very weak at birth. It can barely stand up. Its legs become stronger as it stumbles and falls while trying to keep up with its parent."
+          }
         ]
       }
     },
@@ -25274,6 +25391,12 @@
           [
             "speed-boost"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It usually canters casually in the fields and plains. But once a Rapidash turns serious, its fiery manes flare and blaze as it gallops its way up to 150 mph."
+          }
         ]
       }
     },
@@ -25832,6 +25955,12 @@
           [
             "reckless"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its horn, which rotates like a drill, destroys tall buildings with one strike. It stands on its hind legs, and its brain is well developed."
+          }
         ]
       },
       "4": {
@@ -25898,6 +26027,12 @@
           [
             "reckless"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Once it starts running, it doesn’t stop. Its tiny brain makes it so stupid that it can’t remember why it started running in the first place."
+          }
         ]
       }
     },
@@ -27208,7 +27343,7 @@
           "atk": 65,
           "def": 95,
           "spa": 95,
-          "spd": 60,
+          "spd": 70,
           "spe": 60
         },
         "eggGroups": [
@@ -27228,6 +27363,12 @@
           [
             "poison-point"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "The poisonous barbs all over its body are highly valued as ingredients for making traditional herbal medicine. It shows no mercy to anything approaching its nest."
+          }
         ]
       }
     },
@@ -27427,6 +27568,12 @@
           [
             "ice-body"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Seel hunt for prey in frigid, ice-covered seas. When it needs to breathe, it punches a hole through the ice with the sharply protruding section of its head."
+          }
         ]
       },
       "4": {
@@ -27879,6 +28026,12 @@
           [
             "overcoat"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "At night, it burrows a hole in the seafloor with its broad tongue to make a place to sleep. While asleep, it closes its shell, but leaves its tongue hanging out."
+          }
         ]
       },
       "4": {
@@ -27927,6 +28080,7 @@
         "weight": 60
       },
       "3": {
+        "sprite": "shellix.png",
         "abilitySlots": [
           [
             "shell-armor"
@@ -28895,7 +29049,13 @@
             "immunity"
           ]
         ],
-        "evoMethod": "Shellder Behind Slowpoke in Party"
+        "evoMethod": "Shellder Behind Slowpoke in Party",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its tail has a Shellder firmly attached with a bite. As a result, the tail can’t be used for fishing anymore. This forces it to reluctantly swim and catch prey."
+          }
+        ]
       }
     },
     "name": "Slowbro",
@@ -28938,6 +29098,26 @@
           ],
           [
             "supreme-wit"
+          ],
+          [
+            "immunity"
+          ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It undertakes research every day to solve the mysteries of the world. However, it apparently forgets everything if the Shellder on its head comes off."
+          }
+        ]
+      },
+      "4": {
+        "abilitySlots": [
+          [
+            "delay"
+          ],
+          [
+            "supreme-wit",
+            "royal-privilege"
           ],
           [
             "immunity"
@@ -29005,6 +29185,12 @@
           [
             "oblivious"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It catches prey by dipping its tail in water at the side of a river. But it often forgets what it is doing and spends entire days just loafing at water’s edge."
+          }
         ]
       }
     },
@@ -29054,6 +29240,12 @@
           [
             "flame-body"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is a species of Pokémon that lives in volcanic areas. If its body cools, its skin hardens and immobilizes it. To avoid that, it sleeps near magma."
+          }
         ]
       }
     },
@@ -29147,6 +29339,12 @@
           [
             "oblivious"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It actively runs about, but also falls often. Whenever it falls, it will check its reflection on a lake’s surface to make sure its face hasn’t become dirty."
+          }
         ]
       },
       "4": {
@@ -30395,6 +30593,12 @@
           [
             "illuminate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "People in ancient times imagined that Starmie were transformed from the reflections of stars that twinkled on gentle waves at night."
+          }
         ]
       },
       "4": {
@@ -30458,6 +30662,12 @@
           [
             "illuminate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It gathers with others in the night and makes its red core glow on and off with the twinkling stars. It can regenerate limbs if they are severed from its body."
+          }
         ]
       },
       "4": {
@@ -34508,6 +34718,12 @@
           [
             "stench"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "By diluting its toxic gases with a special process, the highest grade of perfume can be extracted. To Weezing, gases emanating from garbage are the ultimate feast."
+          }
         ]
       },
       "4": {
