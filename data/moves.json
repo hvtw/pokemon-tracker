@@ -687,36 +687,12 @@
             "how": "Level 25"
           },
           {
-            "p": "dragonite",
-            "how": "Level 20"
-          },
-          {
-            "p": "moltres",
-            "how": "Level 55"
-          },
-          {
-            "p": "articuno",
-            "how": "Level 55"
-          },
-          {
-            "p": "zapdos",
-            "how": "Level 55"
-          },
-          {
             "p": "vulpix",
             "how": "Level 25"
           },
           {
             "p": "ninetales",
             "how": "Level 33"
-          },
-          {
-            "p": "dratini",
-            "how": "Level 20"
-          },
-          {
-            "p": "dragonair",
-            "how": "Level 20"
           },
           {
             "p": "pidgeotto",
@@ -897,6 +873,30 @@
           {
             "p": "aerodactyl",
             "how": "Level 37"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 33"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 33"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 33"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 45"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 45"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 45"
           }
         ],
         "pp": 40
@@ -986,10 +986,6 @@
         "flavor": "The user empties its mind and forgets all of its stat changes.",
         "contact": false,
         "learners": [
-          {
-            "p": "mewtwo",
-            "how": "Level 81"
-          },
           {
             "p": "wartortle",
             "how": "Egg Level 31"
@@ -1101,6 +1097,10 @@
           {
             "p": "snorlax",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 70"
           }
         ]
       }
@@ -1261,6 +1261,22 @@
           {
             "p": "aerodactyl",
             "how": "Level 21"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 30"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 30"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 30"
+          },
+          {
+            "p": "mew",
+            "how": "Level 25"
           }
         ]
       },
@@ -1951,6 +1967,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -2241,10 +2269,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "mewtwo",
-            "how": "Level 63"
-          },
-          {
             "p": "wartortle",
             "how": "Egg Level 31"
           },
@@ -2379,6 +2403,14 @@
           {
             "p": "espeon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "mew",
+            "how": "Level 50"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 56"
           }
         ]
       }
@@ -2455,6 +2487,10 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "mew",
+            "how": "Level 61"
           }
         ]
       }
@@ -3579,10 +3615,6 @@
         "target": "foes",
         "learners": [
           {
-            "p": "articuno",
-            "how": "Level 51"
-          },
-          {
             "p": "clefairy",
             "how": "TM14"
           },
@@ -3605,6 +3637,10 @@
           {
             "p": "lapras",
             "how": "Egg Level 53"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 56"
           }
         ]
       }
@@ -3986,6 +4022,10 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 29"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 38"
           }
         ],
         "pp": 45
@@ -4421,6 +4461,10 @@
           {
             "p": "tyrogue",
             "how": "Level 25"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -6153,6 +6197,22 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "mew",
+            "how": "Level 5"
           }
         ]
       },
@@ -6305,6 +6365,49 @@
     },
     "name": "Coaching",
     "debut": 3
+  },
+  "cold-snap": {
+    "gens": {
+      "3": {
+        "type": "Ice",
+        "category": "Status",
+        "accuracy": 90,
+        "target": "single",
+        "inflicts": [
+          {
+            "e": "frostbite",
+            "who": "target"
+          }
+        ],
+        "effect": "Inflicts frostbite on the target.",
+        "flavor": "A sudden, biting chill is sent at the target to inflict frostbite.",
+        "contact": false,
+        "learners": [
+          {
+            "p": "articuno",
+            "how": "Level 25"
+          },
+          {
+            "p": "smoochum",
+            "how": "Level 19"
+          },
+          {
+            "p": "jynx",
+            "how": "Level 19"
+          },
+          {
+            "p": "seel",
+            "how": "Level 16"
+          },
+          {
+            "p": "dewgong",
+            "how": "Level 16"
+          }
+        ]
+      }
+    },
+    "debut": 3,
+    "name": "Cold Snap"
   },
   "confuse-ray": {
     "gens": {
@@ -6726,6 +6829,14 @@
           {
             "p": "porygon2",
             "how": "Level 10"
+          },
+          {
+            "p": "mew",
+            "how": "Level 1"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 1"
           }
         ],
         "pp": 10
@@ -6852,6 +6963,14 @@
           {
             "p": "omastar",
             "how": "Level 16"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 13"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 13"
           }
         ],
         "pp": 20
@@ -7891,6 +8010,10 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Evolution"
           }
         ],
         "pp": 35
@@ -9063,6 +9186,10 @@
           {
             "p": "porygon2",
             "how": "Level 17"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 10"
           }
         ]
       }
@@ -9814,6 +9941,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 57"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 53"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 58"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 58"
           }
         ],
         "pp": 80
@@ -10392,6 +10531,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 21"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 21"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 21"
           }
         ],
         "pp": 30
@@ -10466,6 +10617,10 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "dragonite",
+            "how": "Evolution"
           }
         ],
         "pp": 45
@@ -10547,6 +10702,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 45"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 48"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 48"
           }
         ]
       }
@@ -10640,6 +10807,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 48"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 48"
           }
         ],
         "pp": 50
@@ -10709,6 +10888,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 25"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 25"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 25"
           }
         ],
         "pp": 50
@@ -10863,6 +11054,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 37"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 38"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 38"
           }
         ],
         "pp": 50
@@ -11049,6 +11252,10 @@
           {
             "p": "dodrio",
             "how": "Level 35"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 36"
           }
         ],
         "pp": 40
@@ -11488,6 +11695,10 @@
           {
             "p": "snorlax",
             "how": "Level 49"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 53"
           }
         ],
         "pp": 100
@@ -11779,6 +11990,10 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 1"
           }
         ]
       }
@@ -12389,6 +12604,10 @@
           {
             "p": "espeon",
             "how": "Level 37"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 36"
           }
         ],
         "pp": 45
@@ -12451,6 +12670,10 @@
           {
             "p": "aerodactyl",
             "how": "Level 53"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 63"
           }
         ],
         "pp": 100
@@ -12807,11 +13030,11 @@
           },
           {
             "p": "smoochum",
-            "how": "Level 19"
+            "how": "Level 16"
           },
           {
             "p": "jynx",
-            "how": "Level 19"
+            "how": "Level 16"
           },
           {
             "p": "kangaskhid",
@@ -13707,6 +13930,10 @@
           {
             "p": "hitmonchan",
             "how": "Level 30"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 13"
           }
         ],
         "pp": 40
@@ -14153,6 +14380,10 @@
           {
             "p": "flareon",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 21"
           }
         ]
       },
@@ -14354,6 +14585,14 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 41"
           }
         ],
         "pp": 55
@@ -17029,6 +17268,22 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 1"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 1"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 1"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 1"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 1"
           }
         ],
         "pp": 5
@@ -17466,6 +17721,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 38"
           }
         ]
       }
@@ -17914,6 +18181,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 17"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 17"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 17"
           }
         ],
         "pp": 25
@@ -18157,6 +18436,14 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 48"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 36"
           }
         ],
         "pp": 60
@@ -19108,6 +19395,14 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 26"
+          },
+          {
+            "p": "dragonair",
+            "how": "Evolution"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 30"
           }
         ],
         "pp": 25
@@ -19519,6 +19814,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 53"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 53"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 53"
           }
         ],
         "pp": 90
@@ -19574,18 +19881,6 @@
         "contact": false,
         "flavor": "A severely damaging attack that makes the user rest on the next turn.",
         "learners": [
-          {
-            "p": "dragonite",
-            "how": "Level 60"
-          },
-          {
-            "p": "dratini",
-            "how": "Level 50"
-          },
-          {
-            "p": "dragonair",
-            "how": "Level 55"
-          },
           {
             "p": "venusaur",
             "how": "TM50"
@@ -19673,6 +19968,18 @@
           {
             "p": "aerodactyl",
             "how": "Level 57"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 57"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 63"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 69"
           }
         ],
         "pp": 150
@@ -20208,6 +20515,10 @@
           {
             "p": "mimen",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 5"
           }
         ]
       }
@@ -20416,6 +20727,22 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 49"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 41"
           }
         ],
         "pp": 55
@@ -20819,6 +21146,10 @@
           {
             "p": "hitmonchan",
             "how": "Level 30"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 40
@@ -20967,19 +21298,19 @@
           },
           {
             "p": "seel",
-            "how": "Level 16"
+            "how": "Egg Level 16"
           },
           {
             "p": "dewgong",
-            "how": "Level 16"
+            "how": "Egg Level 16"
           },
           {
             "p": "smoochum",
-            "how": "Level 16"
+            "how": "Egg Level 19"
           },
           {
             "p": "jynx",
-            "how": "Level 16"
+            "how": "Egg Level 19"
           },
           {
             "p": "lapras",
@@ -21024,6 +21355,14 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 21"
           }
         ],
         "pp": 25
@@ -21803,6 +22142,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 50
@@ -22240,6 +22591,10 @@
           {
             "p": "espeon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 21"
           }
         ]
       }
@@ -22855,10 +23210,6 @@
             "how": "Level 1"
           },
           {
-            "p": "moltres",
-            "how": "Level 51"
-          },
-          {
             "p": "machop",
             "how": "Level 1"
           },
@@ -23093,6 +23444,34 @@
           {
             "p": "aerodactyl",
             "how": "Level 1"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 1"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 1"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 1"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 5"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 5"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 5"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 1"
           }
         ],
         "pp": 1,
@@ -23209,6 +23588,14 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 46"
+          },
+          {
+            "p": "mew",
+            "how": "Level 56"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 41"
           }
         ]
       }
@@ -23502,10 +23889,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "zapdos",
-            "how": "Level 60"
-          },
-          {
             "p": "wartortle",
             "how": "Egg Level 31"
           },
@@ -23652,6 +24035,26 @@
           {
             "p": "espeon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 50"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 56"
           }
         ]
       }
@@ -24781,10 +25184,6 @@
         "contact": true,
         "learners": [
           {
-            "p": "mew",
-            "how": "Level 20"
-          },
-          {
             "p": "machoke",
             "how": "Level 13"
           },
@@ -24915,6 +25314,14 @@
           {
             "p": "hitmonchan",
             "how": "Level 26"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 13"
+          },
+          {
+            "p": "mew",
+            "how": "Level 21"
           }
         ],
         "pp": 30
@@ -25217,6 +25624,10 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Evolution"
           }
         ],
         "pp": 40
@@ -25394,10 +25805,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "mew",
-            "how": "Level 30"
-          },
-          {
             "p": "cleffa",
             "how": "Level 22"
           },
@@ -25424,6 +25831,10 @@
           {
             "p": "mimen",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "mew",
+            "how": "Level 30"
           }
         ]
       }
@@ -25640,6 +26051,10 @@
           {
             "p": "weezing",
             "how": "Level 28"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 36"
           }
         ]
       }
@@ -25926,14 +26341,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "articuno",
-            "how": "Level 60"
-          },
-          {
-            "p": "mewtwo",
-            "how": "Level 75"
-          },
-          {
             "p": "squirtle",
             "how": "Egg Level 22"
           },
@@ -26040,6 +26447,22 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 33"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 50"
           }
         ]
       }
@@ -26208,6 +26631,10 @@
           {
             "p": "espeon",
             "how": "Level 25"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 50"
           }
         ]
       }
@@ -27255,18 +27682,6 @@
         "flavor": "The user rampages about for two to three turns, then becomes confused.",
         "learners": [
           {
-            "p": "dragonite",
-            "how": "Level 45"
-          },
-          {
-            "p": "dratini",
-            "how": "Level 40"
-          },
-          {
-            "p": "dragonair",
-            "how": "Level 45"
-          },
-          {
             "p": "venusaur",
             "how": "Egg Level 44"
           },
@@ -27333,6 +27748,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 49"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 53"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 53"
           }
         ],
         "pp": 100
@@ -27407,6 +27834,10 @@
           {
             "p": "flareon",
             "how": "Level 49"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 70"
           }
         ],
         "pp": 110
@@ -29004,6 +29435,10 @@
           {
             "p": "snorlax",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "mew",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -29064,6 +29499,10 @@
           {
             "p": "lapras",
             "how": "Level 9"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 1"
           }
         ]
       }
@@ -29117,6 +29556,10 @@
           {
             "p": "jolteon",
             "how": "Egg Level 53"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 70"
           }
         ],
         "pp": 110
@@ -29585,6 +30028,10 @@
           {
             "p": "espeon",
             "how": "Level 29"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 25"
           }
         ]
       }
@@ -29667,16 +30114,8 @@
       "3": {
         "learners": [
           {
-            "p": "mew",
-            "how": "Level 40"
-          },
-          {
             "p": "ninetales",
             "how": "Level 53"
-          },
-          {
-            "p": "mewtwo",
-            "how": "Level 66"
           },
           {
             "p": "butterfree",
@@ -29797,6 +30236,14 @@
           {
             "p": "espeon",
             "how": "Level 45"
+          },
+          {
+            "p": "mew",
+            "how": "Level 41"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 50"
           }
         ],
         "pp": 55
@@ -29856,6 +30303,14 @@
           {
             "p": "espeon",
             "how": "Egg Level 53"
+          },
+          {
+            "p": "mew",
+            "how": "Level 65"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 76"
           }
         ]
       }
@@ -29877,7 +30332,13 @@
         "mech": {
           "otherDef": true
         },
-        "pp": 110
+        "pp": 110,
+        "learners": [
+          {
+            "p": "mewtwo",
+            "how": "Level 61"
+          }
+        ]
       }
     },
     "name": "Psystrike",
@@ -29965,6 +30426,10 @@
           {
             "p": "mimen",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 30"
           }
         ]
       }
@@ -30480,6 +30945,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 10"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 10"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 10"
           }
         ],
         "pp": 20
@@ -30911,6 +31388,14 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 49"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
           }
         ],
         "pp": 100
@@ -31312,6 +31797,10 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 20,
@@ -31392,10 +31881,6 @@
             "how": "Level 33"
           },
           {
-            "p": "mewtwo",
-            "how": "Level 70"
-          },
-          {
             "p": "wartortle",
             "how": "Egg Level 47"
           },
@@ -31450,6 +31935,10 @@
           {
             "p": "porygon2",
             "how": "Level 38"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 65"
           }
         ],
         "pp": 100
@@ -31579,6 +32068,10 @@
           {
             "p": "mimen",
             "how": "Level 46"
+          },
+          {
+            "p": "mew",
+            "how": "Level 45"
           }
         ]
       }
@@ -31719,6 +32212,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
           }
         ]
       }
@@ -33179,6 +33684,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 37"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 41"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 43"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 43"
           }
         ]
       }
@@ -34758,6 +35275,10 @@
           {
             "p": "umbreon",
             "how": "Level 49"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 45"
           }
         ]
       }
@@ -34934,6 +35455,10 @@
           {
             "p": "lapras",
             "how": "Level 61"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 70"
           }
         ]
       }
@@ -34994,6 +35519,10 @@
           {
             "p": "jolteon",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 21"
           }
         ],
         "pp": 30
@@ -35538,10 +36067,6 @@
             "how": "Level 37"
           },
           {
-            "p": "moltres",
-            "how": "Level 60"
-          },
-          {
             "p": "pidgey",
             "how": "Level 34"
           },
@@ -35560,6 +36085,18 @@
           {
             "p": "dodrio",
             "how": "Egg Level 51"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 65"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 65"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 65"
           }
         ],
         "pp": 100
@@ -35846,18 +36383,6 @@
             "how": "Level 28"
           },
           {
-            "p": "dragonite",
-            "how": "Level 35"
-          },
-          {
-            "p": "dratini",
-            "how": "Level 30"
-          },
-          {
-            "p": "dragonair",
-            "how": "Level 35"
-          },
-          {
             "p": "wartortle",
             "how": "Level 27"
           },
@@ -36116,6 +36641,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 29"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 29"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 29"
           }
         ],
         "pp": 45
@@ -37920,6 +38457,18 @@
           {
             "p": "electrode",
             "how": "Level 5"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 50
@@ -38021,6 +38570,18 @@
           {
             "p": "jolteon",
             "how": "Level 25"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 30
@@ -38655,6 +39216,10 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Evolution"
           }
         ],
         "pp": 20
@@ -39730,6 +40295,14 @@
           {
             "p": "espeon",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
           }
         ],
         "pp": 100
@@ -39904,6 +40477,10 @@
           {
             "p": "flareon",
             "how": "Egg Level 53"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 58"
           }
         ],
         "pp": 100
@@ -40039,6 +40616,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 9"
           }
         ]
       }
@@ -40571,6 +41160,14 @@
           {
             "p": "porygon2",
             "how": "Level 13"
+          },
+          {
+            "p": "mew",
+            "how": "Level 16"
+          },
+          {
+            "p": "mewtwo",
+            "how": "Level 16"
           }
         ]
       },
@@ -41260,6 +41857,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 13"
           }
         ],
         "power": 20,
@@ -41602,6 +42211,18 @@
           {
             "p": "umbreon",
             "how": "Level 1"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 5"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 5"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 5"
           }
         ],
         "pp": 1,
@@ -41655,6 +42276,22 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 45"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 61"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 61"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 61"
           }
         ]
       }
@@ -42165,6 +42802,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 41"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 45
@@ -42859,10 +43508,6 @@
             "how": "Level 42"
           },
           {
-            "p": "zapdos",
-            "how": "Level 51"
-          },
-          {
             "p": "magnemite",
             "how": "Level 37"
           },
@@ -42909,6 +43554,18 @@
           {
             "p": "jolteon",
             "how": "Level 49"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 58"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 58"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 56"
           }
         ],
         "pp": 100
@@ -43338,6 +43995,10 @@
           {
             "p": "hitmonchan",
             "how": "Level 30"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 13"
           }
         ],
         "pp": 40
@@ -43439,6 +44100,10 @@
           {
             "p": "jolteon",
             "how": "Evolution"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 1"
           }
         ],
         "pp": 10
@@ -43523,18 +44188,6 @@
         "flavor": "A weak electric shock that is sure to cause paralysis if it hits.",
         "learners": [
           {
-            "p": "dragonite",
-            "how": "Level 10"
-          },
-          {
-            "p": "dratini",
-            "how": "Level 10"
-          },
-          {
-            "p": "dragonair",
-            "how": "Level 10"
-          },
-          {
             "p": "pichu",
             "how": "Level 10"
           },
@@ -43581,6 +44234,22 @@
           {
             "p": "jolteon",
             "how": "Level 29"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 9"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 9"
+          },
+          {
+            "p": "dragonite",
+            "how": "Level 9"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 25"
           }
         ]
       }
@@ -43726,6 +44395,22 @@
           {
             "p": "jolteon",
             "how": "Level 41"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 41"
           }
         ],
         "pp": 55
@@ -43787,6 +44472,14 @@
           {
             "p": "jolteon",
             "how": "Egg Level 49"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 43"
           }
         ],
         "pp": 100
@@ -44431,12 +45124,12 @@
         "effect": "User takes on the form and attacks of the target. Can target any Pokémon on the field.",
         "learners": [
           {
-            "p": "mew",
-            "how": "Level 10"
-          },
-          {
             "p": "ditto",
             "how": "Level 1"
+          },
+          {
+            "p": "mew",
+            "how": "Level 10"
           }
         ]
       }
@@ -44667,6 +45360,10 @@
           {
             "p": "porygon2",
             "how": "Level 49"
+          },
+          {
+            "p": "mew",
+            "how": "Level 36"
           }
         ]
       },
@@ -45541,6 +46238,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 5"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 5"
           }
         ],
         "pp": 10
@@ -45722,6 +46431,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 21"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 25
@@ -45902,6 +46623,18 @@
           },
           {
             "p": "lapras-hoenn",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "dragonite",
             "how": "Egg Level 5"
           }
         ]
@@ -46124,6 +46857,14 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 48"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 48"
           }
         ],
         "pp": 50
@@ -46261,6 +47002,18 @@
           {
             "p": "omastar",
             "how": "Level 31"
+          },
+          {
+            "p": "dratini",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "dragonair",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -46345,6 +47098,10 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -46478,6 +47235,10 @@
           {
             "p": "flareon",
             "how": "Level 45"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 56"
           }
         ],
         "pp": 100,
@@ -46555,6 +47316,10 @@
           {
             "p": "flareon",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 25"
           }
         ]
       }
@@ -46606,6 +47371,10 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "dragonite",
+            "how": "Egg Level 48"
           }
         ]
       }
@@ -46729,6 +47498,22 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 13"
+          },
+          {
+            "p": "dragonite",
+            "how": "Evolution"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 16"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 16"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 16"
           }
         ]
       }
@@ -46984,6 +47769,14 @@
           {
             "p": "steelix",
             "how": "Level 5"
+          },
+          {
+            "p": "dratini",
+            "how": "Level 1"
+          },
+          {
+            "p": "dragonair",
+            "how": "Level 1"
           }
         ],
         "pp": 20
