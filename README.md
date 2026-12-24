@@ -68,7 +68,7 @@ This hides the rest on the site itself. The full `data/*.json` files are still u
 
 - Pokémon use PokéAPI sprites for the generation you're viewing: Red/Blue, Crystal, Emerald or Platinum.
 - Each Pokémon's "PokéAPI sprite number" controls this. Blank uses its Dex number, up to 493. 0 turns PokéAPI art off. Any other number borrows that Pokémon's sprites.
-- The Shiny button switches every Pokémon to its shiny sprite. Gen I has no shinies, so it uses Gen II's. A sprite you uploaded has no shiny version, so it stays the same.
+- The Shiny button switches every Pokémon to its shiny sprite. Gen I has no shinies, so it uses Gen II's. A sprite you uploaded stays the same, unless its entry in `data/pokemon.json` names a shiny picture too (`spriteShiny`, next to `sprite`). A Pokémon that uses PokéAPI art can have a `spriteShiny` of its own too.
 - Sprites you upload go in `data/sprites` and replace PokéAPI art.
 - Trainers use Pokémon Showdown art when a file matches their name. Otherwise, upload a picture.
 - Each team in an encounter can have its own trainer picture. A team without one uses the trainer's picture.

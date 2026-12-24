@@ -3981,6 +3981,12 @@
           [
             "run-away"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Chansey lay nutritionally excellent eggs every day. The eggs are so delicious, they are eagerly devoured by even those people who have lost their appetite."
+          }
         ]
       },
       "4": {
@@ -8652,6 +8658,12 @@
           [
             "solar-power"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It consists of six eggs that care for each other. The eggs attract each other and spin around. When cracks increasingly appear, it is close to evolution."
+          }
         ]
       },
       "4": {
@@ -8716,6 +8728,12 @@
           [
             "harvest"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Originally from the tropics, Exeggutor's heads grow larger from exposure to strong sunlight. It is said that when the heads fall, they group to form an Exeggcute."
+          }
         ]
       },
       "4": {
@@ -14495,7 +14513,14 @@
           [
             "inner-focus"
           ]
-        ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It raises its offspring in its belly pouch. It lets the baby out to play only when it feels safe."
+          }
+        ],
+        "spriteShiny": "kangaskhan-shiny.png"
       },
       "4": {
         "abilitySlots": [
@@ -14560,7 +14585,8 @@
             "inner-focus"
           ]
         ],
-        "sprite": "kangaskhan-m.png"
+        "sprite": "kangaskhan-m.png",
+        "spriteShiny": "kangaskhan-m-shiny.png"
       },
       "4": {
         "abilitySlots": [
@@ -14602,7 +14628,9 @@
         "genderM": 50,
         "species": "Baby Pokémon",
         "height": 0.6,
-        "weight": 15
+        "weight": 15,
+        "sprite": "kangaskhid.png",
+        "spriteShiny": "kangaskhid-shiny.png"
       },
       "3": {
         "abilitySlots": [
@@ -14994,11 +15022,11 @@
         },
         "evoMethod": "Black Augurite",
         "growthRate": "Medium Fast",
-        "evolvesFrom": "scikle",
+        "evolvesFrom": "slycer",
         "eggGroups": [
           "Bug"
         ],
-        "hatchesAs": "Scikle",
+        "hatchesAs": "Slycer",
         "genderM": 50,
         "abilitySlots": [
           [
@@ -15614,6 +15642,51 @@
     "dex": 128,
     "debut": 1,
     "art": 131
+  },
+  "lapras-hoenn": {
+    "gens": {
+      "3": {
+        "types": [
+          "Flying"
+        ],
+        "stats": {
+          "hp": 130,
+          "atk": 75,
+          "def": 85,
+          "spa": 85,
+          "spd": 120,
+          "spe": 65
+        },
+        "abilitySlots": [
+          [
+            "water-absorb"
+          ],
+          [
+            "piggyback"
+          ]
+        ],
+        "species": "Air Transport Pokémon",
+        "growthRate": "Slow",
+        "eggGroups": [
+          "Reptile",
+          "Beast"
+        ],
+        "hatchesAs": "Lapras (Hoenn)",
+        "genderM": 25,
+        "dexEntries": [
+          {
+            "game": "",
+            "text": "https://www.pokeos.com/dex-gallery/makio_jroses/teraleak-gen3-beta-pokdex/58/puruun"
+          }
+        ]
+      }
+    },
+    "formOf": "lapras",
+    "variant": "Hoennian",
+    "dex": 128,
+    "debut": 3,
+    "art": 0,
+    "name": "Lapras (Hoenn)"
   },
   "larimamba": {
     "gens": {
@@ -20037,6 +20110,12 @@
           [
             "sap-sipper"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It gives over five gallons of milk daily. Its sweet milk is enjoyed by children and grown-ups alike. People who can’t drink milk turn it into yogurt and eat it instead."
+          }
         ]
       }
     },
@@ -20083,6 +20162,12 @@
           [
             "soundproof"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Mimen is a master of pantomime. It can convince others that something unseeable actually exists. Once believed, the imaginary object does become real."
+          }
         ]
       },
       "4": {
@@ -22952,7 +23037,8 @@
         ],
         "species": "Pin Pokémon",
         "height": 0.6,
-        "weight": 8
+        "weight": 8,
+        "sprite": "pengpin.png"
       },
       "4": {
         "abilitySlots": [
@@ -22986,7 +23072,7 @@
           "atk": 110,
           "def": 95,
           "spa": 60,
-          "spd": 75,
+          "spd": 85,
           "spe": 50
         },
         "evoMethod": "Level 33",
@@ -23007,7 +23093,8 @@
         ],
         "species": "Pinsetter Pokémon",
         "height": 1.5,
-        "weight": 100
+        "weight": 100,
+        "sprite": "pengpott.png"
       }
     },
     "name": "Pengpott",
@@ -23805,6 +23892,12 @@
           [
             "hyper-cutter"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Their pincers are strong enough to shatter thick logs. Because they dislike cold, PINSIR burrow and sleep under the ground on chilly nights."
+          }
         ]
       },
       "4": {
@@ -27181,42 +27274,6 @@
     "debut": 3,
     "art": 254
   },
-  "scikle": {
-    "gens": {
-      "2": {
-        "types": [
-          "Bug"
-        ],
-        "stats": {
-          "hp": 40,
-          "atk": 60,
-          "def": 40,
-          "spa": 30,
-          "spd": 40,
-          "spe": 60
-        },
-        "growthRate": "Medium Fast",
-        "eggGroups": [
-          "None"
-        ],
-        "genderM": 50,
-        "height": 0.6,
-        "weight": 4,
-        "species": "Tiny Mantis Pokémon"
-      },
-      "3": {
-        "abilitySlots": [
-          [
-            "hustle"
-          ]
-        ]
-      }
-    },
-    "name": "Scikle",
-    "dex": 228,
-    "debut": 2,
-    "art": 0
-  },
   "scizor": {
     "gens": {
       "2": {
@@ -27234,11 +27291,11 @@
         },
         "evoMethod": "Trade with Metal Coat",
         "growthRate": "Medium Fast",
-        "evolvesFrom": "scikle",
+        "evolvesFrom": "slycer",
         "eggGroups": [
           "Bug"
         ],
-        "hatchesAs": "Scikle",
+        "hatchesAs": "Slycer",
         "genderM": 50,
         "species": "Pincer Pokémon",
         "height": 1.8,
@@ -27253,7 +27310,13 @@
             "hyper-cutter"
           ]
         ],
-        "evoMethod": "Metal Coat"
+        "evoMethod": "Metal Coat",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Scizor has a body with the hardness of steel. It is not easily fazed by ordinary sorts of attacks. It flaps its wings to regulate its body temperature."
+          }
+        ]
       }
     },
     "name": "Scizor",
@@ -27294,8 +27357,8 @@
         ],
         "genderM": 50,
         "evoMethod": "Level 30",
-        "evolvesFrom": "scikle",
-        "hatchesAs": "Scikle"
+        "evolvesFrom": "slycer",
+        "hatchesAs": "Slycer"
       },
       "3": {
         "abilitySlots": [
@@ -27303,7 +27366,13 @@
             "sharpness"
           ]
         ],
-        "evoMethod": "After Double Team is Learned"
+        "evoMethod": "After Double Team is Learned",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its blindingly fast speed adds to the sharpness of its twin forearm scythes. The scythes can slice through thick logs in one wicked stroke."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -29258,6 +29327,44 @@
     "dex": 109,
     "debut": 1,
     "art": 218
+  },
+  "slycer": {
+    "gens": {
+      "2": {
+        "types": [
+          "Bug"
+        ],
+        "stats": {
+          "hp": 40,
+          "atk": 60,
+          "def": 40,
+          "spa": 30,
+          "spd": 40,
+          "spe": 60
+        },
+        "growthRate": "Medium Fast",
+        "eggGroups": [
+          "None"
+        ],
+        "genderM": 50,
+        "height": 0.6,
+        "weight": 4,
+        "species": "Tiny Mantis Pokémon",
+        "sprite": "slycer.png",
+        "spriteShiny": "slycer-shiny.png"
+      },
+      "3": {
+        "abilitySlots": [
+          [
+            "hustle"
+          ]
+        ]
+      }
+    },
+    "name": "Slycer",
+    "dex": 228,
+    "debut": 2,
+    "art": 0
   },
   "smeargle": {
     "gens": {
@@ -31565,6 +31672,12 @@
           [
             "sunbathe"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its vines snap off easily and painlessly if they are grabbed, allowing it to make a quick getaway. The lost vines are replaced by new growth the very next day."
+          }
         ]
       },
       "4": {
@@ -31630,7 +31743,13 @@
             "sunbathe"
           ]
         ],
-        "sprite": "tangrowth.png"
+        "sprite": "tangrowth.png",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "When it remains still, it appears to be a large shrub. Unsuspecting prey that wander near get ensnared by its vines."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -31737,6 +31856,12 @@
           [
             "sheer-force"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is not satisfied unless it is rampaging at all times. If there is no opponent for Tauros to battle, it will charge at thick trees and knock them down to calm itself."
+          }
         ]
       },
       "4": {

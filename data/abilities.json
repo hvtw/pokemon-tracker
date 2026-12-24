@@ -1715,6 +1715,15 @@
     "debut": 4,
     "gens": {}
   },
+  "piggyback": {
+    "name": "Piggyback",
+    "debut": 3,
+    "gens": {
+      "3": {
+        "flavor": "The Pokémon helps its allies by giving them a ride."
+      }
+    }
+  },
   "pixilate": {
     "name": "Pixilate",
     "debut": 4,

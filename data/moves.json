@@ -51,10 +51,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "tangela",
-            "how": "Level 29"
-          },
-          {
             "p": "kabuto",
             "how": "Level 34"
           },
@@ -149,6 +145,22 @@
           {
             "p": "tentacruel",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 4"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 4"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 7"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 7"
           }
         ],
         "pp": 25
@@ -467,6 +479,10 @@
           {
             "p": "rapidash",
             "how": "Tutor"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 29"
           }
         ],
         "pp": 50
@@ -655,10 +671,6 @@
             "how": "Level 39"
           },
           {
-            "p": "scyther",
-            "how": "Level 42"
-          },
-          {
             "p": "growlithe",
             "how": "Level 34"
           },
@@ -841,6 +853,22 @@
           {
             "p": "electrode",
             "how": "Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 28"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 33"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 34"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 34"
           }
         ],
         "pp": 40
@@ -1177,6 +1205,10 @@
           {
             "p": "rhydon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 21"
           }
         ]
       },
@@ -1245,6 +1277,26 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -1289,6 +1341,18 @@
           {
             "p": "vileplume",
             "how": "Evolution"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 34"
           }
         ]
       }
@@ -1463,6 +1527,34 @@
           {
             "p": "muk",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 4"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 4"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 25
@@ -1554,6 +1646,10 @@
           {
             "p": "ninetales",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 40
@@ -1719,6 +1815,10 @@
           {
             "p": "jynx",
             "how": "Level 25"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -1769,6 +1869,10 @@
           {
             "p": "jynx",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 33"
           }
         ]
       },
@@ -1826,6 +1930,18 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 28"
           }
         ]
       }
@@ -1916,6 +2032,10 @@
           {
             "p": "weezing",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -2103,6 +2223,22 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 19"
           }
         ]
       }
@@ -2135,6 +2271,18 @@
           {
             "p": "alakazam",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -2223,6 +2371,30 @@
           {
             "p": "magmar",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 19"
           }
         ],
         "pp": 20
@@ -2330,6 +2502,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 75
@@ -2362,6 +2550,14 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 1
@@ -2473,6 +2669,30 @@
           {
             "p": "rhydon",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 22"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 22"
           }
         ]
       }
@@ -2569,6 +2789,22 @@
           {
             "p": "muk",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 13"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 13"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 11"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 7"
           }
         ],
         "pp": 15
@@ -2723,14 +2959,6 @@
         "flavor": "The user bites with vicious fangs. It may make the target flinch.",
         "contact": true,
         "learners": [
-          {
-            "p": "kangaskhan",
-            "how": "Level 26"
-          },
-          {
-            "p": "kangaskhan-m",
-            "how": "Level 26"
-          },
           {
             "p": "nidoqueen",
             "how": "Level 7"
@@ -2970,6 +3198,30 @@
           {
             "p": "rhydon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 10"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 10"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 10"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 11"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 20
@@ -3125,6 +3377,10 @@
           {
             "p": "jynx",
             "how": "Level 59"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 53"
           }
         ]
       }
@@ -3179,6 +3435,10 @@
           {
             "p": "rhydon",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 1"
           }
         ]
       }
@@ -3243,10 +3503,6 @@
           "powerBy": "weightRatio"
         },
         "learners": [
-          {
-            "p": "lapras",
-            "how": "Level 25"
-          },
           {
             "p": "snorlax",
             "how": "Level 35"
@@ -3426,6 +3682,50 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 39"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 50"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 36"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 37"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 37"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 37"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 37"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 29"
           }
         ],
         "pp": 45
@@ -3644,6 +3944,18 @@
           {
             "p": "rapidash",
             "how": "Level 31"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 31"
           }
         ]
       },
@@ -3825,6 +4137,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Evolution"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 26"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 25"
           }
         ]
       }
@@ -4025,6 +4353,10 @@
           {
             "p": "dewgong",
             "how": "Level 10"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -4211,6 +4543,10 @@
           {
             "p": "dewgong",
             "how": "Level 28"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -4388,6 +4724,10 @@
           {
             "p": "dewgong",
             "how": "Level 43"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 55
@@ -4453,6 +4793,22 @@
           {
             "p": "venomoth",
             "how": "Level 10"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 11"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 16"
           }
         ],
         "pp": 25
@@ -4549,6 +4905,34 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 34"
           }
         ]
       }
@@ -4632,6 +5016,22 @@
           {
             "p": "venomoth",
             "how": "TM09"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 13"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 13"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -4836,6 +5236,26 @@
           {
             "p": "magcargo",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 41"
           }
         ]
       }
@@ -4932,6 +5352,22 @@
           {
             "p": "jynx",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 16"
           }
         ]
       },
@@ -5249,6 +5685,42 @@
           {
             "p": "jynx",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 5"
           }
         ]
       },
@@ -5463,10 +5935,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "lapras",
-            "how": "Level 31"
-          },
-          {
             "p": "vulpix",
             "how": "Level 13"
           },
@@ -5581,6 +6049,22 @@
           {
             "p": "magmar",
             "how": "Level 13"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 25"
           }
         ]
       }
@@ -5758,6 +6242,18 @@
           {
             "p": "jynx",
             "how": "Level 10"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 7"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 7"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 7"
           }
         ],
         "pp": 10
@@ -5868,6 +6364,14 @@
           {
             "p": "steelix",
             "how": "Level 21"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 22"
           }
         ],
         "pp": 20
@@ -6216,6 +6720,34 @@
           {
             "p": "rhydon",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 39"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -6325,6 +6857,30 @@
           {
             "p": "jynx",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 25
@@ -6477,6 +7033,34 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -6605,6 +7189,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 34"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 35"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 35"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 36"
           }
         ],
         "pp": 45
@@ -6723,6 +7327,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 31"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 28"
           }
         ],
         "pp": 35
@@ -6831,6 +7455,26 @@
           {
             "p": "weezing",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -6996,10 +7640,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "chansey",
-            "how": "Level 44"
-          },
-          {
             "p": "caterpie",
             "how": "Level 5"
           },
@@ -7074,6 +7714,26 @@
           {
             "p": "electrode",
             "how": "Level 7"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 7"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 7"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 7"
           }
         ],
         "pp": 5,
@@ -7131,6 +7791,18 @@
           {
             "p": "weezing",
             "how": "Level 40"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 45"
           }
         ]
       }
@@ -7206,6 +7878,26 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -7447,6 +8139,10 @@
           },
           {
             "p": "rhydon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "pinsir",
             "how": "Egg Level 25"
           }
         ],
@@ -7695,6 +8391,30 @@
           {
             "p": "jynx",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 13"
           }
         ]
       }
@@ -7888,14 +8608,6 @@
         "pp": 25,
         "learners": [
           {
-            "p": "kangaskhan",
-            "how": "Level 46"
-          },
-          {
-            "p": "kangaskhan-m",
-            "how": "Level 46"
-          },
-          {
             "p": "poliwhirl",
             "how": "Egg Level 23"
           },
@@ -7942,6 +8654,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 31"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 31"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 31"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 28"
           }
         ]
       }
@@ -8106,10 +8834,6 @@
           {
             "p": "growlithe",
             "how": "Level 37"
-          },
-          {
-            "p": "chansey",
-            "how": "Level 54"
           },
           {
             "p": "snorlax",
@@ -8358,6 +9082,58 @@
           {
             "p": "rhydon",
             "how": "Level 55"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 40"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 47"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 47"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 46"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 51"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 40"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 49"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 49"
           }
         ],
         "pp": 80
@@ -8435,12 +9211,265 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 13"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 13"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 13"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 16"
           }
         ]
       }
     },
     "name": "Double Kick",
     "debut": 1
+  },
+  "double-slap": {
+    "gens": {
+      "3": {
+        "type": "Normal",
+        "category": "Physical",
+        "power": 40,
+        "accuracy": 90,
+        "target": "single",
+        "effect": "Deals damage and will strike twice (with 40 base power each time).",
+        "mech": {
+          "hits": [
+            2,
+            2
+          ]
+        },
+        "flavor": "The target is slapped back and forth twice in a row.",
+        "contact": true,
+        "pp": 30,
+        "learners": [
+          {
+            "p": "mimen",
+            "how": "Level 10"
+          },
+          {
+            "p": "cleffa",
+            "how": "Level 13"
+          },
+          {
+            "p": "clefairy",
+            "how": "Level 17"
+          },
+          {
+            "p": "clefable",
+            "how": "Level 21"
+          },
+          {
+            "p": "jigglypuff",
+            "how": "Level 7"
+          },
+          {
+            "p": "wigglytuff",
+            "how": "Level 13"
+          },
+          {
+            "p": "teddiursa",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "ursaring",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "meowth",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "persian",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "empurror",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "jynx",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "poliwhirl",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "poliwrath",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "politoed",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "psyduck",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "golduck",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "machop",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "machoke",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "machamp",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "elekid",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "electabuzz",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "magby",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "magmar",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "grimer",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "muk",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "haunter",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "gengar",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "mankey",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "primeape",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "squirtle",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "wartortle",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "blastoise",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "seel",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "dewgong",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "geodude",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "graveler",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "golem",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "nidoqueen",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "rhydon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "tentacool",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "tentacruel",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "drowzee",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "hypno",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "nidoking",
+            "how": "Egg Level 20"
+          }
+        ]
+      }
+    },
+    "debut": 3,
+    "name": "Double Slap"
   },
   "double-team": {
     "gens": {
@@ -8477,10 +9506,6 @@
         "effect": "Raises the user's Evasion by one stage. If the user is hit, the Evasion boosts reset.",
         "contact": false,
         "learners": [
-          {
-            "p": "scyther",
-            "how": "Level 24"
-          },
           {
             "p": "rattata",
             "how": "Level 10"
@@ -8544,6 +9569,22 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 25"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 25"
           }
         ],
         "pp": 25
@@ -8635,6 +9676,18 @@
           {
             "p": "kingdra",
             "how": "Level 19"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 30
@@ -8697,6 +9750,14 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 28"
           }
         ],
         "pp": 45
@@ -8847,6 +9908,18 @@
           {
             "p": "kingdra",
             "how": "Evolution"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 50
@@ -8904,6 +9977,14 @@
           {
             "p": "kingdra",
             "how": "Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 50
@@ -9038,6 +10119,18 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 50
@@ -9147,6 +10240,14 @@
           {
             "p": "jynx",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 30"
           }
         ]
       }
@@ -9314,6 +10415,10 @@
           {
             "p": "rhydon",
             "how": "Evolution"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 45"
           }
         ],
         "pp": 40
@@ -9431,6 +10536,18 @@
           {
             "p": "rhydon",
             "how": "Egg Level 50"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 47"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 47"
           }
         ]
       }
@@ -9611,6 +10728,22 @@
           {
             "p": "rhydon",
             "how": "Level 45"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 50"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 41"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 45"
           }
         ],
         "pp": 100
@@ -9683,6 +10816,14 @@
           {
             "p": "dodrio",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 34"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 37"
           }
         ],
         "pp": 50
@@ -9972,6 +11113,18 @@
           {
             "p": "jynx",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 16"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 17"
           }
         ],
         "pp": 75
@@ -10013,6 +11166,34 @@
           {
             "p": "marowak",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 100
@@ -10113,6 +11294,46 @@
           {
             "p": "weezing",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 9"
           }
         ]
       }
@@ -10364,6 +11585,14 @@
           {
             "p": "jynx",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 34"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 42"
           }
         ],
         "pp": 45
@@ -10418,6 +11647,10 @@
           {
             "p": "raichu",
             "how": "Level 51"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 49"
           }
         ],
         "pp": 100
@@ -10470,6 +11703,46 @@
           {
             "p": "ursaring",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 50
@@ -10583,6 +11856,30 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 4"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 7"
           }
         ],
         "pp": 20
@@ -10683,6 +11980,22 @@
           {
             "p": "jynx",
             "how": "Level 19"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 10"
           }
         ]
       }
@@ -10727,6 +12040,18 @@
           {
             "p": "marowak",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 11"
           }
         ]
       }
@@ -10888,6 +12213,14 @@
           },
           {
             "p": "magmar",
+            "how": "Level 16"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 16"
+          },
+          {
+            "p": "scyther",
             "how": "Level 16"
           }
         ],
@@ -11234,6 +12567,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 30
@@ -11434,6 +12783,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 28"
           }
         ],
         "pp": 40
@@ -11770,6 +13135,26 @@
           },
           {
             "p": "dewgong",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
             "how": "Egg Level 22"
           }
         ],
@@ -12376,14 +13761,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "scyther",
-            "how": "Level 20"
-          },
-          {
-            "p": "pinsir",
-            "how": "Level 36"
-          },
-          {
             "p": "machoke",
             "how": "Level 7"
           },
@@ -12458,6 +13835,46 @@
           {
             "p": "kingdra",
             "how": "Level 10"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 19"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 19"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 13"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 34"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 31"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 31"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 34"
           }
         ]
       }
@@ -12547,6 +13964,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 55"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 51"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 51"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 56"
           }
         ]
       }
@@ -12566,7 +14003,13 @@
         "effect": "The user takes all attacks in Double Battles.",
         "flavor": "The user draws attention to itself, making foes attack only the user.",
         "contact": false,
-        "pp": 75
+        "pp": 75,
+        "learners": [
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 31"
+          }
+        ]
       }
     },
     "name": "Follow Me",
@@ -12648,6 +14091,14 @@
           {
             "p": "venomoth",
             "how": "Level 1"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -12952,6 +14403,26 @@
           {
             "p": "rhydon",
             "how": "Level 17"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 19"
           }
         ],
         "pp": 20
@@ -13015,6 +14486,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 10"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 10"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 6"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 19"
           }
         ],
         "power": 30,
@@ -13244,6 +14731,30 @@
           {
             "p": "rhydon",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 20
@@ -13313,6 +14824,18 @@
           {
             "p": "jynx",
             "how": "Egg Level 51"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 37"
           }
         ]
       },
@@ -13388,6 +14911,18 @@
           {
             "p": "jynx",
             "how": "Egg Level 51"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -13517,6 +15052,22 @@
           {
             "p": "tentacruel",
             "how": "Egg Level 38"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 28"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 30"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 31"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 34"
           }
         ],
         "pp": 55
@@ -13609,6 +15160,10 @@
           {
             "p": "muk",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
           }
         ]
       }
@@ -13687,6 +15242,22 @@
           {
             "p": "bellossom",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 37"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 42"
           }
         ],
         "pp": 100
@@ -13788,10 +15359,6 @@
         ],
         "target": "foes",
         "learners": [
-          {
-            "p": "chansey",
-            "how": "Level 30"
-          },
           {
             "p": "ivysaur",
             "how": "Level 1"
@@ -13899,6 +15466,42 @@
           {
             "p": "dewgong",
             "how": "Level 1"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 1"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 1"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 1"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 1"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 1"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -13983,10 +15586,6 @@
         "flavor": "The user’s body is forced to grow, raising the Special Attack stat.",
         "learners": [
           {
-            "p": "tangela",
-            "how": "Level 49"
-          },
-          {
             "p": "ivysaur",
             "how": "Level 4"
           },
@@ -14033,6 +15632,22 @@
           {
             "p": "bellossom",
             "how": "Level 5"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 16"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 16"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 10"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 10"
           }
         ]
       }
@@ -14077,16 +15692,20 @@
         "pp": 250,
         "learners": [
           {
-            "p": "pinsir",
-            "how": "Level 30"
-          },
-          {
             "p": "krabby",
             "how": "Level 49"
           },
           {
             "p": "kingler",
             "how": "Level 56"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 56"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 46"
           }
         ]
       }
@@ -14449,10 +16068,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "pinsir",
-            "how": "Level 43"
-          },
-          {
             "p": "snorlax",
             "how": "Level 41"
           },
@@ -14583,6 +16198,10 @@
           {
             "p": "rhydon",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 4"
           }
         ],
         "pp": 1
@@ -14751,6 +16370,10 @@
           {
             "p": "jynx",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -15103,6 +16726,50 @@
           {
             "p": "rhydon",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 19"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 19"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 19"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 13"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 13"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 13"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 13"
           }
         ],
         "pp": 25
@@ -15152,6 +16819,30 @@
           {
             "p": "machamp",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -15185,6 +16876,18 @@
           {
             "p": "clefable",
             "how": "Egg Level 52"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 40"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 41"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 45"
           }
         ]
       }
@@ -15276,6 +16979,38 @@
           {
             "p": "arcanine",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 25"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 28"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 28"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 33"
           }
         ]
       },
@@ -15401,6 +17136,22 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
           }
         ]
       }
@@ -15966,6 +17717,18 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 47"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 47"
           }
         ]
       }
@@ -16113,6 +17876,26 @@
           {
             "p": "rhydon",
             "how": "Level 13"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 19"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 19"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 19"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 19"
           }
         ],
         "pp": 25
@@ -16196,6 +17979,10 @@
           {
             "p": "rhydon",
             "how": "Level 65"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 250
@@ -16386,10 +18173,6 @@
             "how": "Level 34"
           },
           {
-            "p": "lapras",
-            "how": "Level 46"
-          },
-          {
             "p": "kabuto",
             "how": "Level 49"
           },
@@ -16516,6 +18299,10 @@
           {
             "p": "dewgong",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 53"
           }
         ],
         "pp": 90
@@ -16963,6 +18750,22 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 42"
           }
         ],
         "pp": 45
@@ -17133,6 +18936,18 @@
           {
             "p": "rapidash",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 1"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 1"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -17194,10 +19009,6 @@
         "flavor": "The target is struck with an icy beam. It may give the target frostbite.",
         "contact": false,
         "learners": [
-          {
-            "p": "lapras",
-            "how": "Level 38"
-          },
           {
             "p": "squirtle",
             "how": "TM013"
@@ -17317,6 +19128,10 @@
           {
             "p": "jynx",
             "how": "Level 39"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 41"
           }
         ],
         "pp": 55
@@ -17499,6 +19314,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 30
@@ -17672,6 +19503,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 28"
           }
         ],
         "pp": 40
@@ -17755,6 +19602,10 @@
           {
             "p": "cloyster",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 21"
           }
         ]
       },
@@ -17829,6 +19680,10 @@
           {
             "p": "jynx",
             "how": "Level 16"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 17"
           }
         ],
         "pp": 25
@@ -17889,6 +19744,10 @@
           {
             "p": "slowking",
             "how": "Egg Level 26"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -18050,6 +19909,22 @@
           {
             "p": "vileplume",
             "how": "Level 36"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 31"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 38"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 34"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 38"
           }
         ]
       }
@@ -18174,6 +20049,10 @@
           {
             "p": "slowbro",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 41"
           }
         ]
       }
@@ -18267,6 +20146,10 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 36"
           }
         ],
         "pp": 45
@@ -18480,6 +20363,42 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 50
@@ -18579,6 +20498,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 4"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 4"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 4"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 6"
           }
         ],
         "tags": [
@@ -18642,6 +20577,18 @@
           },
           {
             "p": "electabuzz",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "kangaskhan-m",
             "how": "Egg Level 31"
           }
         ]
@@ -18754,6 +20701,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 11"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -18821,6 +20788,18 @@
           {
             "p": "jynx",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -18875,6 +20854,42 @@
           {
             "p": "muk",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Evolution"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -19031,6 +21046,18 @@
           {
             "p": "venomoth",
             "how": "Level 16"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 19"
           }
         ],
         "pp": 50
@@ -19108,10 +21135,6 @@
             "how": "Level 10"
           },
           {
-            "p": "exeggcute",
-            "how": "Level 28"
-          },
-          {
             "p": "bulbasaur",
             "how": "Level 10"
           },
@@ -19150,6 +21173,22 @@
           {
             "p": "bellossom",
             "how": "Level 13"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 10"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 10"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 10"
           }
         ]
       }
@@ -19320,28 +21359,12 @@
         ],
         "learners": [
           {
-            "p": "kangaskhan",
-            "how": "Level 41"
-          },
-          {
-            "p": "kangaskhan-m",
-            "how": "Level 41"
-          },
-          {
             "p": "cubone",
             "how": "Level 9"
           },
           {
-            "p": "scyther",
-            "how": "Level 17"
-          },
-          {
             "p": "machoke",
             "how": "Level 1"
-          },
-          {
-            "p": "tauros",
-            "how": "Level 35"
           },
           {
             "p": "moltres",
@@ -19530,6 +21553,42 @@
           {
             "p": "rhydon",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 1"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 1"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 1"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 1"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 1"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 1"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 1"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 1,
@@ -19638,6 +21697,14 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 46"
           }
         ]
       }
@@ -19834,6 +21901,14 @@
           {
             "p": "jynx",
             "how": "Level 1"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 10"
           }
         ],
         "pp": 25
@@ -19918,10 +21993,6 @@
         "flavor": "A screen of light cuts damage from special attacks for five turns.",
         "contact": false,
         "learners": [
-          {
-            "p": "chansey",
-            "how": "Level 48"
-          },
           {
             "p": "zapdos",
             "how": "Level 60"
@@ -20049,6 +22120,26 @@
           {
             "p": "electabuzz",
             "how": "Level 28"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 31"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 19"
           }
         ]
       }
@@ -20225,6 +22316,22 @@
           {
             "p": "electabuzz",
             "how": "Level 4"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -20326,6 +22433,10 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 11"
           }
         ]
       }
@@ -20394,6 +22505,14 @@
           {
             "p": "jynx",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 31"
           }
         ]
       }
@@ -20442,6 +22561,10 @@
           {
             "p": "bellossom",
             "how": "Level 29"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 30
@@ -20561,6 +22684,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 31"
           }
         ]
       }
@@ -20728,6 +22871,18 @@
           {
             "p": "rhydon",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -20892,6 +23047,22 @@
           {
             "p": "tentacruel",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 19"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 19"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 19"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 19"
           }
         ],
         "pp": 40
@@ -20943,6 +23114,10 @@
           {
             "p": "rapidash",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -21021,14 +23196,6 @@
         "flavor": "The target is slugged by a punch thrown with muscle-packed power.",
         "contact": true,
         "learners": [
-          {
-            "p": "kangaskhan",
-            "how": "Level 36"
-          },
-          {
-            "p": "kangaskhan-m",
-            "how": "Level 36"
-          },
           {
             "p": "mew",
             "how": "Level 20"
@@ -21140,6 +23307,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 26"
           }
         ],
         "pp": 30
@@ -21213,6 +23400,14 @@
           {
             "p": "rhydon",
             "how": "Level 50"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 40"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 45"
           }
         ],
         "pp": 90
@@ -21410,6 +23605,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "scizor",
+            "how": "Evolution"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 28"
           }
         ],
         "pp": 40
@@ -21466,6 +23681,10 @@
           {
             "p": "cloyster",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -21519,6 +23738,22 @@
           },
           {
             "p": "machamp",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "scizor",
             "how": "Egg Level 41"
           }
         ]
@@ -21577,6 +23812,14 @@
           {
             "p": "hypno",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 28"
           }
         ]
       }
@@ -21598,7 +23841,13 @@
       },
       "3": {
         "flavor": "Heals the user by up to half its full HP. It can be used to heal an ally.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "miltank",
+            "how": "Evolution"
+          }
+        ]
       }
     },
     "name": "Milk Drink",
@@ -21660,6 +23909,10 @@
           {
             "p": "jynx",
             "how": "Level 43"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 25"
           }
         ]
       }
@@ -21889,10 +24142,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "chansey",
-            "how": "Level 38"
-          },
-          {
             "p": "rattata",
             "how": "Level 31"
           },
@@ -21951,6 +24200,10 @@
           {
             "p": "electrode",
             "how": "Level 29"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 16"
           }
         ]
       }
@@ -22007,6 +24260,14 @@
           {
             "p": "jynx",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 31"
           }
         ]
       }
@@ -22056,10 +24317,6 @@
         "flavor": "The ally party is protected by a mist that prevents stat reductions.",
         "contact": false,
         "learners": [
-          {
-            "p": "lapras",
-            "how": "Level 20"
-          },
           {
             "p": "articuno",
             "how": "Level 60"
@@ -22159,6 +24416,18 @@
           {
             "p": "jynx",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 37"
           }
         ]
       }
@@ -22464,6 +24733,14 @@
           {
             "p": "magcargo",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 19"
           }
         ],
         "pp": 25
@@ -22631,6 +24908,26 @@
           {
             "p": "rhydon",
             "how": "Level 5"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 5
@@ -22763,6 +25060,14 @@
           {
             "p": "magcargo",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 10"
           }
         ]
       }
@@ -22877,6 +25182,22 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 42"
           }
         ],
         "pp": 50
@@ -23065,6 +25386,30 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 31"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 37"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 28"
           }
         ]
       }
@@ -23264,6 +25609,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 50"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 51"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 51"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 100
@@ -23443,6 +25804,30 @@
           {
             "p": "weezing",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
           }
         ]
       }
@@ -23566,6 +25951,14 @@
           {
             "p": "weezing",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -23768,6 +26161,10 @@
           {
             "p": "jynx",
             "how": "Level 55"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 57"
           }
         ]
       }
@@ -24321,14 +26718,6 @@
         ],
         "learners": [
           {
-            "p": "exeggcute",
-            "how": "Level 37"
-          },
-          {
-            "p": "tangela",
-            "how": "Level 32"
-          },
-          {
             "p": "leafeon",
             "how": "Level 15"
           },
@@ -24379,6 +26768,22 @@
           {
             "p": "venomoth",
             "how": "Level 7"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -24552,6 +26957,14 @@
           {
             "p": "kingdra",
             "how": "Level 1"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 5
@@ -24847,6 +27260,30 @@
           {
             "p": "rhydon",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 1"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 1"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 1"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 1"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 1"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -24903,6 +27340,10 @@
           {
             "p": "jynx",
             "how": "Level 7"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 9"
           }
         ]
       }
@@ -25070,6 +27511,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Evolution"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 100
@@ -25251,6 +27708,18 @@
           {
             "p": "jynx",
             "how": "Level 22"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 22"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 22"
           }
         ],
         "pp": 30
@@ -25344,6 +27813,18 @@
           {
             "p": "jynx",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -25540,6 +28021,18 @@
           {
             "p": "jynx",
             "how": "Level 51"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 37"
           }
         ],
         "pp": 55
@@ -25591,6 +28084,10 @@
           {
             "p": "jynx",
             "how": "Egg Level 59"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 54"
           }
         ]
       }
@@ -25654,18 +28151,6 @@
         "pp": 50,
         "learners": [
           {
-            "p": "cleffa",
-            "how": "Level 13"
-          },
-          {
-            "p": "clefairy",
-            "how": "Level 17"
-          },
-          {
-            "p": "clefable",
-            "how": "Level 21"
-          },
-          {
             "p": "kadabra",
             "how": "Level 42"
           },
@@ -25699,6 +28184,18 @@
           },
           {
             "p": "jynx",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "mimen",
             "how": "Egg Level 22"
           }
         ]
@@ -25855,6 +28352,30 @@
           {
             "p": "rhydon",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 10"
           }
         ],
         "pp": 30
@@ -26139,6 +28660,14 @@
           {
             "p": "electrode",
             "how": "Level 13"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 7"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 7"
           }
         ],
         "pp": 20
@@ -26262,10 +28791,6 @@
           {
             "p": "onix",
             "how": "Level 19"
-          },
-          {
-            "p": "tauros",
-            "how": "Level 44"
           },
           {
             "p": "flareon",
@@ -26410,6 +28935,42 @@
           {
             "p": "rhydon",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 16"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 16"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 16"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 11"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 7"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 7"
           }
         ],
         "pp": 25
@@ -26490,6 +29051,10 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 49"
           }
         ],
         "pp": 100
@@ -26736,6 +29301,10 @@
           {
             "p": "bellossom",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 25,
@@ -26843,6 +29412,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 20,
@@ -27021,6 +29598,10 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -27056,10 +29637,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "exeggcute",
-            "how": "Level 25"
-          },
-          {
             "p": "kadabra",
             "how": "Level 46"
           },
@@ -27082,6 +29659,22 @@
           {
             "p": "jynx",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 46"
           }
         ]
       }
@@ -27174,6 +29767,18 @@
           {
             "p": "weezing",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 19"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 45"
           }
         ]
       }
@@ -27345,6 +29950,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 50
@@ -27424,6 +30049,34 @@
           {
             "p": "rhydon",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -27651,6 +30304,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 50
@@ -27703,6 +30376,38 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 28"
           }
         ]
       }
@@ -27781,6 +30486,18 @@
           {
             "p": "dewgong",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -27880,6 +30597,10 @@
           {
             "p": "rhydon",
             "how": "Level 37"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 25"
           }
         ]
       },
@@ -28115,6 +30836,10 @@
           {
             "p": "rhydon",
             "how": "Level 21"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -28130,7 +30855,13 @@
         "target": "single",
         "effect": "Randomly selects an ability to copy from the target. If the user has less than 3 abilities, the ability copied is simply added to an empty slot. If the user has 3 abilities, the abilities will be replaced in their menu order.",
         "flavor": "The user mimics the target and randomly copies one of the target's abilities.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "mimen",
+            "how": "Level 40"
+          }
+        ]
       },
       "4": {
         "effect": "Randomly selects an ability to copy from the target. If the user has less than 3 abilities, the ability copied is simply added to an empty slot. If the user has 3 abilities, the abilities will be replaced randomly."
@@ -28233,6 +30964,26 @@
           {
             "p": "electrode",
             "how": "Level 11"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 10"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 10"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 10"
           }
         ],
         "pp": 20,
@@ -28354,6 +31105,30 @@
           {
             "p": "dewgong",
             "how": "Level 39"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 34"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 34"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 45"
           }
         ]
       }
@@ -28486,6 +31261,14 @@
           {
             "p": "rapidash",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -28686,6 +31469,18 @@
           {
             "p": "vileplume",
             "how": "Level 46"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 38"
           }
         ]
       }
@@ -28917,6 +31712,34 @@
           {
             "p": "rhydon",
             "how": "Level 41"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 21"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 22"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 22"
           }
         ]
       }
@@ -29064,6 +31887,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 1"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -29353,6 +32196,18 @@
           {
             "p": "electrode",
             "how": "Level 19"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -29404,10 +32259,6 @@
         "pp": 50,
         "learners": [
           {
-            "p": "pinsir",
-            "how": "Level 25"
-          },
-          {
             "p": "machoke",
             "how": "Level 16"
           },
@@ -29445,6 +32296,34 @@
           },
           {
             "p": "rhydon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 22"
+          },
+          {
+            "p": "miltank",
             "how": "Egg Level 25"
           }
         ]
@@ -29626,6 +32505,14 @@
           {
             "p": "electrode",
             "how": "Level 23"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 50"
           }
         ],
         "pp": 200,
@@ -29885,6 +32772,10 @@
           {
             "p": "jynx",
             "how": "Egg Level 63"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 61"
           }
         ]
       }
@@ -30096,6 +32987,14 @@
           {
             "p": "butterfree",
             "how": "Level 38"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 30
@@ -30156,14 +33055,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "lapras",
-            "how": "Level 16"
-          },
-          {
-            "p": "chansey",
-            "how": "Level 24"
-          },
-          {
             "p": "jigglypuff",
             "how": "Level 3"
           },
@@ -30201,6 +33092,14 @@
           },
           {
             "p": "jynx",
+            "how": "Level 13"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 13"
+          },
+          {
+            "p": "lapras",
             "how": "Level 13"
           }
         ]
@@ -30269,6 +33168,18 @@
           {
             "p": "jynx",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 40"
           }
         ]
       }
@@ -30380,6 +33291,14 @@
           {
             "p": "rhydon",
             "how": "Egg Level 55"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 53"
           }
         ],
         "pp": 110
@@ -30556,6 +33475,14 @@
           {
             "p": "dewgong",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
           }
         ]
       }
@@ -30699,10 +33626,6 @@
           {
             "p": "blastoise",
             "how": "Level 27"
-          },
-          {
-            "p": "tangela",
-            "how": "Level 45"
           },
           {
             "p": "onix",
@@ -30919,6 +33842,50 @@
           {
             "p": "rhydon",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 28"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 30"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 45
@@ -31017,14 +33984,6 @@
         "flavor": "The target is slashed with claws, etc. It has a high critical-hit ratio.",
         "contact": true,
         "learners": [
-          {
-            "p": "scyther",
-            "how": "Level 29"
-          },
-          {
-            "p": "pinsir",
-            "how": "Level 49"
-          },
           {
             "p": "kabuto",
             "how": "Level 39"
@@ -31144,6 +34103,34 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 22"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 22"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 36"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 28"
           }
         ],
         "pp": 35
@@ -31245,14 +34232,6 @@
             "how": "Level 16"
           },
           {
-            "p": "exeggcute",
-            "how": "Level 48"
-          },
-          {
-            "p": "tangela",
-            "how": "Level 39"
-          },
-          {
             "p": "leafeon",
             "how": "Level 18"
           },
@@ -31303,6 +34282,22 @@
           {
             "p": "venomoth",
             "how": "Evolution"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 16"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 16"
           }
         ]
       }
@@ -31399,6 +34394,26 @@
           },
           {
             "p": "rhydon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "miltank",
             "how": "Egg Level 25"
           }
         ]
@@ -32123,6 +35138,14 @@
           {
             "p": "magmar",
             "how": "Level 7"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 4"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 4"
           }
         ]
       }
@@ -32173,6 +35196,18 @@
           {
             "p": "gengar",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 50
@@ -32283,6 +35318,38 @@
           {
             "p": "rhydon",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 50
@@ -32335,6 +35402,10 @@
           {
             "p": "dewgong",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 25
@@ -32376,6 +35447,10 @@
           {
             "p": "jynx",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -32397,7 +35472,13 @@
       },
       "3": {
         "flavor": "Heals the user by up to half its full HP. It can be used to heal an ally.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "chansey",
+            "how": "Level 28"
+          }
+        ]
       }
     },
     "name": "Soft-Boiled",
@@ -32442,10 +35523,6 @@
       "3": {
         "learners": [
           {
-            "p": "exeggcute",
-            "how": "Level 42"
-          },
-          {
             "p": "ivysaur",
             "how": "Level 43"
           },
@@ -32476,6 +35553,22 @@
           {
             "p": "bellossom",
             "how": "Level 41"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 40"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 50"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 46"
           }
         ],
         "tags": [
@@ -32936,6 +36029,18 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 31"
           }
         ]
       }
@@ -33037,6 +36142,18 @@
           },
           {
             "p": "weezing",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "miltank",
             "how": "Egg Level 22"
           }
         ],
@@ -33238,6 +36355,10 @@
           {
             "p": "crobat",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 16"
           }
         ],
         "pp": 20
@@ -33323,6 +36444,18 @@
           {
             "p": "weezing",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -33390,14 +36523,6 @@
         "contact": true,
         "learners": [
           {
-            "p": "exeggutor",
-            "how": "Level 28"
-          },
-          {
-            "p": "tauros",
-            "how": "Level 21"
-          },
-          {
             "p": "nidoqueen",
             "how": "Egg Level 30"
           },
@@ -33440,6 +36565,42 @@
           {
             "p": "rhydon",
             "how": "Level 29"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Evolution"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 16"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 16"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 16"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 16"
           }
         ],
         "pp": 20
@@ -33594,6 +36755,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 36"
           }
         ],
         "pp": 45
@@ -33777,14 +36954,6 @@
         ],
         "learners": [
           {
-            "p": "exeggcute",
-            "how": "Level 32"
-          },
-          {
-            "p": "tangela",
-            "how": "Level 36"
-          },
-          {
             "p": "leafeon",
             "how": "Level 21"
           },
@@ -33843,6 +37012,22 @@
           {
             "p": "venomoth",
             "how": "Evolution"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -33939,6 +37124,10 @@
           {
             "p": "primeape",
             "how": "Level 43"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 34"
           }
         ]
       }
@@ -34017,6 +37206,30 @@
           {
             "p": "weezing",
             "how": "Egg Level 40"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "mimen",
+            "how": "Level 43"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 34"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 41"
           }
         ]
       }
@@ -34109,6 +37322,22 @@
           {
             "p": "magmar",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 50"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 30"
           }
         ],
         "pp": 100
@@ -34251,6 +37480,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 55"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 51"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 51"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 43"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 100
@@ -34505,6 +37750,26 @@
           {
             "p": "jynx",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -34577,6 +37842,18 @@
           {
             "p": "weezing",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -34641,6 +37918,10 @@
           {
             "p": "jynx",
             "how": "Level 4"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 7"
           }
         ]
       },
@@ -34724,6 +38005,26 @@
           {
             "p": "bellossom",
             "how": "Level 9"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -34802,6 +38103,14 @@
           {
             "p": "starmie",
             "how": "Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 13"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 13"
           }
         ]
       },
@@ -34847,14 +38156,6 @@
         "pp": 50,
         "learners": [
           {
-            "p": "scyther",
-            "how": "Level 35"
-          },
-          {
-            "p": "pinsir",
-            "how": "Level 54"
-          },
-          {
             "p": "sandslash",
             "how": "Level 33"
           },
@@ -34885,6 +38186,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "slycer",
+            "how": "Level 37"
+          },
+          {
+            "p": "scyther",
+            "how": "Level 45"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 46"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 31"
           }
         ]
       },
@@ -34946,6 +38263,22 @@
           {
             "p": "bellossom",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 25"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 26"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 25"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 26"
           }
         ]
       },
@@ -35099,6 +38432,34 @@
           },
           {
             "p": "rhydon",
+            "how": "Level 1"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 1"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 1"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 1"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 1"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 1"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 1"
+          },
+          {
+            "p": "miltank",
             "how": "Level 1"
           }
         ],
@@ -35287,6 +38648,38 @@
           {
             "p": "rhydon",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 7"
           }
         ],
         "power": 20,
@@ -35406,18 +38799,6 @@
         "flavor": "The user wags its tail cutely, making the target lower its Defense stat.",
         "contact": false,
         "learners": [
-          {
-            "p": "kangaskhan",
-            "how": "Level 31"
-          },
-          {
-            "p": "kangaskhan-m",
-            "how": "Level 31"
-          },
-          {
-            "p": "tauros",
-            "how": "Level 28"
-          },
           {
             "p": "eevee",
             "how": "Level 31"
@@ -35597,6 +38978,38 @@
           {
             "p": "rhydon",
             "how": "Level 1"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 7"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 7"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 7"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 4"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 4"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 4"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 4"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 4"
           }
         ],
         "pp": 1,
@@ -35638,6 +39051,10 @@
           {
             "p": "pidgeot",
             "how": "Level 57"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -35824,10 +39241,6 @@
           {
             "p": "machoke",
             "how": "Level 26"
-          },
-          {
-            "p": "tauros",
-            "how": "Level 51"
           },
           {
             "p": "eevee",
@@ -36072,6 +39485,62 @@
           {
             "p": "rhydon",
             "how": "Level 33"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 28"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 28"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 28"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 22"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 25"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 25"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 25"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 25"
           }
         ],
         "pp": 45
@@ -36216,6 +39685,50 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -36377,6 +39890,22 @@
           },
           {
             "p": "muk",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "scyther",
             "how": "Egg Level 16"
           }
         ],
@@ -36576,6 +40105,38 @@
           {
             "p": "rhydon",
             "how": "Egg Level 50"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Level 37"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Level 43"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Level 43"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 40"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 46"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 37"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 40"
+          },
+          {
+            "p": "tauros",
+            "how": "Evolution"
           }
         ]
       }
@@ -36916,6 +40477,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 30
@@ -37069,6 +40646,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 28"
           }
         ],
         "pp": 40
@@ -37624,6 +41217,34 @@
           {
             "p": "jynx",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 1"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 1"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -37732,6 +41353,38 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 35"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 46"
+          },
+          {
+            "p": "tangela",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -37980,6 +41633,14 @@
           {
             "p": "weezing",
             "how": "Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 41"
           }
         ]
       }
@@ -38135,6 +41796,34 @@
           {
             "p": "rhydon",
             "how": "Level 25"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "calfpint-m",
+            "how": "Level 31"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Level 28"
+          },
+          {
+            "p": "tauros",
+            "how": "Level 28"
+          },
+          {
+            "p": "miltank",
+            "how": "Level 31"
           }
         ]
       }
@@ -38228,6 +41917,10 @@
           {
             "p": "dodrio",
             "how": "Evolution"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Egg Level 42"
           }
         ]
       },
@@ -38294,6 +41987,30 @@
           {
             "p": "slowking",
             "how": "Egg Level 26"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "mimen",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "slycer",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 25"
           }
         ]
       },
@@ -38515,6 +42232,34 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "exeggcute",
+            "how": "Level 37"
+          },
+          {
+            "p": "exeggutor",
+            "how": "Level 46"
+          },
+          {
+            "p": "calfpint-f",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "tauros",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 90
@@ -38577,7 +42322,25 @@
         "effect": "Deals damage and has a 50% chance to lower the target's Defense.",
         "flavor": "Huge, impressive pincers grip and squeeze the target. It may also lower the target's Defense.",
         "contact": true,
-        "pp": 30
+        "pp": 30,
+        "learners": [
+          {
+            "p": "krabby",
+            "how": "Level 10"
+          },
+          {
+            "p": "kingler",
+            "how": "Level 10"
+          },
+          {
+            "p": "scizor",
+            "how": "Level 11"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 10"
+          }
+        ]
       }
     },
     "name": "Vice Grip",
@@ -38634,6 +42397,14 @@
           {
             "p": "venusaur",
             "how": "Tutor"
+          },
+          {
+            "p": "tangela",
+            "how": "Level 1"
+          },
+          {
+            "p": "tangrowth",
+            "how": "Level 1"
           }
         ],
         "pp": 10
@@ -38703,6 +42474,22 @@
           {
             "p": "rhydon",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "pinsir",
+            "how": "Level 19"
           }
         ]
       }
@@ -38960,6 +42747,10 @@
           {
             "p": "dewgong",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 1"
           }
         ],
         "pp": 10
@@ -39113,6 +42904,10 @@
           {
             "p": "dewgong",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 21"
           }
         ],
         "pp": 25
@@ -39266,6 +43061,10 @@
           {
             "p": "dewgong",
             "how": "Level 4"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -39295,6 +43094,10 @@
           {
             "p": "kingdra",
             "how": "Level 63"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 57"
           }
         ],
         "pp": 120
@@ -39391,6 +43194,10 @@
           {
             "p": "kingdra",
             "how": "Level 53"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 49"
           }
         ]
       }
@@ -39600,6 +43407,10 @@
           {
             "p": "dewgong",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -40020,6 +43831,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "scyther",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "scizor",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -40068,6 +43887,18 @@
           {
             "p": "magikarp",
             "how": "Egg Level 85"
+          },
+          {
+            "p": "chansey",
+            "how": "Level 43"
+          },
+          {
+            "p": "miltank",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 45"
           }
         ]
       },
@@ -40148,6 +43979,10 @@
           {
             "p": "magcargo",
             "how": "Evolution"
+          },
+          {
+            "p": "lapras",
+            "how": "Level 5"
           }
         ]
       }
@@ -40221,7 +44056,7 @@
   },
   "x-scissor": {
     "gens": {
-      "4": {
+      "3": {
         "type": "Bug",
         "category": "Physical",
         "power": 80,
@@ -40235,10 +44070,29 @@
         ],
         "effect": "Deals damage and has an increased critical hit ratio.",
         "flavor": "The user slashes at the foe by crossing its scythes or claws as if they were a pair of scissors.",
-        "contact": true
+        "contact": true,
+        "pp": 40,
+        "learners": [
+          {
+            "p": "scyther",
+            "how": "Evolution"
+          },
+          {
+            "p": "beedrill",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "parasect",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "pinsir",
+            "how": "Egg Level 28"
+          }
+        ]
       }
     },
-    "debut": 4,
+    "debut": 3,
     "name": "X-Scissor"
   },
   "yawn": {
@@ -40356,6 +44210,26 @@
           {
             "p": "rhydon",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "kangaskhid",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhan",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kangaskhan-m",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "chansey",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "lapras",
+            "how": "Egg Level 13"
           }
         ]
       }

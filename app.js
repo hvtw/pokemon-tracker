@@ -155,7 +155,8 @@ const artNo=p=>p.art!==undefined?(p.art||null):(p.dex&&p.dex<=493?p.dex:null);
 // The newest generation with its own sprite set. It can be newer than the generations being shown: some Pokémon borrow later art.
 const ART_MAX=6;
 function pokeArt(p,gen,e){
-  if(e.sprite)return['data/sprites/'+e.sprite];
+  // A sprite of your own can have its own shiny (spriteShiny). Without one, the regular sprite is used. A Pokémon that keeps its PokéAPI art can have one too.
+  if(e.sprite)return[...(UI.shiny&&e.spriteShiny?['data/sprites/'+e.spriteShiny]:[]),'data/sprites/'+e.sprite];
   const a=artNo(p);if(!a)return[];
   // From Gen VI on, the Black/White pixel sprites are kept (they cover every Pokémon up to 721) instead of the 3D renders.
   // Plain Dex numbers start at the Pokémon's debut gen; forms (422-east, 10013) try the viewed gen first, then later gens.
@@ -163,7 +164,7 @@ function pokeArt(p,gen,e){
   const file={1:`generation-i/red-blue/transparent/${a}.png`,2:`generation-ii/crystal/transparent/${a}.png`,3:`generation-iii/emerald/${a}.png`,4:`generation-iv/platinum/${a}.png`,5:`generation-v/black-white/${a}.png`,6:`generation-v/black-white/${a}.png`};
   const out=[];
   // Shiny sprites sit in a "shiny" folder beside the regular ones. Gen I has none, so it borrows Gen II's. A regular sprite is the last resort.
-  if(UI.shiny){for(let g=Math.max(from,2);g<=ART_MAX;g++)out.push(RAW+'pokemon/versions/'+file[g].replace(/([^/]+)$/,'shiny/$1'));out.push(RAW+`pokemon/shiny/${a}.png`)}
+  if(UI.shiny){if(e.spriteShiny)out.push('data/sprites/'+e.spriteShiny);for(let g=Math.max(from,2);g<=ART_MAX;g++)out.push(RAW+'pokemon/versions/'+file[g].replace(/([^/]+)$/,'shiny/$1'));out.push(RAW+`pokemon/shiny/${a}.png`)}
   for(let g=from;g<=ART_MAX;g++)out.push(RAW+'pokemon/versions/'+file[g]);
   return[...out,RAW+`pokemon/${a}.png`];
 }
