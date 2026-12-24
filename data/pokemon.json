@@ -8422,7 +8422,8 @@
             "wicked-power"
           ]
         ],
-        "sprite": "empurror.png"
+        "sprite": "empurror.png",
+        "spriteShiny": "empurror-shiny.png"
       },
       "4": {
         "abilitySlots": [
@@ -12634,6 +12635,12 @@
           [
             "keen-eye"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "A Hitmonchan is said to possess the spirit of a boxer who aimed to become the world champion. Having an indomitable spirit means that it will never give up."
+          }
         ]
       }
     },
@@ -12688,6 +12695,12 @@
           [
             "limber"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its legs freely stretch and contract. Using these springlike limbs, it bowls over foes with devastating kicks. After battle, it rubs down its tired legs."
+          }
         ]
       }
     },
@@ -12727,6 +12740,12 @@
           [
             "guts"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its technique of kicking while spinning is a remarkable mix of both offense and defense. Hitmontop travel faster spinning than they do walking."
+          }
         ]
       },
       "4": {
@@ -15605,6 +15624,12 @@
           [
             "hydration"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "People have driven Lapras almost to the point of extinction. In the evenings, it is said to sing plaintively as it seeks what few others of its kind still remain."
+          }
         ]
       },
       "4": {
@@ -17813,7 +17838,8 @@
             "defiant"
           ]
         ],
-        "sprite": "mallar-kee.png"
+        "sprite": "mallar-kee.png",
+        "spriteShiny": "mallar-kee-shiny.png"
       }
     },
     "name": "Mallar'kee",
@@ -23038,7 +23064,8 @@
         "species": "Pin Pokémon",
         "height": 0.6,
         "weight": 8,
-        "sprite": "pengpin.png"
+        "sprite": "pengpin.png",
+        "spriteShiny": "pengpin-shiny.png"
       },
       "4": {
         "abilitySlots": [
@@ -23094,7 +23121,8 @@
         "species": "Pinsetter Pokémon",
         "height": 1.5,
         "weight": 100,
-        "sprite": "pengpott.png"
+        "sprite": "pengpott.png",
+        "spriteShiny": "pengpott-shiny.png"
       }
     },
     "name": "Pengpott",
@@ -24334,7 +24362,8 @@
         "species": "Colony Pokémon",
         "height": 1.4,
         "weight": 120,
-        "sprite": "polypolony.png"
+        "sprite": "polypolony.png",
+        "spriteShiny": "polypolony-shiny.png"
       },
       "4": {
         "abilitySlots": [
@@ -28165,7 +28194,8 @@
           [
             "rough-skin"
           ]
-        ]
+        ],
+        "spriteShiny": "shellix-shiny.png"
       },
       "4": {
         "abilitySlots": [
@@ -29724,6 +29754,12 @@
           [
             "gluttony"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Snorlax's typical day consists of nothing more than eating and sleeping. It is such a docile Pokémon that there are children who use its big belly as a place to play."
+          }
         ]
       },
       "4": {
@@ -31749,7 +31785,8 @@
             "game": "Emerald",
             "text": "When it remains still, it appears to be a large shrub. Unsuspecting prey that wander near get ensnared by its vines."
           }
-        ]
+        ],
+        "spriteShiny": "tangrowth-shiny.png"
       },
       "4": {
         "abilitySlots": [
@@ -33107,6 +33144,12 @@
           [
             "hustle"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Tyrogue become stressed out if they do not get to train every day. When raising this Pokémon, the Trainer must establish a regular training schedule."
+          }
         ]
       }
     },

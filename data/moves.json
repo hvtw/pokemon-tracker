@@ -869,6 +869,10 @@
           {
             "p": "tauros",
             "how": "Level 34"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 42"
           }
         ],
         "pp": 40
@@ -1069,6 +1073,10 @@
           {
             "p": "weezing",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -1297,6 +1305,26 @@
           {
             "p": "pinsir",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -1942,6 +1970,10 @@
           {
             "p": "kangaskhan-m",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 30"
           }
         ]
       }
@@ -2518,6 +2550,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 41"
           }
         ],
         "pp": 75
@@ -2693,6 +2729,10 @@
           {
             "p": "miltank",
             "how": "Level 22"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 9"
           }
         ]
       }
@@ -3222,6 +3262,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 20
@@ -3297,6 +3341,14 @@
           {
             "p": "rapidash",
             "how": "Tutor"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 42"
           }
         ]
       },
@@ -3439,6 +3491,10 @@
           {
             "p": "mimen",
             "how": "Level 1"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 5"
           }
         ]
       }
@@ -3503,10 +3559,6 @@
           "powerBy": "weightRatio"
         },
         "learners": [
-          {
-            "p": "snorlax",
-            "how": "Level 35"
-          },
           {
             "p": "blastoise",
             "how": "Evolution"
@@ -3726,6 +3778,10 @@
           {
             "p": "lapras",
             "how": "Level 29"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 37"
           }
         ],
         "pp": 45
@@ -3956,6 +4012,10 @@
           {
             "p": "kangaskhan-m",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 38"
           }
         ]
       },
@@ -4152,6 +4212,10 @@
           },
           {
             "p": "pinsir",
+            "how": "Level 25"
+          },
+          {
+            "p": "tyrogue",
             "how": "Level 25"
           }
         ]
@@ -4933,6 +4997,22 @@
           {
             "p": "miltank",
             "how": "Egg Level 34"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 22"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 22"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 22"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 22"
           }
         ]
       }
@@ -5721,6 +5801,10 @@
           {
             "p": "lapras",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 5"
           }
         ]
       },
@@ -5850,6 +5934,22 @@
           },
           {
             "p": "machamp",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmontop",
             "how": "Egg Level 22"
           }
         ]
@@ -6590,10 +6690,6 @@
             "how": "Level 30"
           },
           {
-            "p": "hitmonchan",
-            "how": "Level 53"
-          },
-          {
             "p": "machop",
             "how": "Level 28"
           },
@@ -6748,6 +6844,18 @@
           {
             "p": "pinsir",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 28"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 42"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 38"
           }
         ]
       }
@@ -6880,6 +6988,10 @@
           },
           {
             "p": "tangrowth",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "snorlax",
             "how": "Egg Level 13"
           }
         ],
@@ -7061,6 +7173,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 31"
           }
         ]
       }
@@ -7209,6 +7325,10 @@
           {
             "p": "scizor",
             "how": "Egg Level 36"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 45"
           }
         ],
         "pp": 45
@@ -7475,6 +7595,10 @@
           {
             "p": "lapras",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -7734,6 +7858,10 @@
           {
             "p": "miltank",
             "how": "Level 7"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 1"
           }
         ],
         "pp": 5,
@@ -7898,6 +8026,14 @@
           {
             "p": "scyther",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 38"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 34"
           }
         ]
       }
@@ -8670,6 +8806,10 @@
           {
             "p": "mimen",
             "how": "Level 28"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 26"
           }
         ]
       }
@@ -8834,10 +8974,6 @@
           {
             "p": "growlithe",
             "how": "Level 37"
-          },
-          {
-            "p": "snorlax",
-            "how": "Level 48"
           },
           {
             "p": "marowak",
@@ -9134,6 +9270,22 @@
           {
             "p": "miltank",
             "how": "Level 49"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 53"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 50"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 50"
           }
         ],
         "pp": 80
@@ -9243,6 +9395,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Evolution"
           }
         ]
       }
@@ -9464,6 +9620,10 @@
           {
             "p": "nidoking",
             "how": "Egg Level 20"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 17"
           }
         ]
       }
@@ -9585,6 +9745,10 @@
           {
             "p": "scyther",
             "how": "Level 25"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 34"
           }
         ],
         "pp": 25
@@ -10419,6 +10583,10 @@
           {
             "p": "tauros",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 30"
           }
         ],
         "pp": 40
@@ -10548,6 +10716,10 @@
           {
             "p": "kangaskhan-m",
             "how": "Egg Level 47"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 46"
           }
         ]
       }
@@ -10744,6 +10916,10 @@
           {
             "p": "miltank",
             "how": "Level 45"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 49"
           }
         ],
         "pp": 100
@@ -11334,6 +11510,26 @@
           {
             "p": "lapras",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 10"
           }
         ]
       }
@@ -11743,6 +11939,22 @@
           {
             "p": "miltank",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 26"
           }
         ],
         "pp": 50
@@ -11880,6 +12092,22 @@
           {
             "p": "scyther",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 20
@@ -12222,6 +12450,22 @@
           {
             "p": "scyther",
             "how": "Level 16"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 25
@@ -12583,6 +12827,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -12672,10 +12920,6 @@
         "flavor": "The target is punched with a fiery fist. It may leave the target with a burn.",
         "contact": true,
         "learners": [
-          {
-            "p": "hitmonchan",
-            "how": "Level 33"
-          },
           {
             "p": "charmander",
             "how": "Egg Level 22"
@@ -12799,6 +13043,14 @@
           {
             "p": "mimen",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 30"
           }
         ],
         "pp": 40
@@ -13038,6 +13290,10 @@
           {
             "p": "rhydon",
             "how": "Egg Level 65"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 53"
           }
         ]
       }
@@ -13765,10 +14021,6 @@
             "how": "Level 7"
           },
           {
-            "p": "hitmonlee",
-            "how": "Level 43"
-          },
-          {
             "p": "machop",
             "how": "Level 7"
           },
@@ -13875,6 +14127,10 @@
           {
             "p": "miltank",
             "how": "Level 34"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 42"
           }
         ]
       }
@@ -13984,6 +14240,14 @@
           {
             "p": "scizor",
             "how": "Egg Level 56"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 57"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 50"
           }
         ]
       }
@@ -14098,6 +14362,22 @@
           },
           {
             "p": "scyther",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmontop",
             "how": "Egg Level 4"
           }
         ]
@@ -14423,6 +14703,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 30"
           }
         ],
         "pp": 20
@@ -16068,10 +16352,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "snorlax",
-            "how": "Level 41"
-          },
-          {
             "p": "metapod",
             "how": "Evolution"
           },
@@ -16770,6 +17050,26 @@
           {
             "p": "miltank",
             "how": "Level 13"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 17"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 19"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 19"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 19"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 19"
           }
         ],
         "pp": 25
@@ -16843,6 +17143,22 @@
           {
             "p": "pinsir",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -17691,10 +18007,6 @@
         "pp": 90,
         "learners": [
           {
-            "p": "hitmonlee",
-            "how": "Level 48"
-          },
-          {
             "p": "doduo",
             "how": "Level 43"
           },
@@ -17729,6 +18041,10 @@
           {
             "p": "kangaskhan-m",
             "how": "Egg Level 47"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 50"
           }
         ]
       }
@@ -17896,6 +18212,10 @@
           {
             "p": "miltank",
             "how": "Level 19"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 26"
           }
         ],
         "pp": 25
@@ -18371,10 +18691,6 @@
             "how": "Level 55"
           },
           {
-            "p": "snorlax",
-            "how": "Level 56"
-          },
-          {
             "p": "aerodactyl",
             "how": "Level 54"
           },
@@ -18453,6 +18769,10 @@
           {
             "p": "gyarados",
             "how": "Level 70"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 57"
           }
         ],
         "pp": 150
@@ -18766,6 +19086,10 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 42"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 45
@@ -19330,6 +19654,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -19384,10 +19712,6 @@
         "flavor": "The target is punched with an icy fist. It may give the target frostbite.",
         "contact": true,
         "learners": [
-          {
-            "p": "hitmonchan",
-            "how": "Level 38"
-          },
           {
             "p": "jynx",
             "how": "Level 31"
@@ -19519,6 +19843,14 @@
           {
             "p": "mimen",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 30"
           }
         ],
         "pp": 40
@@ -20150,6 +20482,10 @@
           {
             "p": "scizor",
             "how": "Egg Level 36"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 45"
           }
         ],
         "pp": 45
@@ -20514,6 +20850,22 @@
           {
             "p": "scizor",
             "how": "Egg Level 6"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 4"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 4"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 4"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 4"
           }
         ],
         "tags": [
@@ -20552,10 +20904,6 @@
         "pp": 60,
         "learners": [
           {
-            "p": "hitmonlee",
-            "how": "Level 38"
-          },
-          {
             "p": "doduo",
             "how": "Level 25"
           },
@@ -20590,6 +20938,10 @@
           {
             "p": "kangaskhan-m",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 38"
           }
         ]
       }
@@ -20721,6 +21073,22 @@
           {
             "p": "pinsir",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 13"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 13"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 13"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 13"
           }
         ]
       }
@@ -20890,6 +21258,22 @@
           {
             "p": "pinsir",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -21589,6 +21973,22 @@
           {
             "p": "tauros",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 1"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 1"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 1"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 1"
           }
         ],
         "pp": 1,
@@ -21909,6 +22309,10 @@
           {
             "p": "calfpint-m",
             "how": "Level 10"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 9"
           }
         ],
         "pp": 25
@@ -22332,6 +22736,22 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 7"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 7"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 7"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 7"
           }
         ]
       }
@@ -22437,6 +22857,10 @@
           {
             "p": "scizor",
             "how": "Egg Level 11"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Evolution"
           }
         ]
       }
@@ -22922,6 +23346,22 @@
           {
             "p": "blastoise",
             "how": "Egg Level 23"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -23096,10 +23536,6 @@
         "pp": 45,
         "learners": [
           {
-            "p": "hitmonlee",
-            "how": "Level 53"
-          },
-          {
             "p": "doduo",
             "how": "Egg Level 22"
           },
@@ -23118,6 +23554,10 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 26"
           }
         ]
       }
@@ -23203,10 +23643,6 @@
           {
             "p": "machoke",
             "how": "Level 13"
-          },
-          {
-            "p": "hitmonchan",
-            "how": "Level 48"
           },
           {
             "p": "machop",
@@ -23327,6 +23763,14 @@
           {
             "p": "scizor",
             "how": "Egg Level 26"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 26"
           }
         ],
         "pp": 30
@@ -23755,6 +24199,10 @@
           {
             "p": "scizor",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 34"
           }
         ]
       }
@@ -24062,6 +24510,10 @@
           {
             "p": "alakazam",
             "how": "Evolution"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 46"
           }
         ]
       }
@@ -27284,6 +27736,10 @@
           {
             "p": "scizor",
             "how": "Level 1"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 5"
           }
         ],
         "pp": 1
@@ -27527,6 +27983,10 @@
           {
             "p": "lapras",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 38"
           }
         ],
         "pp": 100
@@ -28668,6 +29128,22 @@
           {
             "p": "scyther",
             "how": "Level 7"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 20
@@ -28971,6 +29447,22 @@
           {
             "p": "tauros",
             "how": "Level 7"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 7"
           }
         ],
         "pp": 25
@@ -29101,6 +29593,10 @@
           {
             "p": "graveler",
             "how": "Egg Level 60"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 54"
           }
         ]
       }
@@ -29200,6 +29696,10 @@
           {
             "p": "electrode",
             "how": "Level 3"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Evolution"
           }
         ],
         "pp": 10
@@ -29420,6 +29920,10 @@
           {
             "p": "scyther",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 20,
@@ -29779,6 +30283,10 @@
           {
             "p": "lapras",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -29970,6 +30478,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 25"
           }
         ],
         "pp": 50
@@ -30077,6 +30589,18 @@
           {
             "p": "miltank",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 38"
           }
         ]
       }
@@ -30408,6 +30932,22 @@
           {
             "p": "tauros",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 42"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 42"
           }
         ]
       }
@@ -30889,7 +31429,13 @@
         ],
         "flavor": "A quick kick from a rolling spin. Frees the user from Bind, Wrap, Leech Seed, and Spikes.",
         "contact": true,
-        "pp": 25
+        "pp": 25,
+        "learners": [
+          {
+            "p": "hitmontop",
+            "how": "Level 26"
+          }
+        ]
       }
     },
     "name": "Rolling Kick",
@@ -30984,6 +31530,10 @@
           {
             "p": "miltank",
             "how": "Level 10"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 13"
           }
         ],
         "pp": 20,
@@ -32325,6 +32875,22 @@
           {
             "p": "miltank",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -32513,6 +33079,10 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 50"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 61"
           }
         ],
         "pp": 200,
@@ -32660,6 +33230,10 @@
           {
             "p": "muk",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 26"
           }
         ]
       },
@@ -33299,6 +33873,10 @@
           {
             "p": "tauros",
             "how": "Level 53"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 57"
           }
         ],
         "pp": 110
@@ -33423,6 +34001,38 @@
     "debut": 3,
     "name": "Sky Pounce"
   },
+  "sky-uppercut": {
+    "gens": {
+      "3": {
+        "type": "Fighting",
+        "category": "Physical",
+        "power": 90,
+        "accuracy": 95,
+        "target": "single",
+        "tags": [
+          "Punching"
+        ],
+        "effect": "Deals damage. It can hit an opponent that is in the air due to the move Fly, and does so with double power.",
+        "flavor": "The target is struck with a rising uppercut thrown as if to punch the sky.",
+        "contact": true,
+        "mech": {
+          "powerUp": {
+            "mult": 2,
+            "when": "the target is in the air from Fly"
+          }
+        },
+        "pp": 50,
+        "learners": [
+          {
+            "p": "hitmonchan",
+            "how": "Level 34"
+          }
+        ]
+      }
+    },
+    "debut": 3,
+    "name": "Sky Uppercut"
+  },
   "slack-off": {
     "gens": {
       "3": {
@@ -33483,6 +34093,10 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 26"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -34415,6 +35029,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 33"
           }
         ]
       }
@@ -35350,6 +35968,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 29"
           }
         ],
         "pp": 50
@@ -36155,6 +36777,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 50
@@ -36280,7 +36906,13 @@
         ],
         "flavor": "A sudden kick that may make the target flinch.",
         "contact": true,
-        "pp": 50
+        "pp": 50,
+        "learners": [
+          {
+            "p": "hitmonlee",
+            "how": "Level 34"
+          }
+        ]
       }
     },
     "name": "Spring Kick",
@@ -36456,6 +37088,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -36601,6 +37237,14 @@
           {
             "p": "miltank",
             "how": "Level 16"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 20
@@ -36771,6 +37415,10 @@
           {
             "p": "scizor",
             "how": "Egg Level 36"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 45"
           }
         ],
         "pp": 45
@@ -36812,6 +37460,26 @@
             "stat": "atk",
             "stages": 1,
             "who": "user"
+          }
+        ]
+      },
+      "3": {
+        "learners": [
+          {
+            "p": "tyrogue",
+            "how": "Level 10"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 10"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 10"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 10"
           }
         ]
       }
@@ -37128,6 +37796,18 @@
           {
             "p": "pinsir",
             "how": "Level 34"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 34"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 50"
           }
         ]
       }
@@ -37230,6 +37910,10 @@
           {
             "p": "scyther",
             "how": "Level 41"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 41"
           }
         ]
       }
@@ -37496,6 +38180,14 @@
           {
             "p": "tauros",
             "how": "Egg Level 49"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 53"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 37"
           }
         ],
         "pp": 100
@@ -37854,6 +38546,10 @@
           {
             "p": "miltank",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -38202,6 +38898,10 @@
           {
             "p": "pinsir",
             "how": "Level 31"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 46"
           }
         ]
       },
@@ -38460,6 +39160,26 @@
           },
           {
             "p": "miltank",
+            "how": "Level 1"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 1"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 1"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 1"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 1"
+          },
+          {
+            "p": "hitmontop",
             "how": "Level 1"
           }
         ],
@@ -39541,6 +40261,26 @@
           {
             "p": "miltank",
             "how": "Level 25"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 45
@@ -39728,6 +40468,22 @@
           },
           {
             "p": "tauros",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hitmontop",
             "how": "Egg Level 22"
           }
         ]
@@ -40137,6 +40893,10 @@
           {
             "p": "tauros",
             "how": "Evolution"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 53"
           }
         ]
       }
@@ -40493,6 +41253,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -40547,10 +41311,6 @@
         "flavor": "The target is punched with an electrified fist. It may leave the target paralyzed.",
         "contact": true,
         "learners": [
-          {
-            "p": "hitmonchan",
-            "how": "Level 43"
-          },
           {
             "p": "raichu",
             "how": "Egg Level 21"
@@ -40662,6 +41422,14 @@
           {
             "p": "mimen",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 30"
           }
         ],
         "pp": 40
@@ -41824,6 +42592,10 @@
           {
             "p": "miltank",
             "how": "Level 31"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 17"
           }
         ]
       }
@@ -42490,6 +43262,22 @@
           {
             "p": "pinsir",
             "how": "Level 19"
+          },
+          {
+            "p": "tyrogue",
+            "how": "Level 16"
+          },
+          {
+            "p": "hitmonlee",
+            "how": "Level 16"
+          },
+          {
+            "p": "hitmonchan",
+            "how": "Level 16"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Level 16"
           }
         ]
       }
@@ -43475,6 +44263,14 @@
           {
             "p": "crobat",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "snorlax",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 22"
           }
         ]
       }
@@ -44230,6 +45026,10 @@
           {
             "p": "lapras",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "snorlax",
+            "how": "Level 21"
           }
         ]
       }
