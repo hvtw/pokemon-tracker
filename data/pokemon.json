@@ -187,6 +187,12 @@
           [
             "strong-jaw"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Aerodactyl is a Pokémon from the age of dinosaurs. It was regenerated from DNA extracted from amber. It is imagined to have been the king of the skies."
+          }
         ]
       },
       "4": {
@@ -6603,6 +6609,12 @@
           [
             "limber"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Recently discovered migrating in large swarms through the ocean, this Pokémon's origin is a mystery. It seemingly rearranges its cell structure to transform itself."
+          }
         ]
       },
       "4": {
@@ -7935,7 +7947,13 @@
             "run-away"
           ]
         ],
-        "growthRate": "Erratic"
+        "growthRate": "Erratic",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "An Eevee has an unstable genetic makeup that suddenly mutates due to its environment. Radiation from various Stones causes this Pokémon to evolve."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -8549,6 +8567,12 @@
           [
             "anticipation"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "An Espeon is extremely loyal to any Trainer it considers to be worthy. It is said to have developed precognitive powers to protect its Trainer from harm."
+          }
         ]
       },
       "4": {
@@ -9269,6 +9293,12 @@
           [
             "flame-body"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Flareon's fluffy fur releases heat into the air so that its body does not get excessively hot. Its body temperature can rise to a maximum of 1,650 degrees F."
+          }
         ]
       },
       "4": {
@@ -13848,6 +13878,12 @@
           [
             "static"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Its cells generate weak power that is amplified by its fur’s static electricity to drop thunderbolts. The bristling fur is made of electrically charged needles."
+          }
         ]
       },
       "4": {
@@ -14160,6 +14196,12 @@
           [
             "shell-armor"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is a Pokémon that has been regenerated from a fossil. However, it is suspected that these Pokémon could have survived into current day."
+          }
         ]
       },
       "4": {
@@ -14262,6 +14304,12 @@
           [
             "swift-swim"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Kabutops once swam underwater to hunt for prey. It was apparently evolving from being a water dweller to living on land as evident from changes in its gills and legs."
+          }
         ]
       },
       "4": {
@@ -15700,10 +15748,12 @@
         "genderM": 25,
         "dexEntries": [
           {
-            "game": "",
-            "text": "https://www.pokeos.com/dex-gallery/makio_jroses/teraleak-gen3-beta-pokdex/58/puruun"
+            "game": "Emerald",
+            "text": "Loves carrying people and Pokémon while flying. It flies silently, offering a perfect ride. When tired, it rests on the sea, floating and resting its wings."
           }
-        ]
+        ],
+        "sprite": "lapras-hoenn.png",
+        "spriteShiny": "lapras-hoenn-shiny.png"
       }
     },
     "formOf": "lapras",
@@ -15936,6 +15986,12 @@
           [
             "sunbathe"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Just like a plant, it uses photosynthesis. As a result, it is always enveloped in clear air."
+          }
         ]
       },
       "4": {
@@ -22061,6 +22117,12 @@
           [
             "shell-armor"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "One of the ancient and long-since-extinct Pokémon that have been regenerated from fossils by humans. If attacked, it withdraws into its hard shell."
+          }
         ]
       },
       "4": {
@@ -22121,6 +22183,12 @@
           [
             "strong-jaw"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "An Omastar uses its tentacles to capture its prey. It is believed to have become extinct because its shell grew too large, making its movements slow and ponderous."
+          }
         ]
       },
       "4": {
@@ -24524,7 +24592,13 @@
             "levitate"
           ]
         ],
-        "growthRate": "Erratic"
+        "growthRate": "Erratic",
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It is capable of reverting itself entirely back to program data in order to enter cyberspace. A Porygon is copy-protected so it cannot be duplicated."
+          }
+        ]
       },
       "4": {
         "abilitySlots": [
@@ -24615,6 +24689,12 @@
           [
             "levitate"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "It was created by humans using the power of science. It has been given artificial intelligence that enables it to learn new gestures and emotions on its own."
+          }
         ]
       },
       "4": {
@@ -33192,6 +33272,12 @@
           [
             "unnerve"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Umbreon evolved from exposure to the moon’s energy pulses. It lurks in darkness and waits for its foes to move. The rings on its body glow when it leaps to attack."
+          }
         ]
       },
       "4": {
@@ -33719,6 +33805,12 @@
           [
             "water-veil"
           ]
+        ],
+        "dexEntries": [
+          {
+            "game": "Emerald",
+            "text": "Vaporeon underwent a spontaneous mutation and grew fins and gills that allow them to live underwater. They have the ability to freely control water."
+          }
         ]
       },
       "4": {

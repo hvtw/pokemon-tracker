@@ -1720,7 +1720,8 @@
     "debut": 3,
     "gens": {
       "3": {
-        "flavor": "The Pokémon helps its allies by giving them a ride."
+        "flavor": "The Pokémon helps its allies by giving them a ride.",
+        "effect": "The Pokémon's allies are \"raised\", as if they had Levitate. Raised Pokémon are not affected by Ground-type attacks, entry hazards, certain effects of Terrain, nor Arena Trap."
       }
     }
   },
