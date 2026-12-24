@@ -51,14 +51,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "kabuto",
-            "how": "Level 34"
-          },
-          {
-            "p": "kabutops",
-            "how": "Level 34"
-          },
-          {
             "p": "ivysaur",
             "how": "Egg Level 10"
           },
@@ -161,6 +153,14 @@
           {
             "p": "tangrowth",
             "how": "Level 7"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 7"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 7"
           }
         ],
         "pp": 25
@@ -205,10 +205,6 @@
         "flavor": "The target is sprayed with a harsh, hide-melting acid that may lower Defense.",
         "contact": false,
         "learners": [
-          {
-            "p": "leafeon",
-            "how": "Level 26"
-          },
           {
             "p": "ekans",
             "how": "Level 19"
@@ -400,10 +396,6 @@
             "how": "Level 25"
           },
           {
-            "p": "vaporeon",
-            "how": "Level 42"
-          },
-          {
             "p": "tentacool",
             "how": "Level 33"
           },
@@ -418,6 +410,10 @@
           {
             "p": "muk",
             "how": "Level 31"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 29"
           }
         ]
       }
@@ -483,6 +479,18 @@
           {
             "p": "scyther",
             "how": "Level 29"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 50
@@ -711,14 +719,6 @@
             "how": "Level 20"
           },
           {
-            "p": "jolteon",
-            "how": "Level 44"
-          },
-          {
-            "p": "porygon",
-            "how": "Level 35"
-          },
-          {
             "p": "pidgeotto",
             "how": "Level 32"
           },
@@ -873,6 +873,30 @@
           {
             "p": "hitmontop",
             "how": "Level 42"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 29"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 45"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 32"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 42"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 37"
           }
         ],
         "pp": 40
@@ -1217,6 +1241,26 @@
           {
             "p": "lapras",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 25"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 25"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 25"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 25"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 21"
           }
         ]
       },
@@ -1381,6 +1425,10 @@
           {
             "p": "chansey",
             "how": "Egg Level 34"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 37"
           }
         ]
       }
@@ -1583,6 +1631,10 @@
           {
             "p": "scyther",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 5"
           }
         ],
         "pp": 25
@@ -1678,6 +1730,34 @@
           {
             "p": "chansey",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 40
@@ -1846,6 +1926,30 @@
           },
           {
             "p": "lapras",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 25"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "lapras-hoenn",
             "how": "Egg Level 21"
           }
         ]
@@ -2271,6 +2375,10 @@
           {
             "p": "mimen",
             "how": "Level 19"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -2315,6 +2423,38 @@
           {
             "p": "scyther",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 20"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -2845,6 +2985,14 @@
           {
             "p": "pinsir",
             "how": "Level 7"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 15
@@ -3020,28 +3168,12 @@
             "how": "Level 4"
           },
           {
-            "p": "eevee",
-            "how": "Level 37"
-          },
-          {
-            "p": "flareon",
-            "how": "Level 40"
-          },
-          {
-            "p": "vaporeon",
-            "how": "Level 40"
-          },
-          {
             "p": "ekans",
             "how": "Level 4"
           },
           {
             "p": "nidorina",
             "how": "Level 7"
-          },
-          {
-            "p": "aerodactyl",
-            "how": "Level 38"
           },
           {
             "p": "charmander",
@@ -3266,6 +3398,46 @@
           {
             "p": "snorlax",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 13"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 17"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 17"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 17"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 17"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 17"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 17"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 10"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 10"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 9"
           }
         ],
         "pp": 20
@@ -3782,6 +3954,38 @@
           {
             "p": "snorlax",
             "how": "Level 37"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 29"
           }
         ],
         "pp": 45
@@ -4421,6 +4625,30 @@
           {
             "p": "lapras",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -4611,6 +4839,30 @@
           {
             "p": "lapras",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -4792,6 +5044,30 @@
           {
             "p": "lapras",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 55
@@ -5112,6 +5388,10 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -5284,6 +5564,10 @@
           {
             "p": "jynx",
             "how": "Level 35"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 33"
           }
         ]
       }
@@ -5448,6 +5732,34 @@
           {
             "p": "chansey",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 21"
           }
         ]
       },
@@ -5538,6 +5850,10 @@
           {
             "p": "electrode",
             "how": "Level 1"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -5804,6 +6120,38 @@
           },
           {
             "p": "snorlax",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "lapras-hoenn",
             "how": "Egg Level 5"
           }
         ]
@@ -6165,6 +6513,18 @@
           {
             "p": "lapras",
             "how": "Level 25"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 25"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -6354,6 +6714,18 @@
           {
             "p": "mimen",
             "how": "Level 7"
+          },
+          {
+            "p": "espeon",
+            "how": "Evolution"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 8"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 10"
           }
         ],
         "pp": 10
@@ -6472,6 +6844,14 @@
           {
             "p": "tangrowth",
             "how": "Level 22"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 16"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 16"
           }
         ],
         "pp": 20
@@ -6492,7 +6872,17 @@
       "3": {
         "flavor": "The user changes its type to match the type of one of its moves.",
         "contact": false,
-        "pp": 5
+        "pp": 5,
+        "learners": [
+          {
+            "p": "porygon",
+            "how": "Level 1"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 1"
+          }
+        ]
       }
     },
     "name": "Conversion",
@@ -6509,7 +6899,17 @@
       "3": {
         "flavor": "The user changes type to make itself resistant to the last attack it took.",
         "contact": false,
-        "pp": 20
+        "pp": 20,
+        "learners": [
+          {
+            "p": "porygon",
+            "how": "Level 17"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 22"
+          }
+        ]
       }
     },
     "name": "Conversion 2",
@@ -6856,6 +7256,10 @@
           {
             "p": "hitmontop",
             "how": "Level 38"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 28"
           }
         ]
       }
@@ -6993,6 +7397,10 @@
           {
             "p": "snorlax",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 17"
           }
         ],
         "pp": 25
@@ -7329,6 +7737,18 @@
           {
             "p": "snorlax",
             "how": "Level 45"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 41"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 41"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 45
@@ -7467,6 +7887,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 35
@@ -7862,6 +8286,18 @@
           {
             "p": "snorlax",
             "how": "Level 1"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 6"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 5,
@@ -7931,6 +8367,10 @@
           {
             "p": "scyther",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 49"
           }
         ]
       }
@@ -8034,6 +8474,34 @@
           {
             "p": "hitmontop",
             "how": "Level 34"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 20"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -8280,6 +8748,42 @@
           {
             "p": "pinsir",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 28"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 28"
           }
         ],
         "pp": 30
@@ -8551,6 +9055,14 @@
           {
             "p": "mimen",
             "how": "Level 13"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 13"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 17"
           }
         ]
       }
@@ -8621,6 +9133,10 @@
           {
             "p": "raichu",
             "how": "Level 36"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 33"
           }
         ]
       },
@@ -9286,6 +9802,18 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 50"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 32"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 41"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 57"
           }
         ],
         "pp": 80
@@ -9324,10 +9852,6 @@
         "flavor": "Two legs are used to quickly kick the target twice in one turn.",
         "pp": 30,
         "learners": [
-          {
-            "p": "jolteon",
-            "how": "Level 42"
-          },
           {
             "p": "machop",
             "how": "Egg Level 10"
@@ -9399,6 +9923,10 @@
           {
             "p": "hitmonlee",
             "how": "Evolution"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 21"
           }
         ]
       }
@@ -9749,6 +10277,10 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 34"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 25
@@ -9852,6 +10384,14 @@
           {
             "p": "lapras",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 30
@@ -9922,6 +10462,10 @@
           {
             "p": "kangaskhan-m",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 45
@@ -9999,6 +10543,10 @@
           {
             "p": "kingdra",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -10084,6 +10632,14 @@
           {
             "p": "lapras",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 50
@@ -10149,6 +10705,10 @@
           {
             "p": "kangaskhan-m",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 50
@@ -10294,6 +10854,14 @@
           },
           {
             "p": "lapras",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "lapras-hoenn",
             "how": "Egg Level 33"
           }
         ],
@@ -11000,6 +11568,10 @@
           {
             "p": "chansey",
             "how": "Level 37"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 50
@@ -11157,10 +11729,6 @@
             "how": "Level 1"
           },
           {
-            "p": "flareon",
-            "how": "Level 31"
-          },
-          {
             "p": "charmander",
             "how": "Level 7"
           },
@@ -11203,6 +11771,14 @@
           {
             "p": "magmar",
             "how": "Level 1"
+          },
+          {
+            "p": "flareon",
+            "how": "Evolution"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -11530,6 +12106,26 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 9"
           }
         ]
       }
@@ -11789,6 +12385,10 @@
           {
             "p": "exeggutor",
             "how": "Level 42"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 37"
           }
         ],
         "pp": 45
@@ -11847,6 +12447,10 @@
           {
             "p": "scyther",
             "how": "Level 49"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 53"
           }
         ],
         "pp": 100
@@ -12224,6 +12828,34 @@
           {
             "p": "mimen",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -12280,6 +12912,10 @@
           {
             "p": "scizor",
             "how": "Egg Level 11"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -12466,6 +13102,10 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 21"
           }
         ],
         "pp": 25
@@ -12498,6 +13138,10 @@
           {
             "p": "magcargo",
             "how": "Level 37"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 41"
           }
         ]
       }
@@ -12587,6 +13231,10 @@
           {
             "p": "magmar",
             "how": "Level 43"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 45"
           }
         ],
         "pp": 90
@@ -12830,6 +13478,14 @@
           },
           {
             "p": "snorlax",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 21"
+          },
+          {
+            "p": "aerodactyl",
             "how": "Egg Level 13"
           }
         ],
@@ -13141,10 +13797,6 @@
             "how": "Level 29"
           },
           {
-            "p": "flareon",
-            "how": "Level 44"
-          },
-          {
             "p": "charmander",
             "how": "Level 31"
           },
@@ -13179,6 +13831,10 @@
           {
             "p": "magmar",
             "how": "Level 25"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 29"
           }
         ],
         "pp": 35
@@ -13412,6 +14068,42 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 28"
           }
         ],
         "pp": 50
@@ -13457,6 +14149,10 @@
           {
             "p": "rapidash",
             "how": "Level 19"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 13"
           }
         ]
       },
@@ -13560,10 +14256,6 @@
             "how": "Level 37"
           },
           {
-            "p": "flareon",
-            "how": "Level 54"
-          },
-          {
             "p": "charmander",
             "how": "Level 28"
           },
@@ -13654,6 +14346,14 @@
           {
             "p": "magmar",
             "how": "Level 31"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 33"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 55
@@ -13863,6 +14563,10 @@
           {
             "p": "jynx",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -14131,6 +14835,14 @@
           {
             "p": "hitmonlee",
             "how": "Level 42"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 20"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -14379,6 +15091,10 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -14786,6 +15502,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 19"
           }
         ],
         "power": 30,
@@ -15039,6 +15759,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 20
@@ -15120,6 +15844,10 @@
           {
             "p": "mimen",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 49"
           }
         ]
       },
@@ -15207,6 +15935,10 @@
           {
             "p": "mimen",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 49"
           }
         ]
       }
@@ -15352,6 +16084,14 @@
           {
             "p": "tangrowth",
             "how": "Level 34"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 31"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 31"
           }
         ],
         "pp": 55
@@ -15542,6 +16282,10 @@
           {
             "p": "tangrowth",
             "how": "Level 42"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 41"
           }
         ],
         "pp": 100
@@ -15785,6 +16529,38 @@
           },
           {
             "p": "lapras",
+            "how": "Level 1"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "lapras-hoenn",
             "how": "Level 1"
           }
         ],
@@ -16245,6 +17021,14 @@
           {
             "p": "venomoth",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 1"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 1"
           }
         ],
         "pp": 5
@@ -16482,6 +17266,22 @@
           {
             "p": "pinsir",
             "how": "Level 4"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 1"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -16535,10 +17335,6 @@
         "flavor": "Eliminates all stat changes among all Pokémon engaged in battle.",
         "contact": false,
         "learners": [
-          {
-            "p": "vaporeon",
-            "how": "Level 44"
-          },
           {
             "p": "zubat",
             "how": "Level 31"
@@ -16654,6 +17450,22 @@
           {
             "p": "lapras",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 33"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -17070,6 +17882,38 @@
           {
             "p": "hitmontop",
             "how": "Level 19"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 25
@@ -17269,6 +18113,50 @@
           {
             "p": "magmar",
             "how": "Evolution"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "pidgey",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "pidgeotto",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "pidgeot",
+            "how": "Egg Level 47"
+          },
+          {
+            "p": "spearow",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "fearow",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "zubat",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "golbat",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "crobat",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 45"
           }
         ],
         "pp": 60
@@ -17327,6 +18215,14 @@
           {
             "p": "lapras",
             "how": "Level 33"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 25"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 25"
           }
         ]
       },
@@ -17468,6 +18364,10 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 26"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 45"
           }
         ]
       }
@@ -18134,14 +19034,6 @@
             "how": "Level 7"
           },
           {
-            "p": "omanyte",
-            "how": "Level 34"
-          },
-          {
-            "p": "omastar",
-            "how": "Level 34"
-          },
-          {
             "p": "nidorino",
             "how": "Level 7"
           },
@@ -18493,26 +19385,6 @@
             "how": "Level 34"
           },
           {
-            "p": "kabuto",
-            "how": "Level 49"
-          },
-          {
-            "p": "kabutops",
-            "how": "Level 53"
-          },
-          {
-            "p": "omanyte",
-            "how": "Level 53"
-          },
-          {
-            "p": "omastar",
-            "how": "Level 49"
-          },
-          {
-            "p": "vaporeon",
-            "how": "Level 54"
-          },
-          {
             "p": "wartortle",
             "how": "Level 39"
           },
@@ -18623,6 +19495,30 @@
           {
             "p": "lapras",
             "how": "Level 53"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 49"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 43"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 49"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 43"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 49"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 53"
           }
         ],
         "pp": 90
@@ -18689,10 +19585,6 @@
           {
             "p": "dragonair",
             "how": "Level 55"
-          },
-          {
-            "p": "aerodactyl",
-            "how": "Level 54"
           },
           {
             "p": "venusaur",
@@ -18772,6 +19664,14 @@
           },
           {
             "p": "snorlax",
+            "how": "Level 57"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 58"
+          },
+          {
+            "p": "aerodactyl",
             "how": "Level 57"
           }
         ],
@@ -18925,6 +19825,10 @@
           {
             "p": "empurror",
             "how": "Level 31"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 40
@@ -19090,6 +19994,38 @@
           {
             "p": "snorlax",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 45
@@ -19456,6 +20392,30 @@
           {
             "p": "lapras",
             "how": "Level 41"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 55
@@ -19657,6 +20617,14 @@
           },
           {
             "p": "snorlax",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "aerodactyl",
             "how": "Egg Level 13"
           }
         ],
@@ -20016,6 +20984,46 @@
           {
             "p": "lapras",
             "how": "Level 17"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "hitmontop",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "zubat",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "golbat",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "crobat",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "venomoth",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "clefairy",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "clefable",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 25
@@ -20159,6 +21167,10 @@
           {
             "p": "magmar",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 49"
           }
         ]
       }
@@ -20385,6 +21397,18 @@
           {
             "p": "scizor",
             "how": "Level 41"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 40"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 45"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 40"
           }
         ]
       }
@@ -20486,6 +21510,14 @@
           {
             "p": "snorlax",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 45
@@ -20734,6 +21766,42 @@
           },
           {
             "p": "lapras",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "lapras-hoenn",
             "how": "Egg Level 33"
           }
         ],
@@ -21168,6 +22236,10 @@
           {
             "p": "mimen",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -21274,6 +22346,18 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 25"
           }
         ]
       }
@@ -21442,6 +22526,26 @@
           {
             "p": "pinsir",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 50
@@ -21755,26 +22859,6 @@
             "how": "Level 51"
           },
           {
-            "p": "kabuto",
-            "how": "Level 44"
-          },
-          {
-            "p": "kabutops",
-            "how": "Level 46"
-          },
-          {
-            "p": "omanyte",
-            "how": "Level 39"
-          },
-          {
-            "p": "omastar",
-            "how": "Level 39"
-          },
-          {
-            "p": "flareon",
-            "how": "Level 42"
-          },
-          {
             "p": "machop",
             "how": "Level 1"
           },
@@ -21988,6 +23072,26 @@
           },
           {
             "p": "hitmontop",
+            "how": "Level 1"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 4"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 4"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 13"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 13"
+          },
+          {
+            "p": "aerodactyl",
             "how": "Level 1"
           }
         ],
@@ -22544,6 +23648,10 @@
           {
             "p": "mimen",
             "how": "Level 19"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -22582,6 +23690,14 @@
           {
             "p": "kingdra",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 34"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 45"
           }
         ]
       }
@@ -22937,6 +24053,14 @@
           {
             "p": "mimen",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "porygon2",
+            "how": "Evolution"
           }
         ]
       }
@@ -22989,6 +24113,10 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 29"
           }
         ],
         "pp": 30
@@ -23307,6 +24435,14 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 37"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -23503,6 +24639,14 @@
           {
             "p": "tangrowth",
             "how": "Level 19"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 16"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 16"
           }
         ],
         "pp": 40
@@ -24069,6 +25213,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 40
@@ -24129,6 +25277,14 @@
           {
             "p": "scizor",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 37"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 37"
           }
         ]
       }
@@ -24774,10 +25930,6 @@
             "how": "Level 60"
           },
           {
-            "p": "vaporeon",
-            "how": "Level 48"
-          },
-          {
             "p": "mewtwo",
             "how": "Level 75"
           },
@@ -24880,6 +26032,14 @@
           {
             "p": "lapras",
             "how": "Level 37"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 41"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 33"
           }
         ]
       }
@@ -24980,6 +26140,10 @@
           {
             "p": "venomoth",
             "how": "Level 46"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 29"
           }
         ]
       },
@@ -25040,6 +26204,10 @@
           {
             "p": "magmar",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 25"
           }
         ]
       }
@@ -25193,6 +26361,22 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 19"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 19"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 19"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 19"
           }
         ],
         "pp": 25
@@ -25380,6 +26564,50 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 5
@@ -25520,6 +26748,14 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -25650,6 +26886,10 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 42"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 50
@@ -25862,6 +27102,18 @@
           {
             "p": "pinsir",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 41"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -26077,6 +27329,10 @@
           {
             "p": "tauros",
             "how": "Egg Level 49"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 45"
           }
         ],
         "pp": 100
@@ -26147,6 +27403,10 @@
           {
             "p": "magmar",
             "how": "Level 47"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 49"
           }
         ],
         "pp": 110
@@ -26695,6 +27955,10 @@
           {
             "p": "vileplume",
             "how": "Level 66"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 45"
           }
         ],
         "pp": 100
@@ -26769,10 +28033,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "jolteon",
-            "how": "Level 48"
-          },
-          {
             "p": "beedrill",
             "how": "Level 14"
           },
@@ -26795,6 +28055,10 @@
           {
             "p": "kingdra",
             "how": "Egg Level 24"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 37"
           }
         ],
         "pp": 25
@@ -26990,6 +28254,10 @@
           {
             "p": "weezing",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 17"
           }
         ],
         "pp": 25
@@ -27169,10 +28437,6 @@
           "Powder"
         ],
         "learners": [
-          {
-            "p": "leafeon",
-            "how": "Level 15"
-          },
           {
             "p": "ivysaur",
             "how": "Evolution"
@@ -27849,6 +29113,10 @@
           {
             "p": "raichu",
             "how": "Level 61"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 53"
           }
         ],
         "pp": 110
@@ -27987,6 +29255,26 @@
           {
             "p": "hitmonchan",
             "how": "Egg Level 38"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 28"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 28"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 37"
           }
         ],
         "pp": 100
@@ -28048,10 +29336,6 @@
           {
             "p": "kadabra",
             "how": "Level 26"
-          },
-          {
-            "p": "porygon",
-            "how": "Level 23"
           },
           {
             "p": "cleffa",
@@ -28180,6 +29464,18 @@
           {
             "p": "mimen",
             "how": "Level 22"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 21"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 20"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 26"
           }
         ],
         "pp": 30
@@ -28285,6 +29581,10 @@
           {
             "p": "mimen",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 29"
           }
         ]
       }
@@ -28493,6 +29793,10 @@
           {
             "p": "mimen",
             "how": "Level 37"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 45"
           }
         ],
         "pp": 55
@@ -28548,6 +29852,10 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 54"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 53"
           }
         ]
       }
@@ -28836,6 +30144,14 @@
           {
             "p": "tauros",
             "how": "Level 10"
+          },
+          {
+            "p": "umbreon",
+            "how": "Evolution"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 30
@@ -28980,22 +30296,6 @@
           {
             "p": "ninetales",
             "how": "Level 5"
-          },
-          {
-            "p": "eevee",
-            "how": "Level 27"
-          },
-          {
-            "p": "flareon",
-            "how": "Level 27"
-          },
-          {
-            "p": "jolteon",
-            "how": "Level 27"
-          },
-          {
-            "p": "vaporeon",
-            "how": "Level 27"
           },
           {
             "p": "ekans",
@@ -29144,6 +30444,42 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 8"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 9"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 9"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 9"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 9"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 9"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 9"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 9"
           }
         ],
         "pp": 20
@@ -29267,10 +30603,6 @@
           {
             "p": "onix",
             "how": "Level 19"
-          },
-          {
-            "p": "flareon",
-            "how": "Level 48"
           },
           {
             "p": "beedrill",
@@ -29463,6 +30795,14 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 25"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 17"
           }
         ],
         "pp": 25
@@ -29547,6 +30887,30 @@
           {
             "p": "lapras",
             "how": "Level 49"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 45"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 37"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 37"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 100
@@ -29700,6 +31064,22 @@
           {
             "p": "hitmontop",
             "how": "Evolution"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 7"
           }
         ],
         "pp": 10
@@ -29759,10 +31139,6 @@
             "how": "Level 23"
           },
           {
-            "p": "leafeon",
-            "how": "Level 33"
-          },
-          {
             "p": "bulbasaur",
             "how": "Level 22"
           },
@@ -29805,6 +31181,10 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "leafeon",
+            "how": "Evolution"
           }
         ],
         "pp": 25,
@@ -29924,6 +31304,14 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 20,
@@ -30008,10 +31396,6 @@
             "how": "Level 70"
           },
           {
-            "p": "porygon",
-            "how": "Level 28"
-          },
-          {
             "p": "wartortle",
             "how": "Egg Level 47"
           },
@@ -30058,6 +31442,14 @@
           {
             "p": "starmie",
             "how": "Level 17"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 29"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 38"
           }
         ],
         "pp": 100
@@ -30106,6 +31498,14 @@
           {
             "p": "mimen",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 22"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 29"
           }
         ]
       }
@@ -30287,6 +31687,38 @@
           {
             "p": "snorlax",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 41"
           }
         ]
       }
@@ -30482,6 +31914,10 @@
           {
             "p": "snorlax",
             "how": "Level 25"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 17"
           }
         ],
         "pp": 50
@@ -30848,6 +32284,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 50
@@ -31038,6 +32478,10 @@
           {
             "p": "tauros",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 17"
           }
         ]
       }
@@ -31141,6 +32585,26 @@
           {
             "p": "pinsir",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 34"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 34"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 34"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 34"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 33"
           }
         ]
       },
@@ -31274,6 +32738,10 @@
           {
             "p": "rhydon",
             "how": "Level 9"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 5"
           }
         ]
       }
@@ -31380,6 +32848,26 @@
           {
             "p": "pinsir",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -31534,6 +33022,14 @@
           {
             "p": "snorlax",
             "how": "Level 13"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 13"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 13"
           }
         ],
         "pp": 20,
@@ -31679,6 +33175,10 @@
           {
             "p": "lapras",
             "how": "Level 45"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 37"
           }
         ]
       }
@@ -31819,6 +33319,46 @@
           {
             "p": "scyther",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 5"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 5"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 5"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 5"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 5"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 5"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 5"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 4"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 4"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -32031,6 +33571,14 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 38"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -32290,6 +33838,10 @@
           {
             "p": "tauros",
             "how": "Level 22"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 29"
           }
         ]
       }
@@ -32758,6 +34310,18 @@
           {
             "p": "scizor",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -33186,6 +34750,14 @@
           {
             "p": "jynx",
             "how": "Egg Level 51"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 41"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 49"
           }
         ]
       }
@@ -33313,6 +34885,18 @@
           {
             "p": "kingdra",
             "how": "Egg Level 24"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 5"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 45"
           }
         ]
       }
@@ -33406,6 +34990,10 @@
           {
             "p": "electabuzz",
             "how": "Level 16"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 17"
           }
         ],
         "pp": 30
@@ -33488,6 +35076,14 @@
           {
             "p": "dewgong",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 25"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 33"
           }
         ],
         "pp": 25
@@ -33754,6 +35350,10 @@
           {
             "p": "mimen",
             "how": "Egg Level 40"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -34262,10 +35862,6 @@
             "how": "Level 27"
           },
           {
-            "p": "leafeon",
-            "how": "Level 42"
-          },
-          {
             "p": "ivysaur",
             "how": "Level 31"
           },
@@ -34500,6 +36096,26 @@
           {
             "p": "lapras",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 33"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 45
@@ -34598,14 +36214,6 @@
         "flavor": "The target is slashed with claws, etc. It has a high critical-hit ratio.",
         "contact": true,
         "learners": [
-          {
-            "p": "kabuto",
-            "how": "Level 39"
-          },
-          {
-            "p": "kabutops",
-            "how": "Level 39"
-          },
           {
             "p": "charmeleon",
             "how": "Level 19"
@@ -34745,6 +36353,18 @@
           {
             "p": "pinsir",
             "how": "Level 28"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 33"
+          },
+          {
+            "p": "kabutops",
+            "how": "Evolution"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 33"
           }
         ],
         "pp": 35
@@ -34846,10 +36466,6 @@
             "how": "Level 16"
           },
           {
-            "p": "leafeon",
-            "how": "Level 18"
-          },
-          {
             "p": "butterfree",
             "how": "Level 18"
           },
@@ -34912,6 +36528,10 @@
           {
             "p": "tangrowth",
             "how": "Level 16"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -35033,6 +36653,10 @@
           {
             "p": "snorlax",
             "how": "Level 33"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -35644,6 +37268,10 @@
           {
             "p": "magmar",
             "how": "Level 4"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 9"
           }
         ]
       },
@@ -35826,6 +37454,10 @@
           {
             "p": "scyther",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 50
@@ -35972,6 +37604,10 @@
           {
             "p": "snorlax",
             "how": "Level 29"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 50
@@ -36191,6 +37827,10 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 46"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 49"
           }
         ],
         "tags": [
@@ -36377,6 +38017,10 @@
           {
             "p": "electrode",
             "how": "Level 17"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 25"
           }
         ],
         "pp": 30
@@ -36466,14 +38110,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "omanyte",
-            "how": "Level 46"
-          },
-          {
-            "p": "omastar",
-            "how": "Level 44"
-          },
-          {
             "p": "beedrill",
             "how": "Egg Level 14"
           },
@@ -36552,6 +38188,14 @@
           {
             "p": "rhydon",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "omastar",
+            "how": "Evolution"
           }
         ],
         "pp": 25
@@ -36663,6 +38307,14 @@
           {
             "p": "pinsir",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -36781,6 +38433,14 @@
           {
             "p": "snorlax",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 28"
           }
         ],
         "pp": 50
@@ -36991,6 +38651,10 @@
           {
             "p": "scizor",
             "how": "Level 16"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 17"
           }
         ],
         "pp": 20
@@ -37092,6 +38756,14 @@
           {
             "p": "snorlax",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 28"
           }
         ]
       }
@@ -37320,6 +38992,26 @@
           {
             "p": "rhydon",
             "how": "Level 60"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 46"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 53"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 46"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 53"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 49"
           }
         ]
       }
@@ -37419,6 +39111,14 @@
           {
             "p": "snorlax",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 25"
           }
         ],
         "pp": 45
@@ -37622,10 +39322,6 @@
         ],
         "learners": [
           {
-            "p": "leafeon",
-            "how": "Level 21"
-          },
-          {
             "p": "ivysaur",
             "how": "Egg Level 16"
           },
@@ -37696,6 +39392,10 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 21"
           }
         ]
       }
@@ -38022,6 +39722,14 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 30"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 100
@@ -38073,6 +39781,10 @@
           },
           {
             "p": "crobat",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "aerodactyl",
             "how": "Egg Level 25"
           }
         ],
@@ -38188,6 +39900,10 @@
           {
             "p": "tyrogue",
             "how": "Level 37"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 53"
           }
         ],
         "pp": 100
@@ -38252,10 +39968,6 @@
         "flavor": "The user generates odd sound waves that confuse the target.",
         "contact": false,
         "learners": [
-          {
-            "p": "aerodactyl",
-            "how": "Level 33"
-          },
           {
             "p": "butterfree",
             "how": "Egg Level 14"
@@ -38323,6 +40035,10 @@
           {
             "p": "cloyster",
             "how": "Level 21"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -38550,6 +40266,14 @@
           {
             "p": "snorlax",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 28"
           }
         ]
       }
@@ -38721,6 +40445,10 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 21"
           }
         ]
       }
@@ -38806,6 +40534,42 @@
           },
           {
             "p": "scyther",
+            "how": "Level 13"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 10"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 13"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 13"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 13"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 13"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 13"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 13"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 10"
+          },
+          {
+            "p": "porygon2",
             "how": "Level 13"
           }
         ]
@@ -38902,6 +40666,14 @@
           {
             "p": "hitmontop",
             "how": "Level 46"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 45"
           }
         ]
       },
@@ -38979,6 +40751,10 @@
           {
             "p": "tangrowth",
             "how": "Level 26"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 25"
           }
         ]
       },
@@ -39180,6 +40956,58 @@
           },
           {
             "p": "hitmontop",
+            "how": "Level 1"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 1"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 1"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 1"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 1"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 1"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 1"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 1"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 1"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 1"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 1"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 1"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 1"
+          },
+          {
+            "p": "kabutops",
             "how": "Level 1"
           }
         ],
@@ -39400,6 +41228,38 @@
           {
             "p": "miltank",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 13"
           }
         ],
         "power": 20,
@@ -39519,22 +41379,6 @@
         "flavor": "The user wags its tail cutely, making the target lower its Defense stat.",
         "contact": false,
         "learners": [
-          {
-            "p": "eevee",
-            "how": "Level 31"
-          },
-          {
-            "p": "flareon",
-            "how": "Level 37"
-          },
-          {
-            "p": "jolteon",
-            "how": "Level 37"
-          },
-          {
-            "p": "vaporeon",
-            "how": "Level 37"
-          },
           {
             "p": "pikachu",
             "how": "Level 1"
@@ -39730,6 +41574,34 @@
           {
             "p": "miltank",
             "how": "Level 4"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 1"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 1"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 1"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 1"
+          },
+          {
+            "p": "leafeon",
+            "how": "Level 1"
+          },
+          {
+            "p": "espeon",
+            "how": "Level 1"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 1"
           }
         ],
         "pp": 1,
@@ -39775,6 +41647,14 @@
           {
             "p": "scyther",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 45"
           }
         ]
       }
@@ -39963,10 +41843,6 @@
             "how": "Level 26"
           },
           {
-            "p": "eevee",
-            "how": "Level 45"
-          },
-          {
             "p": "machop",
             "how": "Level 25"
           },
@@ -39977,10 +41853,6 @@
           {
             "p": "marowak",
             "how": "Level 21"
-          },
-          {
-            "p": "aerodactyl",
-            "how": "Level 45"
           },
           {
             "p": "ivysaur",
@@ -40281,6 +42153,18 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "eevee",
+            "how": "Level 22"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 41"
           }
         ],
         "pp": 45
@@ -40485,6 +42369,10 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 33"
           }
         ]
       }
@@ -40663,6 +42551,10 @@
           {
             "p": "scyther",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 30
@@ -40897,6 +42789,14 @@
           {
             "p": "snorlax",
             "how": "Egg Level 53"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 37"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 45"
           }
         ]
       }
@@ -40963,10 +42863,6 @@
             "how": "Level 51"
           },
           {
-            "p": "jolteon",
-            "how": "Level 54"
-          },
-          {
             "p": "magnemite",
             "how": "Level 37"
           },
@@ -41009,6 +42905,10 @@
           {
             "p": "raichu",
             "how": "Level 56"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 49"
           }
         ],
         "pp": 100
@@ -41257,6 +43157,14 @@
           {
             "p": "snorlax",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 30
@@ -41497,10 +43405,6 @@
             "how": "Level 4"
           },
           {
-            "p": "jolteon",
-            "how": "Level 31"
-          },
-          {
             "p": "magnemite",
             "how": "Level 4"
           },
@@ -41531,6 +43435,10 @@
           {
             "p": "electrode",
             "how": "Level 9"
+          },
+          {
+            "p": "jolteon",
+            "how": "Evolution"
           }
         ],
         "pp": 10
@@ -41627,10 +43535,6 @@
             "how": "Level 10"
           },
           {
-            "p": "jolteon",
-            "how": "Level 40"
-          },
-          {
             "p": "pichu",
             "how": "Level 10"
           },
@@ -41673,6 +43577,10 @@
           {
             "p": "electrode",
             "how": "Level 15"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 29"
           }
         ]
       }
@@ -41814,6 +43722,10 @@
           {
             "p": "raichu",
             "how": "Level 41"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 41"
           }
         ],
         "pp": 55
@@ -41871,6 +43783,10 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 100
@@ -42013,6 +43929,42 @@
           {
             "p": "mimen",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 8"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -42153,6 +44105,10 @@
           {
             "p": "scizor",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 33"
           }
         ]
       }
@@ -42409,6 +44365,10 @@
           {
             "p": "scyther",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "umbreon",
+            "how": "Level 45"
           }
         ]
       }
@@ -42468,7 +44428,17 @@
         "target": "single"
       },
       "3": {
-        "effect": "User takes on the form and attacks of the target. Can target any Pokémon on the field."
+        "effect": "User takes on the form and attacks of the target. Can target any Pokémon on the field.",
+        "learners": [
+          {
+            "p": "mew",
+            "how": "Level 10"
+          },
+          {
+            "p": "ditto",
+            "how": "Level 1"
+          }
+        ]
       }
     },
     "name": "Transform",
@@ -42679,10 +44649,6 @@
             "how": "Evolution"
           },
           {
-            "p": "porygon",
-            "how": "Level 42"
-          },
-          {
             "p": "dugtrio",
             "how": "Evolution"
           },
@@ -42693,6 +44659,14 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 42"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 37"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 49"
           }
         ]
       },
@@ -42849,6 +44823,10 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 21"
           }
         ],
         "pp": 40
@@ -43032,6 +45010,10 @@
           {
             "p": "tauros",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 45"
           }
         ],
         "pp": 90
@@ -43381,10 +45363,6 @@
         "contact": false,
         "learners": [
           {
-            "p": "vaporeon",
-            "how": "Level 31"
-          },
-          {
             "p": "ivysaur",
             "how": "Egg Level 7"
           },
@@ -43539,6 +45517,30 @@
           {
             "p": "lapras",
             "how": "Level 1"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Evolution"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 7"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 7"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 10"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 10"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 5"
           }
         ],
         "pp": 10
@@ -43696,6 +45698,30 @@
           {
             "p": "lapras",
             "how": "Level 21"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 21"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 22"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 22"
+          },
+          {
+            "p": "kabuto",
+            "how": "Level 22"
+          },
+          {
+            "p": "kabutops",
+            "how": "Level 22"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 21"
           }
         ],
         "pp": 25
@@ -43852,6 +45878,30 @@
           },
           {
             "p": "lapras",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "omanyte",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "omastar",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "lapras-hoenn",
             "how": "Egg Level 5"
           }
         ]
@@ -44199,6 +46249,18 @@
           {
             "p": "lapras",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Level 37"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 31"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 31"
           }
         ]
       }
@@ -44271,6 +46333,18 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "venomoth",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 17"
           }
         ]
       }
@@ -44400,6 +46474,10 @@
           {
             "p": "magmar",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "flareon",
+            "how": "Level 45"
           }
         ],
         "pp": 100,
@@ -44473,6 +46551,10 @@
           {
             "p": "magmar",
             "how": "Level 19"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 29"
           }
         ]
       }
@@ -44520,6 +46602,10 @@
           {
             "p": "butterfree",
             "how": "Egg Level 42"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 45"
           }
         ]
       }
@@ -44635,6 +46721,14 @@
           {
             "p": "scizor",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "aerodactyl",
+            "how": "Level 13"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 13"
           }
         ]
       }
@@ -44695,6 +46789,38 @@
           {
             "p": "lapras",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 32"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 41"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 49"
           }
         ]
       },
@@ -44779,6 +46905,26 @@
           {
             "p": "lapras",
             "how": "Level 5"
+          },
+          {
+            "p": "omanyte",
+            "how": "Level 1"
+          },
+          {
+            "p": "omastar",
+            "how": "Level 1"
+          },
+          {
+            "p": "kabuto",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Level 9"
           }
         ]
       }
@@ -44822,10 +46968,6 @@
           {
             "p": "onix",
             "how": "Level 4"
-          },
-          {
-            "p": "leafeon",
-            "how": "Level 13"
           },
           {
             "p": "ekans",
@@ -44884,6 +47026,10 @@
           {
             "p": "pinsir",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "kabutops",
+            "how": "Egg Level 37"
           }
         ]
       }
@@ -45030,6 +47176,38 @@
           {
             "p": "snorlax",
             "how": "Level 21"
+          },
+          {
+            "p": "eevee",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "vaporeon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "flareon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "leafeon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "espeon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "umbreon",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "lapras-hoenn",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -45080,6 +47258,14 @@
           {
             "p": "electabuzz",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "porygon",
+            "how": "Level 41"
+          },
+          {
+            "p": "porygon2",
+            "how": "Level 54"
           }
         ]
       }
