@@ -161,6 +161,30 @@
           {
             "p": "kabutops",
             "how": "Level 7"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 5"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 5"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 5"
           }
         ],
         "pp": 25
@@ -491,6 +515,14 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 30"
           }
         ],
         "pp": 50
@@ -855,10 +887,6 @@
             "how": "Level 29"
           },
           {
-            "p": "jolteon",
-            "how": "Level 45"
-          },
-          {
             "p": "porygon",
             "how": "Level 32"
           },
@@ -887,16 +915,48 @@
             "how": "Level 33"
           },
           {
-            "p": "articuno",
-            "how": "Level 45"
+            "p": "cyndaquil",
+            "how": "Level 31"
           },
           {
-            "p": "zapdos",
-            "how": "Level 45"
+            "p": "quilava",
+            "how": "Level 35"
           },
           {
-            "p": "moltres",
-            "how": "Level 45"
+            "p": "typhlosion",
+            "how": "Level 35"
+          },
+          {
+            "p": "jolteon",
+            "how": "Egg Level 45"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 37"
+          },
+          {
+            "p": "furret",
+            "how": "Level 42"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 30"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 23"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 28"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 29"
           }
         ],
         "pp": 40
@@ -1101,6 +1161,18 @@
           {
             "p": "mewtwo",
             "how": "Level 70"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 17"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -1277,6 +1349,30 @@
           {
             "p": "mew",
             "how": "Level 25"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 23"
           }
         ]
       },
@@ -1445,6 +1541,30 @@
           {
             "p": "leafeon",
             "how": "Level 37"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 37"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 43"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 44"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 41"
           }
         ]
       }
@@ -1651,6 +1771,14 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 7"
           }
         ],
         "pp": 25
@@ -1774,6 +1902,26 @@
           {
             "p": "umbreon",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 40
@@ -2411,6 +2559,18 @@
           {
             "p": "mewtwo",
             "how": "Level 56"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 28"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 31"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 31"
           }
         ]
       }
@@ -2491,6 +2651,14 @@
           {
             "p": "mew",
             "how": "Level 61"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 22"
+          },
+          {
+            "p": "furret",
+            "how": "Level 22"
           }
         ]
       }
@@ -2770,6 +2938,18 @@
           {
             "p": "mimen",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 27"
           }
         ],
         "pp": 1
@@ -3029,6 +3209,18 @@
           {
             "p": "omastar",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 15
@@ -3474,6 +3666,50 @@
           {
             "p": "aerodactyl",
             "how": "Level 9"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 7"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 7"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 7"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 20
@@ -4026,6 +4262,26 @@
           {
             "p": "dragonite",
             "how": "Egg Level 38"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 31"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 35"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 35"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 39"
           }
         ],
         "pp": 45
@@ -4260,6 +4516,18 @@
           {
             "p": "hitmonlee",
             "how": "Egg Level 38"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 27"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 34"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 37"
           }
         ]
       },
@@ -4465,6 +4733,14 @@
           {
             "p": "dragonite",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
           }
         ]
       }
@@ -4693,6 +4969,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 7"
           }
         ]
       }
@@ -4907,6 +5195,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -5112,6 +5412,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 49"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 39"
           }
         ],
         "pp": 55
@@ -5436,6 +5748,30 @@
           {
             "p": "leafeon",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 15"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 16"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 16"
           }
         ],
         "pp": 30
@@ -5460,7 +5796,13 @@
         "contact": false
       },
       "3": {
-        "pp": 50
+        "pp": 50,
+        "learners": [
+          {
+            "p": "typhlosion",
+            "how": "Evolution"
+          }
+        ]
       }
     },
     "name": "Burning Rage",
@@ -5612,6 +5954,18 @@
           {
             "p": "espeon",
             "how": "Level 33"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 38"
           }
         ]
       }
@@ -5804,6 +6158,26 @@
           {
             "p": "umbreon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 13"
           }
         ]
       },
@@ -6213,6 +6587,50 @@
           {
             "p": "mew",
             "how": "Level 5"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 4"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 4"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 4"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 3"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 3"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 3"
           }
         ]
       },
@@ -6628,6 +7046,14 @@
           {
             "p": "kabutops",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -6837,6 +7263,14 @@
           {
             "p": "mewtwo",
             "how": "Level 1"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 13"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 13"
           }
         ],
         "pp": 10
@@ -6971,6 +7405,22 @@
           {
             "p": "dragonair",
             "how": "Level 13"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 26"
           }
         ],
         "pp": 20
@@ -7143,6 +7593,10 @@
           {
             "p": "parasect",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Evolution"
           }
         ]
       }
@@ -7379,6 +7833,26 @@
           {
             "p": "kabutops",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 30"
           }
         ]
       }
@@ -7520,6 +7994,26 @@
           {
             "p": "eevee",
             "how": "Level 17"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 25
@@ -7868,6 +8362,26 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 28"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 31"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 31"
           }
         ],
         "pp": 45
@@ -8014,6 +8528,38 @@
           {
             "p": "dragonite",
             "how": "Egg Evolution"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 30"
           }
         ],
         "pp": 35
@@ -8421,6 +8967,26 @@
           {
             "p": "omastar",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 13"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 13"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 13"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 4"
+          },
+          {
+            "p": "furret",
+            "how": "Level 4"
           }
         ],
         "pp": 5,
@@ -8625,6 +9191,22 @@
           {
             "p": "umbreon",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 13"
+          },
+          {
+            "p": "furret",
+            "how": "Level 13"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -8907,6 +9489,38 @@
           {
             "p": "kabutops",
             "how": "Level 28"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 22"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 23"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 23"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 19"
+          },
+          {
+            "p": "furret",
+            "how": "Level 19"
           }
         ],
         "pp": 30
@@ -9190,6 +9804,14 @@
           {
             "p": "mewtwo",
             "how": "Level 10"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -9953,6 +10575,50 @@
           {
             "p": "dragonite",
             "how": "Egg Level 58"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 47"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 54"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 34"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 39"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 39"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 44"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 43"
+          },
+          {
+            "p": "furret",
+            "how": "Level 50"
           }
         ],
         "pp": 80
@@ -10066,6 +10732,18 @@
           {
             "p": "jolteon",
             "how": "Level 21"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -10420,6 +11098,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 21"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 25"
           }
         ],
         "pp": 25
@@ -10621,6 +11311,18 @@
           {
             "p": "dragonite",
             "how": "Evolution"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 31"
           }
         ],
         "pp": 45
@@ -10714,6 +11416,18 @@
           {
             "p": "dragonite",
             "how": "Level 48"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 35"
           }
         ]
       }
@@ -10819,6 +11533,10 @@
           {
             "p": "dragonite",
             "how": "Egg Level 48"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 44"
           }
         ],
         "pp": 50
@@ -11066,6 +11784,14 @@
           {
             "p": "dragonite",
             "how": "Level 38"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "feraligator",
+            "how": "Evolution"
           }
         ],
         "pp": 50
@@ -11183,6 +11909,14 @@
           {
             "p": "exeggutor",
             "how": "Egg Level 30"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 34"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 42"
           }
         ]
       }
@@ -11256,6 +11990,14 @@
           {
             "p": "zapdos",
             "how": "Level 36"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 34"
           }
         ],
         "pp": 40
@@ -11699,6 +12441,18 @@
           {
             "p": "dragonite",
             "how": "Egg Level 53"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 49"
           }
         ],
         "pp": 100
@@ -11783,6 +12537,14 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 42"
           }
         ],
         "pp": 50
@@ -11994,6 +12756,18 @@
           {
             "p": "moltres",
             "how": "Level 1"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 7"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 7"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 7"
           }
         ]
       }
@@ -12092,6 +12866,18 @@
           {
             "p": "lapras",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 75
@@ -12341,6 +13127,50 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 9"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 9"
           }
         ]
       }
@@ -12371,6 +13201,10 @@
           {
             "p": "magmar",
             "how": "Egg Level 51"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 54"
           }
         ]
       }
@@ -12471,12 +13305,12 @@
             "how": "Level 44"
           },
           {
-            "p": "voltorb",
-            "how": "Level 37"
-          },
-          {
             "p": "electrode",
             "how": "Level 40"
+          },
+          {
+            "p": "voltorb",
+            "how": "Level 35"
           }
         ],
         "pp": 200,
@@ -12608,6 +13442,14 @@
           {
             "p": "articuno",
             "how": "Level 36"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 31"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 38"
           }
         ],
         "pp": 45
@@ -12674,6 +13516,26 @@
           {
             "p": "dragonite",
             "how": "Level 63"
+          },
+          {
+            "p": "electrode",
+            "how": "Level 34"
+          },
+          {
+            "p": "jolteon",
+            "how": "Level 45"
+          },
+          {
+            "p": "articuno",
+            "how": "Level 45"
+          },
+          {
+            "p": "zapdos",
+            "how": "Level 45"
+          },
+          {
+            "p": "moltres",
+            "how": "Level 45"
           }
         ],
         "pp": 100
@@ -13079,6 +13941,14 @@
           {
             "p": "umbreon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -13194,6 +14064,14 @@
           {
             "p": "dodrio",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 16"
           }
         ]
       }
@@ -13329,6 +14207,14 @@
           {
             "p": "umbreon",
             "how": "Level 21"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 19"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 19"
           }
         ],
         "pp": 25
@@ -13365,6 +14251,18 @@
           {
             "p": "flareon",
             "how": "Level 41"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 44"
           }
         ]
       }
@@ -13458,6 +14356,18 @@
           {
             "p": "flareon",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 39"
           }
         ],
         "pp": 90
@@ -13710,6 +14620,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 23"
           }
         ],
         "pp": 30
@@ -13934,6 +14856,10 @@
           {
             "p": "dragonite",
             "how": "Level 13"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 23"
           }
         ],
         "pp": 40
@@ -14062,6 +14988,18 @@
           {
             "p": "flareon",
             "how": "Level 29"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 25"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 27"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 27"
           }
         ],
         "pp": 35
@@ -14331,6 +15269,50 @@
           {
             "p": "kabutops",
             "how": "Egg Level 28"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 25"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 27"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 50
@@ -14384,6 +15366,18 @@
           {
             "p": "moltres",
             "how": "Level 21"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 19"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 19"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 19"
           }
         ]
       },
@@ -14593,6 +15587,18 @@
           {
             "p": "moltres",
             "how": "Level 41"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 28"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 31"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 31"
           }
         ],
         "pp": 55
@@ -15082,6 +16088,14 @@
           {
             "p": "kabutops",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -15199,6 +16213,14 @@
           {
             "p": "hitmonchan",
             "how": "Level 50"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 54"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 54"
           }
         ]
       }
@@ -15223,6 +16245,14 @@
           {
             "p": "kangaskhan",
             "how": "Egg Level 31"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 31"
+          },
+          {
+            "p": "furret",
+            "how": "Level 34"
           }
         ]
       }
@@ -15334,6 +16364,22 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 1"
+          },
+          {
+            "p": "furret",
+            "how": "Level 1"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 4"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 4"
           }
         ]
       }
@@ -15662,6 +16708,14 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 30"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 20
@@ -16002,6 +17056,38 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 13"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 13"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 13"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 10"
           }
         ],
         "pp": 20
@@ -16087,6 +17173,14 @@
           {
             "p": "espeon",
             "how": "Level 49"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 50"
           }
         ]
       },
@@ -16178,6 +17272,14 @@
           {
             "p": "espeon",
             "how": "Level 49"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 40"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 50"
           }
         ]
       }
@@ -16331,6 +17433,30 @@
           {
             "p": "kabutops",
             "how": "Level 31"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 25"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 31"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 33"
           }
         ],
         "pp": 55
@@ -16452,7 +17578,33 @@
         ],
         "effect": "Makes the target Drowsy.",
         "flavor": "A pleasant melody is played to make the target drowsy.",
-        "contact": false
+        "contact": false,
+        "learners": [
+          {
+            "p": "chikorita",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 15"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 16"
+          }
+        ]
       }
     },
     "name": "Grass Whistle",
@@ -16525,6 +17677,10 @@
           {
             "p": "leafeon",
             "how": "Level 41"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 49"
           }
         ],
         "pp": 100
@@ -16801,6 +17957,58 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 1"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 1"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 1"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 1"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 1"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -16947,6 +18155,30 @@
           {
             "p": "tangrowth",
             "how": "Level 10"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 5"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 5"
           }
         ]
       }
@@ -17284,6 +18516,26 @@
           {
             "p": "dragonite",
             "how": "Level 1"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 7"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 7"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 7"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 7"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 7"
           }
         ],
         "pp": 5
@@ -18193,6 +19445,46 @@
           {
             "p": "dragonite",
             "how": "Level 17"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 16"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 16"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 16"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "croconaw",
+            "how": "Evolution"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 18"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 16"
+          },
+          {
+            "p": "furret",
+            "how": "Level 16"
           }
         ],
         "pp": 25
@@ -18281,6 +19573,18 @@
           },
           {
             "p": "hitmontop",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "feraligator",
             "how": "Egg Level 16"
           }
         ]
@@ -18444,6 +19748,26 @@
           {
             "p": "moltres",
             "how": "Level 36"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 38"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 60
@@ -18510,6 +19834,38 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 25"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 25"
+          },
+          {
+            "p": "furret",
+            "how": "Level 26"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 33"
           }
         ]
       },
@@ -18655,6 +20011,14 @@
           {
             "p": "umbreon",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 34"
           }
         ]
       }
@@ -19826,6 +21190,18 @@
           {
             "p": "dragonite",
             "how": "Egg Level 53"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 37"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 43"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 44"
           }
         ],
         "pp": 90
@@ -20136,6 +21512,14 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
           }
         ],
         "pp": 40
@@ -20333,6 +21717,38 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 44"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 28"
+          },
+          {
+            "p": "furret",
+            "how": "Level 30"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 38"
           }
         ],
         "pp": 45
@@ -20519,6 +21935,14 @@
           {
             "p": "mewtwo",
             "how": "Level 5"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 10"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 10"
           }
         ]
       }
@@ -20953,6 +22377,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 30
@@ -21150,6 +22586,10 @@
           {
             "p": "dragonite",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 23"
           }
         ],
         "pp": 40
@@ -21363,6 +22803,26 @@
           {
             "p": "articuno",
             "how": "Level 21"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 26"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 25
@@ -21510,6 +22970,18 @@
           {
             "p": "flareon",
             "how": "Egg Level 49"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 47"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 49"
           }
         ]
       }
@@ -21608,6 +23080,18 @@
           {
             "p": "tangrowth",
             "how": "Level 38"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 27"
           }
         ]
       }
@@ -21857,6 +23341,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 35"
           }
         ],
         "pp": 45
@@ -22154,6 +23650,38 @@
           {
             "p": "dragonite",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 42"
           }
         ],
         "pp": 50
@@ -22713,6 +24241,26 @@
           {
             "p": "kabutops",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -22777,6 +24325,18 @@
           {
             "p": "bellossom",
             "how": "Egg Level 37"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 39"
           }
         ]
       },
@@ -23032,6 +24592,18 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 10"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 13"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 13"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 13"
           }
         ]
       }
@@ -23472,6 +25044,38 @@
           {
             "p": "mewtwo",
             "how": "Level 1"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 1"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 1"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 1"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 1"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 1"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 1"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 1,
@@ -23596,6 +25200,14 @@
           {
             "p": "mewtwo",
             "how": "Level 41"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 37"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 46"
           }
         ]
       }
@@ -23804,6 +25416,18 @@
           {
             "p": "snorlax",
             "how": "Level 9"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 13"
           }
         ],
         "pp": 25
@@ -24055,6 +25679,18 @@
           {
             "p": "mewtwo",
             "how": "Level 56"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 28"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 31"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 31"
           }
         ]
       }
@@ -24464,6 +26100,18 @@
           {
             "p": "porygon2",
             "how": "Evolution"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 39"
           }
         ]
       }
@@ -24520,6 +26168,30 @@
           {
             "p": "leafeon",
             "how": "Level 29"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 22"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 23"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 23"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 29"
           }
         ],
         "pp": 30
@@ -24846,6 +26518,10 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "noctowl",
+            "how": "Evolution"
           }
         ]
       }
@@ -25050,6 +26726,30 @@
           {
             "p": "kabutops",
             "how": "Level 16"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 17"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 19"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 19"
           }
         ],
         "pp": 40
@@ -25322,6 +27022,14 @@
           {
             "p": "mew",
             "how": "Level 21"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 23"
           }
         ],
         "pp": 30
@@ -25628,6 +27336,18 @@
           {
             "p": "dragonite",
             "how": "Egg Evolution"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
           }
         ],
         "pp": 40
@@ -26055,6 +27775,14 @@
           {
             "p": "mewtwo",
             "how": "Level 36"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 30"
           }
         ]
       }
@@ -26291,6 +28019,18 @@
           {
             "p": "mimen",
             "how": "Level 31"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 35"
           }
         ]
       }
@@ -26567,6 +28307,14 @@
           {
             "p": "umbreon",
             "how": "Level 29"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 28"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 34"
           }
         ]
       },
@@ -26635,6 +28383,18 @@
           {
             "p": "moltres",
             "how": "Level 50"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 31"
           }
         ]
       }
@@ -26804,6 +28564,38 @@
           {
             "p": "kabutops",
             "how": "Level 19"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 19"
           }
         ],
         "pp": 25
@@ -27035,6 +28827,50 @@
           {
             "p": "kabutops",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 5
@@ -27183,6 +29019,30 @@
           {
             "p": "kabutops",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 10"
           }
         ]
       }
@@ -27317,6 +29177,30 @@
           {
             "p": "leafeon",
             "how": "Egg Level 41"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 44"
           }
         ],
         "pp": 50
@@ -27408,6 +29292,14 @@
           {
             "p": "gengar",
             "how": "Level 22"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 25"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 30"
           }
         ]
       }
@@ -27541,6 +29433,22 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 34"
           }
         ]
       }
@@ -27591,6 +29499,14 @@
           {
             "p": "jynx",
             "how": "Egg Level 39"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 46"
           }
         ]
       }
@@ -27760,6 +29676,10 @@
           {
             "p": "dragonite",
             "how": "Level 53"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 54"
           }
         ],
         "pp": 100
@@ -27838,6 +29758,14 @@
           {
             "p": "moltres",
             "how": "Level 70"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 47"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 49"
           }
         ],
         "pp": 110
@@ -28251,6 +30179,14 @@
           {
             "p": "dodrio",
             "how": "Level 1"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 1"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 1"
           }
         ],
         "pp": 1
@@ -28390,6 +30326,18 @@
           {
             "p": "leafeon",
             "how": "Level 45"
+          },
+          {
+            "p": "meganium",
+            "how": "Evolution"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 45"
           }
         ],
         "pp": 100
@@ -28931,6 +30879,30 @@
           {
             "p": "tangrowth",
             "how": "Egg Level 16"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 13"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 13"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 13"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 11"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 11"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 11"
           }
         ]
       }
@@ -29439,6 +31411,18 @@
           {
             "p": "mew",
             "how": "Level 1"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 1
@@ -29919,6 +31903,14 @@
           {
             "p": "porygon2",
             "how": "Level 26"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 22"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 26"
           }
         ],
         "pp": 30
@@ -30244,6 +32236,14 @@
           {
             "p": "mewtwo",
             "how": "Level 50"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 46"
           }
         ],
         "pp": 55
@@ -30617,6 +32617,22 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 7"
           }
         ],
         "pp": 30
@@ -30957,6 +32973,34 @@
           {
             "p": "moltres",
             "how": "Level 10"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 10"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 10"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 10"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 7"
+          },
+          {
+            "p": "furret",
+            "how": "Level 7"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 7"
           }
         ],
         "pp": 20
@@ -31280,6 +33324,26 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "quilava",
+            "how": "Evolution"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 18"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 10"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 10"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 10"
           }
         ],
         "pp": 25
@@ -31396,6 +33460,18 @@
           {
             "p": "dragonite",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 39"
           }
         ],
         "pp": 100
@@ -31670,6 +33746,26 @@
           {
             "p": "leafeon",
             "how": "Evolution"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 7"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 7"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 7"
+          },
+          {
+            "p": "skiploom",
+            "how": "Evolution"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 12"
           }
         ],
         "pp": 25,
@@ -31801,6 +33897,26 @@
           {
             "p": "dragonite",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 11"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 11"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 11"
           }
         ],
         "pp": 20,
@@ -32224,6 +34340,18 @@
           {
             "p": "dragonite",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 19"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 19"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 19"
           }
         ]
       }
@@ -32423,6 +34551,38 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 17"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 26"
           }
         ],
         "pp": 50
@@ -32542,6 +34702,22 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 38"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 39"
           }
         ]
       }
@@ -32893,6 +35069,38 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 42"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 30"
           }
         ]
       }
@@ -32987,6 +35195,14 @@
           {
             "p": "aerodactyl",
             "how": "Level 17"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 39"
           }
         ]
       }
@@ -33110,6 +35326,14 @@
           {
             "p": "aerodactyl",
             "how": "Level 33"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 35"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 35"
           }
         ]
       },
@@ -33535,6 +35759,18 @@
           {
             "p": "omastar",
             "how": "Level 13"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 16"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 16"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 16"
           }
         ],
         "pp": 20,
@@ -33696,6 +35932,18 @@
           {
             "p": "dragonite",
             "how": "Level 43"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 34"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 39"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 39"
           }
         ]
       }
@@ -33876,6 +36124,34 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -34359,6 +36635,34 @@
           {
             "p": "aerodactyl",
             "how": "Level 29"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 19"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 19"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 19"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 13"
           }
         ]
       }
@@ -34525,6 +36829,38 @@
           },
           {
             "p": "scyther",
+            "how": "Level 1"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 1"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 1"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 1"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 1"
+          },
+          {
+            "p": "furret",
             "how": "Level 1"
           }
         ],
@@ -34839,6 +37175,34 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 31"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 35"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 35"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 26"
           }
         ]
       }
@@ -34972,6 +37336,10 @@
           {
             "p": "hitmontop",
             "how": "Egg Level 19"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
           }
         ]
       }
@@ -35279,6 +37647,14 @@
           {
             "p": "mewtwo",
             "how": "Level 45"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 46"
           }
         ]
       }
@@ -35694,6 +38070,18 @@
           {
             "p": "scizor",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 22"
           }
         ],
         "pp": 30
@@ -36097,6 +38485,14 @@
           {
             "p": "moltres",
             "how": "Level 65"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 50"
           }
         ],
         "pp": 100
@@ -36653,6 +39049,38 @@
           {
             "p": "dragonite",
             "how": "Level 29"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 28"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 31"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 34"
+          },
+          {
+            "p": "furret",
+            "how": "Level 38"
           }
         ],
         "pp": 45
@@ -36902,6 +39330,38 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 22"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 23"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 23"
           }
         ],
         "pp": 35
@@ -37069,6 +39529,18 @@
           {
             "p": "leafeon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 11"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 11"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 11"
           }
         ]
       }
@@ -37194,6 +39666,38 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 26"
           }
         ]
       }
@@ -37809,6 +40313,18 @@
           {
             "p": "flareon",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 7"
           }
         ]
       },
@@ -37928,6 +40444,18 @@
           },
           {
             "p": "scyther",
+            "how": "Level 4"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 4"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 4"
+          },
+          {
+            "p": "typhlosion",
             "how": "Level 4"
           }
         ]
@@ -38145,6 +40673,38 @@
           {
             "p": "lapras-hoenn",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 26"
           }
         ],
         "pp": 50
@@ -38368,6 +40928,30 @@
           {
             "p": "leafeon",
             "how": "Level 49"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 40"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 47"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 54"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 35"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 40"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 45"
           }
         ],
         "tags": [
@@ -39044,6 +41628,18 @@
           {
             "p": "kingdra",
             "how": "Egg Level 7"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 3"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 3"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 3"
           }
         ]
       }
@@ -39220,6 +41816,14 @@
           {
             "p": "dragonite",
             "how": "Egg Evolution"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 20
@@ -39482,6 +42086,26 @@
           {
             "p": "hitmonlee",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 19"
           }
         ],
         "pp": 20
@@ -39684,6 +42308,10 @@
           {
             "p": "aerodactyl",
             "how": "Level 25"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 39"
           }
         ],
         "pp": 45
@@ -39961,6 +42589,30 @@
           {
             "p": "leafeon",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 11"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 11"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 11"
           }
         ]
       }
@@ -40303,6 +42955,42 @@
           {
             "p": "dragonite",
             "how": "Egg Level 43"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 49"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 29"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 41"
           }
         ],
         "pp": 100
@@ -40481,6 +43169,14 @@
           {
             "p": "dragonite",
             "how": "Egg Level 58"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 47"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 49"
           }
         ],
         "pp": 100
@@ -40628,6 +43324,14 @@
           {
             "p": "dragonite",
             "how": "Egg Level 9"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 10"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 10"
           }
         ]
       }
@@ -40767,6 +43471,22 @@
           {
             "p": "tauros",
             "how": "Egg Level 22"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 19"
           }
         ]
       }
@@ -41038,6 +43758,30 @@
           {
             "p": "leafeon",
             "how": "Level 21"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 10"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 10"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 10"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 9"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 9"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 9"
           }
         ]
       }
@@ -41352,6 +44096,30 @@
           {
             "p": "leafeon",
             "how": "Level 25"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 25"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 27"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 27"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 19"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 22"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 22"
           }
         ]
       },
@@ -41605,6 +44373,42 @@
           },
           {
             "p": "kabutops",
+            "how": "Level 1"
+          },
+          {
+            "p": "chikorita",
+            "how": "Level 1"
+          },
+          {
+            "p": "bayleef",
+            "how": "Level 1"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 1"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 1"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 1"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 1"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 1"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 1"
+          },
+          {
+            "p": "jumpluff",
             "how": "Level 1"
           }
         ],
@@ -41869,6 +44673,26 @@
           {
             "p": "dragonite",
             "how": "Egg Level 13"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 10"
+          },
+          {
+            "p": "furret",
+            "how": "Level 10"
           }
         ],
         "power": 20,
@@ -42223,6 +45047,50 @@
           {
             "p": "dragonite",
             "how": "Level 5"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 1"
+          },
+          {
+            "p": "furret",
+            "how": "Level 1"
+          },
+          {
+            "p": "hoppip",
+            "how": "Egg Level 3"
+          },
+          {
+            "p": "skiploom",
+            "how": "Egg Level 3"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 3"
           }
         ],
         "pp": 1,
@@ -42292,6 +45160,10 @@
           {
             "p": "moltres",
             "how": "Level 61"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 41"
           }
         ]
       }
@@ -42814,6 +45686,46 @@
           {
             "p": "dragonite",
             "how": "Egg Level 29"
+          },
+          {
+            "p": "bayleef",
+            "how": "Evolution"
+          },
+          {
+            "p": "meganium",
+            "how": "Level 18"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 25"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 26"
           }
         ],
         "pp": 45
@@ -43022,6 +45934,22 @@
           {
             "p": "umbreon",
             "how": "Level 33"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 23"
           }
         ]
       }
@@ -43204,6 +46132,18 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 16"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 16"
           }
         ],
         "pp": 30
@@ -43446,6 +46386,42 @@
           {
             "p": "aerodactyl",
             "how": "Level 45"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 47"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 44"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 34"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 39"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 39"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 40"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 46"
           }
         ]
       }
@@ -43532,14 +46508,6 @@
             "how": "Level 43"
           },
           {
-            "p": "voltorb",
-            "how": "Level 35"
-          },
-          {
-            "p": "electrode",
-            "how": "Level 34"
-          },
-          {
             "p": "pichu",
             "how": "Level 34"
           },
@@ -43566,6 +46534,10 @@
           {
             "p": "zapdos",
             "how": "Level 56"
+          },
+          {
+            "p": "electrode",
+            "how": "Egg Level 34"
           }
         ],
         "pp": 100
@@ -43999,6 +46971,10 @@
           {
             "p": "dragonite",
             "how": "Level 13"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 23"
           }
         ],
         "pp": 40
@@ -44658,6 +47634,26 @@
           {
             "p": "omastar",
             "how": "Egg Level 4"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 4"
           }
         ]
       }
@@ -45259,6 +48255,18 @@
           {
             "p": "snorlax",
             "how": "Egg Level 17"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 27"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 23"
           }
         ]
       }
@@ -45454,6 +48462,14 @@
           {
             "p": "scyther",
             "how": "Egg Level 25"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "furret",
+            "how": "Egg Level 22"
           }
         ]
       },
@@ -45711,6 +48727,14 @@
           {
             "p": "aerodactyl",
             "how": "Egg Level 45"
+          },
+          {
+            "p": "sentret",
+            "how": "Level 40"
+          },
+          {
+            "p": "furret",
+            "how": "Level 46"
           }
         ],
         "pp": 90
@@ -45856,6 +48880,18 @@
           {
             "p": "tangrowth",
             "how": "Level 1"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 4"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 4"
           }
         ],
         "pp": 10
@@ -46250,6 +49286,30 @@
           {
             "p": "dragonite",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 4"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 4"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 4"
           }
         ],
         "pp": 10
@@ -46443,6 +49503,18 @@
           {
             "p": "dragonite",
             "how": "Egg Level 21"
+          },
+          {
+            "p": "totodile",
+            "how": "Level 16"
+          },
+          {
+            "p": "croconaw",
+            "how": "Level 16"
+          },
+          {
+            "p": "feraligator",
+            "how": "Level 16"
           }
         ],
         "pp": 25
@@ -46636,6 +49708,30 @@
           {
             "p": "dragonite",
             "how": "Egg Level 5"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 7"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 7"
           }
         ]
       }
@@ -46865,6 +49961,18 @@
           {
             "p": "dragonite",
             "how": "Egg Level 48"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 39"
           }
         ],
         "pp": 50
@@ -47014,6 +50122,18 @@
           {
             "p": "dragonite",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 34"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 39"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 39"
           }
         ]
       }
@@ -47102,6 +50222,26 @@
           {
             "p": "dragonite",
             "how": "Egg Level 33"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "noctowl",
+            "how": "Egg Level 19"
+          },
+          {
+            "p": "hoppip",
+            "how": "Level 21"
+          },
+          {
+            "p": "skiploom",
+            "how": "Level 25"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Level 25"
           }
         ]
       }
@@ -47239,6 +50379,18 @@
           {
             "p": "moltres",
             "how": "Level 56"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Level 37"
+          },
+          {
+            "p": "quilava",
+            "how": "Level 43"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Level 44"
           }
         ],
         "pp": 100,
@@ -47320,6 +50472,18 @@
           {
             "p": "moltres",
             "how": "Level 25"
+          },
+          {
+            "p": "cyndaquil",
+            "how": "Egg Level 22"
+          },
+          {
+            "p": "quilava",
+            "how": "Egg Level 23"
+          },
+          {
+            "p": "typhlosion",
+            "how": "Egg Level 23"
           }
         ]
       }
@@ -47375,6 +50539,10 @@
           {
             "p": "dragonite",
             "how": "Egg Level 48"
+          },
+          {
+            "p": "jumpluff",
+            "how": "Egg Level 45"
           }
         ]
       }
@@ -47514,6 +50682,14 @@
           {
             "p": "moltres",
             "how": "Level 16"
+          },
+          {
+            "p": "hoothoot",
+            "how": "Level 16"
+          },
+          {
+            "p": "noctowl",
+            "how": "Level 16"
           }
         ]
       }
@@ -47606,6 +50782,18 @@
           {
             "p": "lapras-hoenn",
             "how": "Level 49"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 37"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 43"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 44"
           }
         ]
       },
@@ -47777,6 +50965,10 @@
           {
             "p": "dragonair",
             "how": "Level 1"
+          },
+          {
+            "p": "furret",
+            "how": "Evolution"
           }
         ],
         "pp": 20
@@ -48000,6 +51192,38 @@
           },
           {
             "p": "lapras-hoenn",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "chikorita",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "bayleef",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "meganium",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "totodile",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "croconaw",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "feraligator",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "sentret",
+            "how": "Egg Level 13"
+          },
+          {
+            "p": "furret",
             "how": "Egg Level 13"
           }
         ]
